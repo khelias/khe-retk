@@ -1,0 +1,69 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "github>khelias/khe-workspace//renovate-presets/npm-app.json",
+    "github>khelias/khe-workspace//renovate-presets/guards.json"
+  ],
+  "lockFileMaintenance": {
+    "description": "Off because Renovate cannot rebuild this lockfile: tailwindcss 4.3.5's wasm package declares bundledDependencies, npm fetches its tarball to read them, and Mend's hosted runner refuses remote fetches (EALLOWREMOTE). Single-package updates still work. Back on once `npm install --package-lock-only --allow-remote=none` without a lockfile passes.",
+    "enabled": false
+  },
+  "packageRules": [
+    {
+      "description": "Automerge npm patch updates for stable packages. One group for the three npm automerge rules: apart, each merge changed the lockfile under the other PRs, whose checks then ran again.",
+      "groupName": "npm updates",
+      "matchManagers": [
+        "npm"
+      ],
+      "matchUpdateTypes": [
+        "patch"
+      ],
+      "matchCurrentVersion": ">= 1.0.0"
+    },
+    {
+      "description": "Automerge npm minor updates for stable packages",
+      "groupName": "npm updates",
+      "matchManagers": [
+        "npm"
+      ],
+      "matchDepTypes": [
+        "devDependencies",
+        "dependencies"
+      ],
+      "matchUpdateTypes": [
+        "minor"
+      ],
+      "matchCurrentVersion": ">= 1.0.0"
+    },
+    {
+      "description": "Automerge 0.x patch updates, devDependencies only. The two rules above require >= 1.0.0, which silently excluded every pre-1.0 package and left green PRs sitting open for weeks. Pre-1.0 patch bumps can still break, so runtime dependencies stay manual; dev tooling that breaks fails loudly in CI.",
+      "groupName": "npm updates",
+      "matchManagers": [
+        "npm"
+      ],
+      "matchDepTypes": [
+        "devDependencies"
+      ],
+      "matchUpdateTypes": [
+        "patch"
+      ],
+      "matchCurrentVersion": "< 1.0.0"
+    },
+    {
+      "description": "Tailwind stays out of the group: Mend's runner could not write the lockfile for 4.3.5 (lockFileMaintenance below), and one such package would hold up every other update.",
+      "matchPackageNames": [
+        "tailwindcss",
+        "@tailwindcss/**"
+      ],
+      "groupName": "tailwindcss"
+    },
+    {
+      "description": "@khelias/ui is never automerged: each header release is reviewed and merged here, on this app's own schedule (estate ADR-014).",
+      "matchPackageNames": [
+        "@khelias/ui"
+      ],
+      "groupName": null,
+      "automerge": false
+    }
+  ]
+}

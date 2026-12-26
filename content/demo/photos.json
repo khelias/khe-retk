@@ -1,0 +1,363 @@
+{
+  "trips": {
+    "lapland-2026": {
+      "hero": "lapland-forest-sled.jpg",
+      "days": {
+        "2026-12-05": [
+          "lapland-night-train.jpg"
+        ],
+        "2026-12-07": [
+          "lapland-huskies.jpg"
+        ],
+        "2026-12-08": [
+          "lapland-reindeer.jpg"
+        ],
+        "2026-12-09": [
+          "lapland-levi-fell.jpg"
+        ],
+        "2026-12-10": [
+          "lapland-aurora.jpg"
+        ]
+      }
+    },
+    "baltikum-2026": {
+      "hero": "baltikum-rundale-palace.jpg",
+      "days": {
+        "2026-05-15": [
+          "baltikum-livu.jpg"
+        ],
+        "2026-05-16": [
+          "baltikum-hill-of-crosses.jpg",
+          "baltikum-rundale-bridge.jpg"
+        ],
+        "2026-05-17": [
+          "baltikum-munchausen.jpg",
+          "baltikum-parnu-beach.jpg"
+        ]
+      }
+    },
+    "rooma-2027": {
+      "hero": "rooma-colosseum.jpg",
+      "days": {
+        "2027-04-09": [
+          "rooma-trevi.jpg",
+          "rooma-pantheon.jpg"
+        ],
+        "2027-04-10": [
+          "rooma-forum.jpg"
+        ],
+        "2027-04-11": [
+          "rooma-borghese-lake.jpg"
+        ],
+        "2027-04-12": [
+          "rooma-st-peters.jpg",
+          "rooma-vatican-stairs.jpg"
+        ]
+      }
+    },
+    "kreeta-2025": {
+      "hero": "kreeta-cove.jpg",
+      "days": {
+        "2025-10-18": [
+          "kreeta-plane.jpg"
+        ],
+        "2025-10-19": [
+          "kreeta-hersonissos.jpg"
+        ],
+        "2025-10-20": [
+          "kreeta-aquarium-fish.jpg",
+          "kreeta-aquarium.jpg"
+        ],
+        "2025-10-21": [
+          "kreeta-coast.jpg"
+        ],
+        "2025-10-22": [
+          "kreeta-lions-fountain.jpg",
+          "kreeta-koules.jpg"
+        ],
+        "2025-10-23": [
+          "kreeta-koutouloufari.jpg"
+        ]
+      }
+    },
+    "norra-2025": {
+      "hero": "norra-geirangerfjord.jpg",
+      "days": {
+        "2025-07-05": [
+          "norra-ski-jump.jpg"
+        ],
+        "2025-07-06": [
+          "norra-fairytale-palace.jpg"
+        ],
+        "2025-07-07": [
+          "norra-dalsnibba.jpg",
+          "norra-lom-church.jpg"
+        ],
+        "2025-07-08": [
+          "norra-seven-sisters.jpg",
+          "norra-loen-hoven.jpg"
+        ],
+        "2025-07-09": [
+          "norra-boyabreen.jpg",
+          "norra-laerdal-tunnel.jpg"
+        ],
+        "2025-07-10": [
+          "norra-flam-railway.jpg",
+          "norra-stegastein.jpg"
+        ],
+        "2025-07-11": [
+          "norra-floyen.jpg",
+          "norra-bryggen.jpg"
+        ]
+      }
+    }
+  },
+  "files": {
+    "lapland-forest-sled.jpg": {
+      "author": "Jacek Rużyczka",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Hietaliete_forest_in_snow_with_reindeer_sled.jpg"
+    },
+    "lapland-night-train.jpg": {
+      "author": "Zouavman Le Zouave",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Santa_Claus_Express.JPG"
+    },
+    "lapland-huskies.jpg": {
+      "author": "fox jia foxjeef",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Dog_sled_pulled_by_dogs_(Unsplash).jpg"
+    },
+    "lapland-reindeer.jpg": {
+      "author": "Nicolas Buffler from Guilherand Granges, France",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Laponie_2019_(46344166455).jpg"
+    },
+    "lapland-levi-fell.jpg": {
+      "author": "Mountainstumble",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:View_from_top_of_levi_fell-Lapland.jpg"
+    },
+    "lapland-aurora.jpg": {
+      "author": "Ximonic (Simo Räsänen)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Green_aurora_curtain_over_Levi,_Kittil%C3%A4,_Lapland,_Finland,_2023_September.jpg"
+    },
+    "baltikum-rundale-palace.jpg": {
+      "author": "FrDr",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Rund%C4%81les_pils_20.jpg"
+    },
+    "baltikum-livu.jpg": {
+      "author": "Dmitrijs Purgalvis",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Livu_Akvoparks_-_panoramio.jpg"
+    },
+    "baltikum-hill-of-crosses.jpg": {
+      "author": "Diliff",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Hill_of_Crosses_1,_Siauliai,_Lithuania.JPG"
+    },
+    "baltikum-rundale-bridge.jpg": {
+      "author": "FrDr",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Rund%C4%81les_pils_01.jpg"
+    },
+    "baltikum-munchausen.jpg": {
+      "author": "Guntars Mednis",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Minhauzena_muzejs_-_Guntars_Mednis_-_Panoramio.jpg"
+    },
+    "baltikum-parnu-beach.jpg": {
+      "author": "IngimarE",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:P%C3%A4rnu_Beach_in_May.jpg"
+    },
+    "rooma-colosseum.jpg": {
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Rome_(IT),_Kolosseum_--_2013_--_3400.jpg"
+    },
+    "rooma-trevi.jpg": {
+      "author": "Wilfredo Rodríguez (Wilfredor)",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Fontaine_Trevi_-_Rome.jpg"
+    },
+    "rooma-pantheon.jpg": {
+      "author": "Nicholas Hartmann",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Rome_Pantheon_facade_and_Piazza_della_Rotonda.jpg"
+    },
+    "rooma-forum.jpg": {
+      "author": "SRP1998",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Rome_-_Roman_Forum_panorama_from_the_Tabularium.jpg"
+    },
+    "rooma-borghese-lake.jpg": {
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Laghetto_and_Tempio_di_Esculapio_in_Villa_Borghese_04.jpg"
+    },
+    "rooma-st-peters.jpg": {
+      "author": "Alvesgaspar",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg"
+    },
+    "rooma-vatican-stairs.jpg": {
+      "author": "Wilfredo Rodríguez (Wilfredor)",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Spiral_staircase_in_the_Vatican_Museums_from_bottom_02.jpg"
+    },
+    "kreeta-hersonissos.jpg": {
+      "author": "C messier",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%CE%9B%CE%B9%CE%BC%CE%AD%CE%BD%CE%B1%CF%82_%CE%A7%CE%B5%CF%81%CF%83%CE%BF%CE%BD%CE%AE%CF%83%CE%BF%CF%85_0082.jpg"
+    },
+    "kreeta-plane.jpg": {
+      "author": "Simply Aviation",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:AirBaltic_Airbus_A220-300_at_Riga_Airport.jpg"
+    },
+    "kreeta-cove.jpg": {
+      "author": "Mihael Grmek",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Hersonissos_04a.jpg"
+    },
+    "kreeta-aquarium-fish.jpg": {
+      "author": "Tomisti",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Cretaquarium_09.jpg"
+    },
+    "kreeta-aquarium.jpg": {
+      "author": "Tomisti",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Cretaquarium_03.jpg"
+    },
+    "kreeta-coast.jpg": {
+      "author": "Tomisti",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Limenas_Chersonisou_coast_2.jpg"
+    },
+    "kreeta-lions-fountain.jpg": {
+      "author": "Rigorius",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Heraklion_Morosini_20230606_101558.jpg"
+    },
+    "kreeta-koules.jpg": {
+      "author": "Rigorius",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Heraklion_Koules_20230606_122112.jpg"
+    },
+    "kreeta-koutouloufari.jpg": {
+      "author": "Jan M",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Koutouloufari_-_panoramio_(2).jpg"
+    },
+    "norra-geirangerfjord.jpg": {
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Fiordo_de_Geiranger_desde_Flydalsjuvet,_Noruega,_2019-09-07,_DD_59.jpg"
+    },
+    "norra-ski-jump.jpg": {
+      "author": "DXR",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:View_Down_Lysg%C3%A5rdsbakken,_Lillehammer_20150616_1.jpg"
+    },
+    "norra-fairytale-palace.jpg": {
+      "author": "MikkelMagnus",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Eventyrslottet_i_Hunderfossen_Familiepark.jpg"
+    },
+    "norra-dalsnibba.jpg": {
+      "author": "Laurent de Walick from The Hague, The Netherlands",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:View_on_Geiranger_from_Dalsnibba.jpg"
+    },
+    "norra-lom-church.jpg": {
+      "author": "The Soul Driver",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Lom_stavkirke_22072022_(1).jpg"
+    },
+    "norra-seven-sisters.jpg": {
+      "author": "Mariordo (Mario Roberto Durán Ortiz)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:De_syv_s%C3%B8strene_(Seven_Sisters)_fall_Geiranjer_fjord_10_2018_3400.jpg"
+    },
+    "norra-loen-hoven.jpg": {
+      "author": "Bingar1234",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:LoenSky117BG23.jpg"
+    },
+    "norra-boyabreen.jpg": {
+      "author": "Ximonic (Simo Räsänen)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:River_from_Brevatnet_and_B%C3%B8yabreen_glacier_in_B%C3%B8yadalen,_Sogndal,_Vestland,_Norway,_2019_July.jpg"
+    },
+    "norra-laerdal-tunnel.jpg": {
+      "author": "Markus Trienke",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Blue_cave_(9879393713).jpg"
+    },
+    "norra-flam-railway.jpg": {
+      "author": "Tomas Wangen",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Tog_p%C3%A5_Fl%C3%A5msbana_Rallarveien_2018_(7134).jpg"
+    },
+    "norra-stegastein.jpg": {
+      "author": "Superbass",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:2023-07-05-Stegastein-6849.jpg"
+    },
+    "norra-bryggen.jpg": {
+      "author": "Daniel Zimmermann from Bayern, Deutschland (Germany)",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Bryggen_UNESCO_World_Cultural_Heritage_Site_-_Bergen,_Norway_(32664142505).jpg"
+    },
+    "norra-floyen.jpg": {
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Vista_de_Bergen_desde_la_monta%C3%B1a_Fl%C3%B8yen,_Noruega,_2019-09-08,_DD_48.jpg"
+    }
+  }
+}

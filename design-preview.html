@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>KHE Trips design preview</title>
+    <link rel="icon" href="data:," />
+    <!-- Dev-only: vite build builds index.html alone, so this page never ships.
+         Everything below uses the app's own classes; these rules only lay out
+         the token list. -->
+    <style>
+      .retk.dp-retk { min-height: 0; padding: 1.25rem; border-radius: 12px; }
+      .dp-retk__sample { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; margin-top: 1.25rem; }
+      .dp-retk__sample .retk-dayview__title { flex: 1 1 100%; }
+      .dp-note { margin: -0.9rem 0 1.2rem; color: var(--muted); font-size: 0.88rem; }
+      .dp-error { padding: 0.8rem 0; border-top: 1px solid var(--accent); border-bottom: 1px solid var(--accent); color: var(--accent-strong); font-weight: 700; }
+      .dp-tokens {
+        display: grid; grid-template-columns: repeat(auto-fill, minmax(min(16rem, 100%), 1fr));
+        gap: 0 1.6rem; margin: 0; padding: 0; list-style: none;
+      }
+      .dp-token {
+        display: grid; grid-template-columns: 2.25rem minmax(0, 1fr); align-items: center; gap: 0.1rem 0.8rem;
+        padding: 0.6rem 0; border-bottom: 1px solid var(--rule);
+      }
+      .dp-token--text { grid-template-columns: minmax(0, 1fr); }
+      .dp-token__swatch { grid-row: span 2; width: 2.25rem; height: 2.25rem; border: 1px solid var(--line); border-radius: 50%; }
+      .dp-token__name { font-size: 0.86rem; font-weight: 700; }
+      .dp-token__value, .dp-token__name { min-width: 0; overflow-wrap: anywhere; }
+      .dp-token__value { color: var(--muted); font: 0.78rem/1.45 ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .dp-specimen + .dp-specimen { margin-top: 1.4rem; }
+      .dp-caption { margin: 0 0 0.35rem; color: var(--muted); font-size: 0.76rem; }
+      .dp-serif { margin: 0; font-family: var(--serif); font-size: 1.3rem; font-weight: 600; line-height: 1.25; }
+      .dp-body { margin: 0; max-width: 62ch; }
+      /* The switcher is sized for ET / EN; Light / Dark need room. */
+      .language-switcher button { padding: 0 0.65rem; }
+    </style>
+  </head>
+  <body>
+    <div id="preview"></div>
+    <script type="module" src="/src/design-preview.ts"></script>
+  </body>
+</html>

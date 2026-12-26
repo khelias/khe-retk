@@ -1,0 +1,58 @@
+{
+ "atlas": {
+  "baltikum-2026": {
+   "input": "2fcf2b4cbf8112b14d3dcf58da61819096c707a3",
+   "drives": "361d55f3b0f987ca2895794404aa90d029ee3233"
+  },
+  "norra-2025": {
+   "input": "b0afc0fb5808d94a43b9bb7615d1b077b00abdec",
+   "drives": "e455e09c32b1ca4dd7abbb62390d3134523e5c79"
+  },
+  "lapland-2026": {
+   "input": "76ec453ddd73ba19e52a9a51bfdb710c1ae5d639",
+   "drives": "bf284d6fcaef09c5766eb9b4517dc2ea2d99083a"
+  },
+  "kreeta-2025": {
+   "input": "740bce0edc8ef241d4ecb4e0f6c0c8262a53f3e7",
+   "drives": "2e44badc4518d3ce8f126168bc9618406a3f7ed4"
+  },
+  "rooma-2027": {
+   "input": "a6f271a2e3f32b8622e372090c7586a7a28dc116",
+   "drives": "e8ec8434a5269a878386db79dfef78c99aca9fc5"
+  },
+  "praha-2024": {
+   "input": "bca012fc9bb4e4028493c3b98451a192c0e932b0",
+   "drives": "4db69311b08893b32792f99c50d6a859504acfe8"
+  },
+  "krakov-2019": {
+   "input": "164374825086dc65cd5dc548c248f61328b5d668",
+   "drives": "a27ab3d72eccad742281c23d1b7fee5af171265e"
+  },
+  "budapest-2016": {
+   "input": "164374825086dc65cd5dc548c248f61328b5d668",
+   "drives": "a27ab3d72eccad742281c23d1b7fee5af171265e"
+  }
+ },
+ "demo": {
+  "lapland-2026": {
+   "input": "30c6c3c545be1d8b96ccd59814eba60ecaccddc8",
+   "drives": "8da930cf2516dd6875036273e50bdf75376242e3"
+  },
+  "baltikum-2026": {
+   "input": "f94e2450c207680cd3eee23f02759ff7fc84372b",
+   "drives": "f361de65bee1202c45fcb4fadee9edd943f0cdcd"
+  },
+  "rooma-2027": {
+   "input": "a4c8ecde261fa05469fdc876023bed8be8e7afc3",
+   "drives": "fa9751715d753cde2fb36b2e8f5b43d5f772db09"
+  },
+  "kreeta-2025": {
+   "input": "96fc429dbeead0cc8aa7344ea5cbe8d6867b73fb",
+   "drives": "70d939a47d2cd5a7ad856a6b6f4fd19c6c9f9f15"
+  },
+  "norra-2025": {
+   "input": "cfb0ba84413242b15f520f447443c65c785daca7",
+   "drives": "f4e414d7663161144931df5906846238e4515cbf"
+  }
+ }
+}

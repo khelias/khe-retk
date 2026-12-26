@@ -1,0 +1,5 @@
+{
+  "include": ["src/**"],
+  "content": ["src/lib/place-symbols.tsx"],
+  "baseline": "khe-design-lint-baseline.json"
+}

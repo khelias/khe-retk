@@ -1,0 +1,59 @@
+{
+  "name": "khe-retk",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build && vite build -c vite.reader.config.ts",
+    "preview": "vite preview",
+    "lint": "eslint . && khe-design-lint && npm run -s audit:content",
+    "typecheck": "tsc -b",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "capture": "tsx scripts/capture.ts",
+    "share:data": "tsx scripts/share-data.ts",
+    "share:build": "tsx scripts/share-build.ts",
+    "demo:data": "tsx scripts/demo-data.ts",
+    "demo:weather": "tsx scripts/demo-weather.ts",
+    "demo:build": "tsx scripts/demo-build.ts",
+    "trim:home": "tsx scripts/trim-home.ts",
+    "audit:content": "tsx scripts/audit-content.ts",
+    "route": "tsx --tsconfig tsconfig.app.json scripts/road-route.ts",
+    "weather": "tsx scripts/weather-normals.ts",
+    "photos": "tsx scripts/photos.ts"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "@khelias/ui": "0.18.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-react": "^6.0.1",
+    "lucide-react": "^1.14.0",
+    "maplibre-gl": "^6.6.0",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.0.10",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.0",
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@typescript/native": "npm:typescript@~7.0.2",
+    "eslint": "^10.0.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.2",
+    "globals": "^17.6.0",
+    "happy-dom": "^21.0.0",
+    "tsx": "^4.21.0",
+    "typescript": "npm:@typescript/typescript6@~6.0.2",
+    "typescript-eslint": "^8.59.1",
+    "vitest": "^5.0.0"
+  }
+}

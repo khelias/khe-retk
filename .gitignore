@@ -1,0 +1,25 @@
+dist/
+dist-reader/
+output/share/
+output/share-source.json
+output/demo/
+output/e2e/
+output/pdf/
+home-trim.local.json
+node_modules/
+.DS_Store
+.claude/
+.env
+.env.*
+!.env.example
+.vite/
+coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+playwright-report/
+test-results/
+__pycache__/
+# Real trips are kept in a folder outside this repo (scripts/family.ts).
+/family/

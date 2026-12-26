@@ -1,0 +1,827 @@
+/* The retk look (ADR-015, ADR-016, estate ADR-035 point 15), scoped to a
+   `.retk` root: the shelf (the atlas home, and the demo's under the family
+   header) and the atlas's trip page; the roadbook keeps styles.css alone.
+   DESIGN.md "Retk" describes these tokens; tests/design-tokens.test.ts and
+   tests/retk-colors.test.ts hold them to it. */
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  font-style: normal;
+  font-weight: 200 800;
+  font-stretch: 75% 100%;
+  font-display: swap;
+  src: url("../fonts/bricolage-grotesque-latin-ext-wdth-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Bricolage Grotesque";
+  font-style: normal;
+  font-weight: 200 800;
+  font-stretch: 75% 100%;
+  font-display: swap;
+  src: url("../fonts/bricolage-grotesque-latin-wdth-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+.retk {
+  --retk-ground: #FBF6EF;
+  --retk-surface: #FFFFFF;
+  --retk-ink: #1E1612;
+  --retk-ink-2: #6B5B50;
+  --retk-line: #E2D4C5;
+  --retk-chip: #F1E4D6;
+  --retk-nav: #1E1612;
+  --retk-nav-ink: #D2C5B8;
+  --retk-brand: #E8743B;
+  --retk-on-brand: #1E1612;
+  --retk-trip: var(--retk-trip-light, #B8482A);
+  --retk-on-trip: var(--retk-on-trip-light, #FFFFFF);
+  --retk-sans: "Bricolage Grotesque", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --retk-radius: 12px;
+  --retk-radius-sm: 8px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .retk {
+    --retk-ground: #17120F;
+    --retk-surface: #2A211C;
+    --retk-ink: #F6EFE6;
+    --retk-ink-2: #BFB3A5;
+    --retk-line: #3A2F28;
+    --retk-chip: #2A211C;
+    --retk-nav: #2A211C;
+    --retk-trip: var(--retk-trip-dark, #C8725B);
+    --retk-on-trip: var(--retk-on-trip-dark, #1E1612);
+  }
+}
+:root[data-theme="dark"] .retk {
+  --retk-ground: #17120F;
+  --retk-surface: #2A211C;
+  --retk-ink: #F6EFE6;
+  --retk-ink-2: #BFB3A5;
+  --retk-line: #3A2F28;
+  --retk-chip: #2A211C;
+  --retk-nav: #2A211C;
+  --retk-trip: var(--retk-trip-dark, #C8725B);
+  --retk-on-trip: var(--retk-on-trip-dark, #1E1612);
+}
+
+.retk {
+  min-height: 100vh;
+  min-height: 100dvh;
+  background: var(--retk-ground);
+  color: var(--retk-ink);
+  font-family: var(--retk-sans);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.45;
+}
+
+.retk *, .retk *::before, .retk *::after { box-sizing: border-box; }
+:where(.retk) a { color: inherit; }
+.retk :focus-visible { outline: 2px solid var(--retk-trip); outline-offset: 2px; border-radius: 4px; }
+.retk-icon { width: 1.25rem; height: 1.25rem; flex: none; }
+:where(.retk) button { font: inherit; color: inherit; cursor: pointer; }
+
+/* The phone's top row: the way back to the atlas, the language and theme. */
+.retk-top {
+  display: flex; flex-wrap: wrap; align-items: center; gap: .5rem;
+  padding: calc(.5rem + env(safe-area-inset-top)) calc(.75rem + env(safe-area-inset-right)) .25rem calc(.75rem + env(safe-area-inset-left));
+}
+.retk-back {
+  display: inline-flex; align-items: center; gap: .125rem; min-height: 44px;
+  padding: 0 .875rem 0 .5rem; border-radius: 999px; background: var(--retk-chip);
+  font-weight: 600; text-decoration: none;
+}
+.retk-khe { display: grid; place-items: center; width: 44px; height: 44px; flex: none; }
+.retk-switches { display: flex; align-items: center; gap: .375rem; }
+.retk-top .retk-switches { margin-inline-start: auto; }
+/* On a coarse pointer each credit's line is a 44px target. */
+@media (pointer: coarse) { .retk-credits a { display: inline-block; min-height: 44px; line-height: 44px; } }
+/* A plan share has no atlas to go back to: the mark stands where the way back was. */
+.retk-top > .retk-mark { padding-inline-start: .5rem; }
+.retk-lang { display: flex; border: 1.5px solid var(--retk-line); border-radius: 999px; padding: 2px; }
+.retk-lang button, .retk-theme {
+  min-width: 44px; min-height: 44px; border: 0; border-radius: 999px; background: none;
+  font-size: .875rem; font-weight: 600;
+}
+.retk-lang button[aria-pressed="true"] { background: var(--retk-ink); color: var(--retk-ground); }
+.retk-theme { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; }
+
+.retk-main {
+  padding: 0 calc(1.25rem + env(safe-area-inset-right)) 0 calc(1.25rem + env(safe-area-inset-left));
+  /* The pill nav floats over the end of the view: room for it, the safe area
+     and the map's attribution. */
+  padding-bottom: calc(7rem + env(safe-area-inset-bottom));
+}
+.retk-empty { color: var(--retk-ink-2); font-size: 1.0625rem; }
+.retk-title {
+  margin: .75rem 0 1rem; font-size: 2.5rem; line-height: .95; font-weight: 800; font-stretch: 85%;
+}
+
+/* The phone's views: a dark pill floating over the bottom of the screen. */
+.retk-nav {
+  position: fixed; z-index: 60;
+  left: calc(1rem + env(safe-area-inset-left)); right: calc(1rem + env(safe-area-inset-right));
+  bottom: calc(1rem + env(safe-area-inset-bottom));
+  display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr);
+  height: 4rem; padding: .375rem; border-radius: 999px; background: var(--retk-nav);
+  box-shadow: 0 6px 20px rgba(30, 22, 18, .25); /* design-lint-allow shadow: the nav floats over the view's content, which scrolls under it */
+}
+.retk-nav .retk-nav__item {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+  min-height: 44px; font-size: .8125rem; font-weight: 500; text-decoration: none; color: var(--retk-nav-ink);
+}
+.retk-nav .retk-nav__item[aria-current="page"] { border-radius: 999px; background: var(--retk-brand); color: var(--retk-on-brand); font-weight: 700; }
+
+/* Päevad: the trip's band, then a row per day. */
+.retk-band {
+  margin: .5rem -.5rem 1rem; padding: 1.25rem; border-radius: var(--retk-radius);
+  background: var(--retk-trip); color: var(--retk-on-trip);
+}
+.retk-band__title { margin: 2.5rem 0 .25rem; font-size: 2.75rem; line-height: .95; font-weight: 800; font-stretch: 85%; }
+.retk-band__facts { margin: 0; font-size: .9375rem; }
+.retk-days, .retk-kava__days ol { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: .25rem; }
+.retk-day {
+  display: grid; grid-template-columns: 3.25rem minmax(0, 1fr) auto; gap: .75rem; align-items: center;
+  min-height: 44px; padding: .625rem .5rem; border-radius: var(--retk-radius); text-decoration: none;
+}
+.retk-day__date {
+  display: flex; flex-direction: column; align-items: center; padding: .375rem 0;
+  border: 1.5px solid var(--retk-line); border-radius: var(--retk-radius);
+}
+.retk-day__dow { font-size: .8125rem; color: var(--retk-ink-2); }
+.retk-day__num { font-size: 1.375rem; line-height: 1; font-weight: 800; }
+.retk-day__body { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.retk-day__title { font-size: 1.0625rem; font-weight: 700; }
+.retk-day__sub, .retk-day__km { font-size: .875rem; color: var(--retk-ink-2); }
+.retk-day.is-past { color: var(--retk-ink-2); }
+.retk-day.is-past .retk-day__date { border-color: transparent; background: var(--retk-chip); }
+.retk-day.is-today { background: var(--retk-surface); }
+.retk-day.is-today .retk-day__date { border-color: transparent; background: var(--retk-trip); color: var(--retk-on-trip); }
+.retk-day.is-today .retk-day__dow { color: inherit; font-weight: 700; }
+.retk-day.is-today .retk-day__title { font-weight: 800; }
+.retk-day[aria-current="page"] { background: var(--retk-chip); }
+.retk-day--compact { grid-template-columns: 2.75rem minmax(0, 1fr); gap: .5rem; padding: .25rem .375rem; }
+.retk-day--compact .retk-day__num { font-size: 1.125rem; }
+.retk-day--compact .retk-day__title { font-size: .9375rem; font-weight: 600; }
+.retk-base { position: relative; margin: .75rem -.5rem .25rem; }
+.retk-base__photo { display: block; width: 100%; height: 12rem; border-radius: var(--retk-radius); object-fit: cover; }
+.retk-base figcaption {
+  position: absolute; left: .5rem; bottom: .5rem; padding: .25rem .75rem; border-radius: 8px;
+  background: var(--retk-ground); font-weight: 800; font-stretch: 90%;
+}
+/* Without its photo the name stands as a line of its own. */
+.retk-base:not(:has(img)) figcaption { position: static; }
+.retk-base figcaption span { display: block; font-size: .875rem; font-weight: 500; font-stretch: 100%; }
+
+/* A day: its facts, title, the timeline, the chips, what to do if there is time. */
+.retk-dayview { padding-top: .5rem; }
+.retk-dayview__photo { display: block; width: 100%; height: 11rem; margin-bottom: .75rem; border-radius: var(--retk-radius); object-fit: cover; }
+.retk-dayview__facts { margin: 0 0 .25rem; font-size: .9375rem; color: var(--retk-ink-2); }
+.retk-dayview__title { margin: 0; font-size: 2.25rem; line-height: 1; font-weight: 800; font-stretch: 88%; }
+.retk-dayview__sub { margin: .375rem 0 0; font-size: 1rem; color: var(--retk-ink-2); }
+.retk-line { list-style: none; margin: 1.5rem 0 0; padding: 0; }
+
+/* A day's weather: one row, which opens a sheet with the rest. */
+.retk-weather {
+  display: flex; align-items: center; gap: .75rem; width: 100%; margin-top: 1rem; padding: .5rem .75rem .5rem .5rem;
+  border: 0; border-radius: var(--retk-radius); background: var(--retk-chip); text-align: left; cursor: pointer;
+}
+/* On a narrow screen or large text the label goes under the numbers. */
+.retk-weather__text { display: flex; flex-wrap: wrap; flex: 1; align-items: baseline; gap: .25rem .75rem; min-width: 0; }
+.retk-weather__high { font-size: 1.75rem; line-height: 1; font-weight: 800; font-stretch: 88%; }
+.retk-weather__low { font-size: 1.25rem; line-height: 1; font-weight: 800; font-stretch: 88%; color: var(--retk-ink-2); }
+.retk-weather__label { font-size: .875rem; color: var(--retk-ink-2); }
+.retk-weather .retk-icon { flex: none; color: var(--retk-ink-2); }
+.retk-art { display: block; flex: none; border-radius: var(--retk-radius-sm); }
+.retk-sky { display: flex; flex-wrap: wrap; align-items: center; gap: 1.25rem; }
+.retk-sky p { display: flex; flex-direction: column; margin: 0; font-size: .875rem; color: var(--retk-ink-2); }
+.retk-sky strong { font-size: 3.25rem; line-height: 1; font-weight: 800; font-stretch: 88%; color: var(--retk-ink); }
+.retk-sky p + p strong { color: var(--retk-ink-2); }
+.retk-drops {
+  display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .75rem; margin: 0; padding: .875rem 0;
+  border-block: 1px solid var(--retk-line); font-size: .9375rem;
+}
+.retk-drops span { display: flex; gap: 2px; }
+.retk-drops svg { fill: none; stroke: var(--retk-line); stroke-width: 1.4; }
+.retk-drops svg.is-wet { fill: var(--retk-trip); stroke: var(--retk-trip); }
+.retk-ahead { list-style: none; margin: 0; padding: 0; }
+.retk-ahead li {
+  display: grid; grid-template-columns: 5rem 2rem minmax(0, 1fr) auto; align-items: center; gap: .75rem;
+  padding: .375rem 0; font-size: .9375rem; color: var(--retk-ink-2);
+}
+.retk-ahead li + li { border-top: 1px solid var(--retk-line); }
+.retk-ahead strong { color: var(--retk-ink); }
+.retk-sheet__source { margin: 0; font-size: .875rem; color: var(--retk-ink-2); }
+.retk-step { display: grid; grid-template-columns: 3.5rem 1.5rem minmax(0, 1fr); column-gap: .5rem; }
+.retk-step__time { padding-top: .6rem; font-size: .9375rem; }
+/* A list with no time in it drops the empty time column, so its steps take the width. */
+.retk-line:not(:has(.retk-step__time:not(:empty))) .retk-step { grid-template-columns: 1.5rem minmax(0, 1fr); }
+.retk-line:not(:has(.retk-step__time:not(:empty))) .retk-step__time { display: none; }
+.retk-step__rail { position: relative; }
+.retk-step__rail::before {
+  content: ""; position: absolute; left: 50%; top: 1rem; width: .75rem; height: .75rem;
+  transform: translate(-50%, -50%); border: 3px solid var(--retk-trip); border-radius: 50%; background: var(--retk-ground);
+}
+.retk-step__rail::after { content: ""; position: absolute; left: calc(50% - 1.5px); top: 1.5rem; bottom: -.5rem; width: 3px; background: var(--retk-line); }
+.retk-step:last-child .retk-step__rail::after { display: none; }
+.retk-step__body {
+  display: flex; flex-direction: column; gap: 2px; min-height: 44px; padding: .5rem 0 1.125rem;
+  border: 0; background: none; text-align: start; font: inherit; color: inherit;
+}
+.retk-step__body--opens { position: relative; padding-inline-end: 1.75rem; cursor: pointer; }
+.retk-step__more { position: absolute; right: 0; top: .625rem; color: var(--retk-ink-2); }
+.retk-step__label { font-size: 1.0625rem; font-weight: 700; }
+.retk-step--lead .retk-step__label { font-size: 1.25rem; font-weight: 800; font-stretch: 90%; }
+.retk-step__sub {
+  font-size: .9375rem; color: var(--retk-ink-2);
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+.retk-step__word { font-size: .9375rem; font-weight: 700; color: var(--retk-trip); }
+.retk-step.is-past { color: var(--retk-ink-2); }
+.retk-step.is-past .retk-step__rail::before { border-color: var(--retk-line); background: var(--retk-line); }
+.retk-step.is-now .retk-step__rail::before, .retk-step.is-next .retk-step__rail::before { background: var(--retk-trip); }
+.retk-step.is-now .retk-step__time, .retk-step.is-next .retk-step__time { color: var(--retk-trip); font-weight: 800; }
+.retk-chips { list-style: none; display: flex; flex-wrap: wrap; gap: .5rem; margin: .75rem 0 0; padding: 0 0 0 5.5rem; }
+.retk-line:not(:has(.retk-step__time:not(:empty))) + .retk-chips { padding-left: 2rem; }
+.retk-chip { padding: .5rem .875rem; border-radius: var(--retk-radius); background: var(--retk-chip); font-size: .875rem; }
+.retk-chip.is-next { outline: 2px solid var(--retk-trip); }
+.retk-chip a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.retk-spare { margin-top: 1.5rem; }
+.retk-spare__toggle {
+  display: flex; align-items: center; justify-content: space-between; width: 100%; min-height: 52px;
+  padding: 0 1.125rem; border: 1.5px solid var(--retk-line); border-radius: 999px; background: none; font-weight: 600;
+}
+.retk-spare__toggle[aria-expanded="true"] .retk-icon { transform: rotate(180deg); }
+.retk-spare__list { margin-top: .75rem; }
+
+/* Kava: the days, the day, its map. */
+.retk-kava { display: grid; grid-template-columns: 12rem minmax(0, 1fr) minmax(0, 1.15fr); gap: 2.5rem; align-items: start; }
+.retk-kava__days, .retk-kava__map { position: sticky; top: 5rem; max-height: calc(100vh - 6rem); overflow: auto; }
+.retk-kava__map { display: flex; flex-direction: column; gap: .75rem; }
+/* The map fills the column's height, its Google link under it. */
+.retk-kava__map:has(.retk-daymap__map) { height: calc(100vh - 6rem); }
+.retk-kava__map .retk-daymap__map { flex: 1; height: auto; min-height: 20rem; margin: 0; border-radius: var(--retk-radius); }
+/* The day leads on a computer: the phone's sizes would leave the wide column empty. */
+.retk-kava .retk-dayview__photo { height: auto; aspect-ratio: 16 / 9; margin-bottom: 1.25rem; }
+.retk-kava .retk-dayview__title { font-size: 3.5rem; }
+.retk-kava .retk-dayview__sub { font-size: 1.25rem; }
+.retk-kava .retk-step__label { font-size: 1.25rem; }
+.retk-kava .retk-step--lead .retk-step__label { font-size: 1.5rem; }
+.retk-kava .retk-step__sub { font-size: 1.0625rem; }
+.retk-map-wait { min-height: 24rem; border-radius: var(--retk-radius); background: var(--retk-chip); }
+
+/* A step: a sheet over the view on a phone, a panel beside the day on a computer. */
+.retk-sheet {
+  margin: 0; padding: .75rem 1.25rem 1.5rem; border: 0; color: var(--retk-ink); background: var(--retk-ground);
+  display: flex; flex-direction: column; gap: .75rem;
+}
+.retk-sheet:not([open]) { display: none; }
+.retk-sheet--modal {
+  position: fixed; inset: auto 0 0; width: 100%; max-width: none; max-height: 85dvh; overflow: auto;
+  padding-bottom: calc(1.5rem + env(safe-area-inset-bottom)); border-radius: var(--retk-radius) var(--retk-radius) 0 0;
+}
+.retk-sheet--modal::backdrop { background: rgba(30, 22, 18, .55); }
+/* Wider than a phone the sheet stands in the middle, not stretched along the bottom. */
+@media (min-width: 700px) {
+  .retk-sheet--modal { inset: 0; width: min(34rem, calc(100% - 2rem)); height: fit-content; margin: auto; border-radius: var(--retk-radius); }
+}
+.retk-sheet--panel {
+  position: absolute; inset: 0; z-index: 2; width: auto; height: auto; overflow: auto;
+  border: 1.5px solid var(--retk-line); border-radius: var(--retk-radius);
+}
+.retk-sheet__head { display: flex; align-items: center; justify-content: space-between; gap: .5rem; }
+.retk-sheet__when { padding: .375rem .75rem; border-radius: 999px; background: var(--retk-chip); font-size: .875rem; font-weight: 600; }
+.retk-sheet__close {
+  margin-left: auto; display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px;
+  border: 0; border-radius: 50%; background: var(--retk-chip);
+}
+.retk-sheet__title { margin: 0; font-size: 2.25rem; line-height: 1; font-weight: 800; font-stretch: 85%; }
+.retk-sheet__detail { margin: 0; font-size: 1.0625rem; line-height: 1.5; }
+.retk-sheet__place, .retk-sheet__note, .retk-note {
+  display: flex; gap: .625rem; align-items: flex-start; margin: 0; padding: .875rem 1rem;
+  border-radius: var(--retk-radius); background: var(--retk-chip); font-size: .9375rem;
+}
+.retk-sheet__place .retk-icon { color: var(--retk-trip); }
+.retk-sheet__note { flex-direction: column; gap: .25rem; }
+.retk-sheet__note p, .retk-note p { margin: 0; }
+.retk-sheet__facts { display: grid; gap: .625rem; margin: 0; font-size: .9375rem; }
+.retk-sheet__facts dt { font-size: .8125rem; font-weight: 700; color: var(--retk-ink-2); }
+.retk-sheet__facts dd { margin: 0; }
+.retk-sheet__actions { display: flex; flex-direction: column; gap: .625rem; margin-top: .5rem; }
+.retk-button {
+  display: flex; align-items: center; justify-content: center; gap: .5rem; min-height: 52px; padding: 0 1.25rem;
+  border: 1.5px solid var(--retk-line); border-radius: 999px; font-weight: 600; text-decoration: none;
+}
+.retk-button--primary { border-color: var(--retk-brand); background: var(--retk-brand); color: var(--retk-on-brand); font-weight: 700; }
+
+/* Kaart: the road full width, the scope toggle over it, today's steps left under it. */
+.retk-kaart { position: relative; }
+.retk-kaart__map {
+  height: 52vh; height: 52dvh; margin: 0 calc(-1.25rem - env(safe-area-inset-right)) 0 calc(-1.25rem - env(safe-area-inset-left));
+  background: var(--retk-chip);
+}
+.retk-kaart__scope { position: absolute; top: .75rem; left: 0; z-index: 2; background: var(--retk-ground); }
+.retk-toggle { display: inline-flex; padding: 3px; border-radius: 999px; background: var(--retk-chip); }
+.retk-toggle button { min-height: 44px; padding: 0 1rem; border: 0; border-radius: 999px; background: none; font-weight: 600; }
+.retk-toggle button[aria-pressed="true"], .retk-note-chips .retk-chip[aria-expanded="true"] { background: var(--retk-ink); color: var(--retk-ground); }
+.retk-kaart__left h2, .retk-panel h2 { margin: 1.25rem 0 .5rem; font-size: 1.375rem; font-weight: 800; font-stretch: 88%; }
+.retk-kaart__left ol { list-style: none; margin: 0; padding: 0; }
+.retk-kaart__left li { display: grid; grid-template-columns: 3.75rem minmax(0, 1fr) 44px; gap: .5rem; align-items: center; min-height: 52px; }
+.retk-kaart__label { font-weight: 600; }
+.retk-kaart__left li.is-next .retk-kaart__time, .retk-kaart__left li.is-now .retk-kaart__time { color: var(--retk-trip); font-weight: 800; }
+.retk-round {
+  display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 50%;
+  background: var(--retk-chip); color: var(--retk-ink);
+}
+.retk-kaart__left li.is-next .retk-round { background: var(--retk-brand); color: var(--retk-on-brand); }
+.retk-pin {
+  width: 2.75rem; height: 2.75rem; padding: 0; border: 3px solid #FFFFFF; border-radius: 50%; background: var(--retk-ground);
+  box-shadow: 0 1px 4px rgba(30, 22, 18, .35); /* design-lint-allow shadow: a pin sits on map tiles, where only a shadow lifts it */
+}
+button.retk-pin { cursor: pointer; }
+/* Where two pins overlap, the one with a picture is on top, and today's above it. */
+.retk-pin:has(img) { z-index: 1; }
+.retk-pin.is-today { z-index: 2; width: 3rem; height: 3rem; border-color: var(--retk-trip); }
+.retk-pin img { display: block; width: 100%; height: 100%; border-radius: 50%; object-fit: cover; }
+.retk-pin__dot { display: block; width: 100%; height: 100%; border-radius: 50%; background: var(--retk-ink-2); }
+.retk-pin__name {
+  position: absolute; top: 50%; transform: translateY(-50%); width: max-content; max-width: 7.5rem;
+  padding: .125rem .5rem; border-radius: 8px; background: var(--retk-ground); color: var(--retk-ink);
+  font-size: .8125rem; font-weight: 700; line-height: 1.25;
+}
+.retk-pin__name.is-right { left: calc(100% + 8px); }
+.retk-pin__name.is-left { right: calc(100% + 8px); text-align: right; }
+/* A place on a trip map: a 44px target around its mark, under the bases'
+   photos. What it is shows in its glyph, never in a colour; the trip colour
+   is for what is today's. */
+.retk-spot { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; border: 0; background: none; color: inherit; }
+button.retk-spot { cursor: pointer; }
+.retk-spot__face {
+  display: flex; align-items: center; justify-content: center; gap: .25rem; width: .875rem; height: .875rem;
+  border: 2px solid var(--retk-surface); border-radius: 999px; background: var(--retk-ink); color: var(--retk-ground);
+  box-shadow: 0 1px 3px rgba(30, 22, 18, .35); /* design-lint-allow shadow: a pin sits on map tiles, where only a shadow lifts it */
+}
+.retk-spot--dot.is-lead .retk-spot__face { width: 1.125rem; height: 1.125rem; }
+.retk-spot.is-today .retk-spot__face { background: var(--retk-trip); color: var(--retk-on-trip); }
+.retk-spot.is-optional .retk-spot__face { border-color: var(--retk-ink); background: var(--retk-ground); color: var(--retk-ink); }
+.retk-spot.is-optional.is-today .retk-spot__face { border-color: var(--retk-trip); color: var(--retk-trip); }
+.retk-spot--boat .retk-spot__face, .retk-spot--walk .retk-spot__face { width: 1.625rem; height: 1.625rem; }
+/* An airport is named on its mark, above the bases: the code is how it is read. */
+.retk-spot--plane { z-index: 3; width: auto; min-width: 44px; }
+.retk-spot--plane .retk-spot__face { width: auto; height: 1.625rem; padding: 0 .5rem 0 .375rem; font-size: .75rem; font-weight: 800; line-height: 1; white-space: nowrap; }
+/* The marks stack among themselves, under the toggle and the page's nav. */
+.retk-tripmap { z-index: 0; }
+/* A view that is not about a base leaves its pin out. */
+.retk-pin[hidden] { display: none; }
+.retk-maplink { display: inline-flex; align-items: center; gap: .5rem; align-self: flex-start; min-height: 44px; margin-top: .25rem; color: inherit; font-weight: 600; text-underline-offset: 3px; }
+.retk-kaart__bases h2 { margin: 1.25rem 0 .5rem; font-size: 1.375rem; font-weight: 800; font-stretch: 88%; }
+.retk-kaart__bases ol { list-style: none; margin: 0; padding: 0; }
+.retk-kaart__bases button[aria-pressed] {
+  display: flex; flex-direction: column; align-items: flex-start; width: 100%; min-height: 52px; padding: .5rem .75rem;
+  border: 0; border-radius: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer;
+}
+.retk-kaart__bases li { border-bottom: 1px solid var(--retk-line); }
+.retk-kaart__bases button[aria-pressed="true"] { border-radius: var(--retk-radius); background: var(--retk-chip); }
+.retk-kaart__stay { margin: -.625rem 0 0; padding: 0 .75rem; font-size: .9375rem; }
+.retk-kaart__stay .retk-chip__link, .retk-kaart__stay a { display: inline-flex; align-items: center; min-height: 44px; }
+.retk-kaart__when { font-size: .875rem; color: var(--retk-ink-2); }
+
+/* A photo with a flat band, not a gradient (ADR-035 point 15): Täna's band
+ * over its base's photo, Päevad's under the trip's. Täna then has the facts,
+ * the next step on a dark card, and the day. */
+.retk-hero {
+  position: relative; display: flex; align-items: flex-end; min-height: 9rem; padding: 0; overflow: hidden;
+}
+.retk-hero.has-photo { min-height: 15rem; color: var(--retk-nav-ink); }
+.retk-hero__photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.retk-hero__band { position: relative; width: 100%; padding: 1rem 1.25rem; }
+.retk-hero.has-photo .retk-hero__band { background: color-mix(in srgb, var(--retk-nav) 72%, transparent); }
+/* Päevad: the trip's photo whole, the band in the trip colour under it, as
+ * its cover's band sits under the drawing. */
+.retk-hero--trip.has-photo { display: block; min-height: 0; color: var(--retk-on-trip); }
+.retk-hero--trip .retk-hero__photo { position: static; display: block; height: auto; aspect-ratio: 3 / 2; max-height: 26rem; }
+.retk-hero--trip.has-photo .retk-hero__band { background: var(--retk-trip); }
+.retk-hero--trip .retk-band__title { margin-top: 0; }
+.retk-today__word { font-size: .9375rem; font-weight: 700; }
+.retk-today__where { margin: 0; }
+.retk-today__title { margin: 1rem 0 0; font-size: 1.5rem; line-height: 1.1; font-weight: 800; font-stretch: 88%; }
+.retk-next {
+  position: relative; display: flex; flex-direction: column; gap: .5rem; margin-top: 1rem; padding: 1.25rem;
+  border-radius: var(--retk-radius); background: var(--retk-nav); color: var(--retk-nav-ink);
+}
+.retk-next__word { margin: 0; font-size: .9375rem; font-weight: 700; }
+.retk-next__title { margin: 0; font-size: 1.75rem; line-height: 1.05; font-weight: 800; font-stretch: 88%; }
+.retk-next__title button { padding: 0; border: 0; background: none; text-align: start; }
+/* The whole card opens the step, its detail in full there, so the day after it stays in reach. */
+.retk-next__title button::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.retk-next__sub {
+  margin: 0; font-size: .9375rem;
+  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+}
+.retk-next .retk-button { position: relative; margin-top: .5rem; }
+@media (pointer: coarse) {
+  .retk-next__title button, .retk-chip a, .retk-chip__link { display: inline-flex; align-items: center; min-height: 44px; }
+  /* The name's target reaches over the line above it, not the line itself. */
+  .retk-base figcaption span { margin-block: -.625rem -.375rem; }
+  .retk-chip:has(a) { padding-block: 0; }
+}
+.retk-dayown { display: flex; flex-direction: column; gap: .75rem; margin-top: 1.5rem; }
+.retk-dayown .retk-note { margin-top: 0; }
+.retk-dayown__title { margin: 0 0 .25rem; font-size: 1rem; font-weight: 700; }
+.retk-note dl { display: grid; gap: .375rem; margin: .25rem 0 0; }
+.retk-note dt { font-size: .8125rem; font-weight: 700; color: var(--retk-ink-2); }
+.retk-note dd { margin: 0; }
+
+/* Info: panels of nights, money, the checklist, notes and links. */
+.retk-info { display: grid; gap: 1rem; }
+.retk .offline-line { grid-column: 1 / -1; padding-inline: 0; color: var(--retk-ink-2); text-align: left; }
+@media (min-width: 1024px) { .retk-info { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; } }
+.retk-panel { padding: 1.25rem; border-radius: var(--retk-radius); background: var(--retk-surface); }
+.retk-panel h2 { margin: 0 0 .75rem; }
+.retk-panel h3 { margin: 1rem 0 .375rem; font-size: 1rem; font-weight: 700; }
+.retk-panel__head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
+.retk-panel__total { font-size: 1.375rem; font-weight: 800; }
+.retk-panel__note { margin: .375rem 0 0; font-size: .875rem; color: var(--retk-ink-2); }
+.retk-bar-chart { display: flex; gap: 3px; height: .875rem; }
+.retk-bar-chart > span { flex-basis: 0; border-radius: 3px; background: var(--retk-line); }
+.retk-bar-chart > span.is-past { background: var(--retk-ink-2); }
+.retk-bar-chart > span.is-tonight { background: var(--retk-trip); }
+/* The rows are told apart by the ink's strength, not by new hues (ADR-015 point 4). */
+.retk-bar-chart--money > span, .retk-legend__dot {
+  background: color-mix(in srgb, var(--retk-ink) calc(100% - var(--share) * 75%), var(--retk-surface));
+}
+.retk-legend { display: grid; list-style: none; margin: .75rem 0 0; padding: 0; }
+.retk-legend__row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 2rem; }
+.retk-legend__label { display: flex; align-items: center; gap: .5rem; }
+.retk-legend__amount { font-weight: 600; }
+/* A row that opens what it adds up, drawn as a stay's row that opens its stay. */
+.retk-legend__row--opens {
+  position: relative; width: 100%; min-height: 44px; padding: 0 2rem 0 0; border: 0; background: none; color: inherit;
+  font: inherit; text-align: left; cursor: pointer;
+}
+.retk-legend__more { position: absolute; top: 50%; right: 0; transform: translateY(-50%); color: var(--retk-ink-2); }
+.retk-legend__dot { width: .75rem; height: .75rem; border-radius: 3px; flex: none; }
+.retk-stays { list-style: none; margin: .75rem 0 0; padding: 0; display: flex; flex-direction: column; gap: .25rem; }
+.retk-stays li { display: flex; flex-direction: column; gap: .5rem; padding: .25rem 0 .5rem; border-bottom: 1px solid var(--retk-line); }
+.retk-stays__main { display: flex; flex-direction: column; min-width: 0; padding: .5rem .25rem 0; }
+/* A row that opens its stay, drawn as a step's row that opens its step. */
+.retk-stays__main--opens {
+  position: relative; width: 100%; min-height: 44px; padding-right: 2.25rem; border: 0; background: none; color: inherit;
+  font: inherit; text-align: left; cursor: pointer;
+}
+.retk-stays__more { position: absolute; top: 50%; right: .25rem; transform: translateY(-50%); color: var(--retk-ink-2); }
+.retk-stays__alert { display: flex; gap: .5rem; align-items: flex-start; margin: 0 .25rem; font-size: .9375rem; font-weight: 600; }
+.retk-stays li:last-child { border-bottom: 0; }
+.retk-stays li.is-past { color: var(--retk-ink-2); }
+.retk-stays li.is-tonight { padding: .75rem; border: 2px solid var(--retk-trip); border-radius: var(--retk-radius); }
+.retk-stays__tonight { font-size: .875rem; font-weight: 700; color: var(--retk-trip); }
+.retk-stays__name { font-weight: 700; }
+.retk-stays__when { font-size: .875rem; color: var(--retk-ink-2); }
+.retk-note-chips { display: flex; flex-wrap: wrap; gap: .5rem; }
+.retk-note-chips .retk-chip { min-height: 44px; border: 0; font-weight: 600; }
+.retk-note { flex-direction: column; gap: .25rem; margin-top: .75rem; }
+.retk-note h3 { margin: 0; }
+.retk-note[hidden] { display: none; }
+.retk-links { list-style: none; margin: 0; padding: 0; }
+/* The demo photos' credits: small print, one line each, its links plain ink. */
+.retk-credits { list-style: none; margin: 0; padding: 0; display: grid; gap: .375rem; font-size: .8125rem; color: var(--retk-ink-2); }
+.retk-credits a { color: var(--retk-ink); }
+.retk-links a { display: flex; align-items: center; justify-content: space-between; min-height: 44px; border-bottom: 1px solid var(--retk-line); text-decoration: none; }
+/* The checklist and the money rows keep their components and take the
+ * page's ink through the variables they read. */
+.retk .checks, .retk .money__list {
+  --rule: var(--retk-line); --line: var(--retk-line); --muted: var(--retk-ink-2);
+  --ink: var(--retk-ink); --accent: var(--retk-ink); --accent-strong: var(--retk-ink);
+}
+.retk .check-item { min-height: 44px; font-size: 1rem; overflow-wrap: anywhere; }
+.retk .check-item.is-checked .box::after { border-color: var(--retk-ground); }
+.retk .money__state { font-weight: 700; color: var(--retk-ink); }
+
+/* The computer's bar: the mark back to the atlas, the trip, its two views. */
+.retk-bar {
+  position: sticky; top: 0; z-index: 60;
+  display: flex; align-items: center; gap: 1.5rem;
+  min-height: 4rem; padding: .5rem 2rem; background: var(--retk-nav); color: var(--retk-nav-ink);
+}
+.retk-bar .retk-back { background: none; padding: 0; color: #FFFFFF; }
+.retk-mark { display: inline-flex; align-items: center; gap: .5rem; font-size: 1.5rem; font-weight: 800; font-stretch: 85%; }
+.retk-bar > .retk-mark { color: #FFFFFF; }
+.retk-bar__title { margin: 0; font-size: 1.125rem; font-weight: 700; color: #FFFFFF; }
+.retk-tabs { display: flex; gap: .25rem; margin-inline-start: auto; }
+.retk-tabs .retk-nav__item {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 1rem; border-radius: 999px;
+  font-weight: 600; text-decoration: none;
+}
+.retk-tabs .retk-nav__item[aria-current="page"] { background: var(--retk-brand); color: var(--retk-on-brand); }
+.retk-bar .retk-lang { border-color: #3A2F28; }
+.retk-bar .retk-lang button[aria-pressed="true"] { background: var(--retk-nav-ink); color: var(--retk-nav); }
+@media (min-width: 1024px) {
+  .retk-main { max-width: 1440px; margin: 0 auto; padding: 1.5rem 2rem 3rem; }
+  /* Kaart on a computer: the map across the page, the bases in a column beside it. */
+  .retk-kaart { display: grid; grid-template-columns: minmax(0, 1fr) 18rem; grid-template-rows: auto 1fr; column-gap: 2rem; align-items: start; }
+  .retk-kaart__map { grid-row: 1 / span 3; height: calc(100vh - 8rem); margin: 0; border-radius: var(--retk-radius); }
+  .retk-kaart__scope { left: .75rem; }
+  .retk-kaart__left, .retk-kaart__bases { grid-column: 2; }
+  .retk-kaart__left h2, .retk-kaart__bases h2 { margin-top: 0; }
+}
+
+/* The places under a trip's country (TripName.tsx). */
+.retk-places { display: block; margin-top: .25rem; font-size: 1.25rem; line-height: 1.2; font-weight: 600; font-stretch: 100%; text-wrap: balance; }
+/* Not .visually-hidden: out of the flow it would read "Horvaatia : Split". */
+.retk-places__colon { font-size: 0; }
+.retk-cover__title .retk-places { margin-top: .125rem; font-size: .9375rem; }
+
+/* A trip's cover (ADR-016, Cover.tsx): its drawing on the trip colour, the
+   title on a darker band below, both set per cover as custom properties. */
+.retk-cover {
+  position: relative; display: flex; flex-direction: column; height: 100%; overflow: hidden;
+  border-radius: var(--retk-radius); background: var(--cover-fill); color: var(--cover-on-band);
+}
+.retk-cover__art { position: relative; flex: 1 1 auto; min-height: 0; }
+/* The drawing keeps its proportions, standing on the band; its ground runs on past its box to the cover's edges. */
+.retk-cover__art svg { position: absolute; left: 0; top: .75rem; width: 100%; height: calc(100% - .75rem); overflow: visible; }
+.retk-cover__over { position: absolute; top: .875rem; left: .875rem; right: .875rem; }
+.retk-cover__chip {
+  display: inline-block; padding: .25rem .75rem; border-radius: 999px;
+  background: var(--cover-band); font-size: .875rem; font-weight: 700;
+}
+.retk-cover__band { display: flex; flex-direction: column; gap: .125rem; padding: .75rem .875rem .875rem; background: var(--cover-band); }
+.retk-cover__title { font-size: 1.3125rem; line-height: 1.05; font-weight: 800; font-stretch: 88%; overflow-wrap: anywhere; }
+.retk-cover__facts { font-size: .875rem; overflow-wrap: anywhere; }
+.retk-cover-link { display: block; height: 100%; border-radius: var(--retk-radius); text-decoration: none; }
+.retk-cover-link:hover .retk-cover__title { text-decoration: underline; text-underline-offset: 3px; }
+
+/* The atlas home's shelf (ADR-016): its header, the trips on top, the years. */
+.retk-shelf { padding-bottom: calc(3rem + env(safe-area-inset-bottom)); }
+/* Under the family header (the demo) the shelf is the page's content, not the whole screen. */
+.retk-shelf--framed { min-height: 0; }
+.retk-shelf__top, .retk-shelf__main {
+  width: min(100%, 1344px); margin: 0 auto;
+  padding-left: calc(1.25rem + env(safe-area-inset-left)); padding-right: calc(1.25rem + env(safe-area-inset-right));
+}
+.retk-shelf__top {
+  display: flex; align-items: center; justify-content: space-between; gap: .5rem;
+  padding-top: calc(1rem + env(safe-area-inset-top)); padding-right: calc(.75rem + env(safe-area-inset-right)); padding-bottom: .5rem;
+}
+.retk-brand { display: inline-flex; align-items: center; gap: .625rem; margin: 0; font-size: 1.875rem; line-height: 1; font-weight: 800; font-stretch: 85%; }
+.retk-shelf__actions { display: flex; align-items: center; gap: .375rem; }
+.retk-shelf .offline-line { padding: .5rem 0 0; text-align: start; color: var(--retk-ink-2); }
+.retk-shelf__end { margin: 2.5rem 0 0; color: var(--retk-ink-2); font-size: .9375rem; }
+.retk-shelf__now { list-style: none; margin: .75rem 0 0; padding: 0; display: grid; gap: .75rem; }
+/* On the shelf a cover's picture has its own height and the band takes what its
+   text needs, so a longer name never eats the photo and a row's photos align. */
+.retk-shelf .retk-cover__art { flex: none; }
+.retk-shelf .retk-cover__band { flex: 1 0 auto; }
+.retk-shelf__now .retk-cover__art { height: 12rem; }
+/* Under the trip under way the next one is lower, until they stand side by side. */
+.retk-shelf__now li + li .retk-cover__art { height: 8rem; }
+.retk-cover-link--top .retk-cover__title { font-size: 2.125rem; line-height: .95; font-stretch: 85%; }
+.retk-cover-link--top .retk-cover__facts { font-size: .9375rem; }
+
+.retk-year { margin-top: 2.5rem; }
+.retk-year--inner { margin-top: 1.25rem; }
+.retk-year__head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin-bottom: .875rem; }
+.retk-year__head h2, .retk-year__head h3, .retk-fold__label { margin: 0; font-size: 1.75rem; line-height: 1.1; font-weight: 800; font-stretch: 85%; }
+.retk-year__head h3 { font-size: 1.375rem; }
+.retk-year__head > span, .retk-fold__count { color: var(--retk-ink-2); font-size: .9375rem; }
+
+/* Two covers a row on a phone, three from 600px, four from 1024px with the
+   year's latest trip leading at double width. */
+.retk-covers { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+.retk-covers .retk-cover__art { aspect-ratio: 1; }
+.retk-covers.has-lead > li:first-child { grid-column: 1 / -1; }
+.retk-covers.has-lead > li:first-child .retk-cover__art { aspect-ratio: 3 / 2; }
+.retk-covers.has-lead > li:first-child .retk-cover__title { font-size: 1.875rem; }
+@media (min-width: 600px) {
+  .retk-covers { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .retk-shelf__now .retk-cover__art { height: 20rem; }
+  .retk-shelf__now li + li .retk-cover__art { height: 16rem; }
+  /* The lead takes two of the columns, its picture as tall as its row's. */
+  .retk-covers.has-lead > li:first-child { grid-column: span 2; }
+  .retk-covers .retk-cover__art { height: 17rem; }
+}
+
+.retk-folds { margin-top: 2.5rem; border-bottom: 1px solid var(--retk-line); }
+.retk-fold h2 { margin: 0; font-size: inherit; }
+.retk-fold__head {
+  display: flex; align-items: center; gap: 1rem; width: 100%; min-height: 4rem; padding: 0;
+  border: 0; border-top: 1px solid var(--retk-line); background: none; text-align: start;
+}
+.retk-fold__count { margin-inline-start: auto; font-weight: 400; }
+.retk-fold__head .retk-icon { transition: rotate .15s ease; }
+.retk-fold__head[aria-expanded="true"] .retk-icon { rotate: 180deg; }
+.retk-fold > div:not([hidden]) { padding-bottom: 1.5rem; }
+
+@media (min-width: 1024px) {
+  .retk-shelf__top, .retk-shelf__main { padding-left: clamp(1.25rem, 4vw, 4rem); padding-right: clamp(1.25rem, 4vw, 4rem); }
+  .retk-shelf__top { padding-top: 1.5rem; }
+  .retk-brand { font-size: 2.25rem; }
+  .retk-shelf__now { grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 1rem; margin-top: 1.5rem; }
+  .retk-shelf__now li + li .retk-cover__art { height: 20rem; }
+  .retk-cover-link--top .retk-cover__title { font-size: 3rem; }
+  .retk-year { margin-top: 3.5rem; }
+  .retk-year__head h2, .retk-fold__label { font-size: 2.5rem; }
+  .retk-covers { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
+  .retk-cover__title, .retk-covers.has-lead > li:first-child .retk-cover__title { font-size: 1.875rem; }
+  .retk-cover__band { padding: 1rem 1.25rem 1.25rem; }
+  .retk-fold__head { min-height: 5rem; }
+}
+
+/* A picked photo in place of the drawing (ADR-010 point 2): it fills the art, cropped. */
+.retk-cover__photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+
+/* Mälestus, the look-back (ADR-015, MemoryPage.tsx): full width under the header. */
+.retk-main--memory { padding-left: 0; padding-right: 0; }
+.retk--framed { min-height: 0; }
+.retk-memory { position: relative; }
+.retk-memory__hero { position: relative; height: min(36rem, 78vh); }
+.retk-memory__hero .retk-cover { border-radius: 0; }
+.retk-memory__hero .retk-cover__band { gap: .375rem; padding: 1.25rem calc(1.25rem + env(safe-area-inset-right)) 1.5rem calc(1.25rem + env(safe-area-inset-left)); }
+/* Over a photo the band is a flat scrim, so the title reads on any picture. */
+.retk-cover--hero.has-photo .retk-cover__art { position: absolute; inset: 0; }
+.retk-cover--hero.has-photo .retk-cover__band { position: absolute; left: 0; right: 0; bottom: 0; background: rgba(23, 18, 15, .72); color: #F6EFE6; }
+.retk-memory__dates { font-size: 1rem; font-weight: 500; }
+.retk-memory__title { margin: 0; font-size: clamp(2.5rem, 13vw, 3.75rem); line-height: .92; font-weight: 800; font-stretch: 82%; overflow-wrap: anywhere; }
+
+/* The trip's numbers on its colour: two a row, one where the screen is very narrow. */
+.retk-memory__stats {
+  margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem 1rem;
+  padding: 1.75rem calc(1.25rem + env(safe-area-inset-right)) 1.75rem calc(1.25rem + env(safe-area-inset-left));
+  background: var(--retk-trip); color: var(--retk-on-trip);
+}
+.retk-memory__stats > div { display: flex; flex-direction: column-reverse; gap: .125rem; min-width: 0; }
+.retk-memory__stats dt { font-size: .9375rem; }
+.retk-memory__stats dd { margin: 0; font-size: clamp(2rem, 11vw, 2.75rem); line-height: 1; font-weight: 800; font-stretch: 85%; overflow-wrap: anywhere; }
+@media (max-width: 299px) { .retk-memory__stats { grid-template-columns: minmax(0, 1fr); } }
+
+.retk-memory__body {
+  display: flex; flex-direction: column; gap: 3rem; padding: 2.5rem calc(1.25rem + env(safe-area-inset-right)) 0 calc(1.25rem + env(safe-area-inset-left));
+}
+.retk-memory__body h2 { margin: 0 0 1rem; font-size: 1.625rem; line-height: 1.1; font-weight: 750; font-stretch: 90%; }
+.retk-memory__route-row { display: flex; flex-direction: column; gap: 1.5rem; }
+.retk-memory__map { display: block; width: 100%; height: auto; overflow: visible; }
+.retk-memory__road { fill: none; stroke: var(--retk-trip); stroke-width: 3.2; stroke-linecap: round; stroke-linejoin: round; }
+.retk-memory__jump { fill: none; stroke: var(--retk-ink-2); stroke-width: 1.6; stroke-dasharray: 5 4; }
+.retk-memory__dot { fill: var(--retk-ground); stroke: var(--retk-ink); stroke-width: 2; }
+.retk-memory__map text { font-family: var(--retk-sans); font-size: 12px; font-weight: 600; fill: var(--retk-ink); }
+
+.retk-stamps { list-style: none; margin: 0 -1.25rem; padding: .5rem 1.25rem; display: flex; gap: .625rem; overflow-x: auto; }
+.retk-stamps > li { flex: none; }
+.retk-stamp { display: block; width: 6.5rem; height: 6.5rem; color: var(--retk-trip); }
+.retk-stamp__edge { fill: none; stroke: currentColor; stroke-width: 2.5; }
+.retk-stamp__edge--thin { stroke-width: 1; }
+.retk-stamp__fill { fill: currentColor; }
+.retk-stamp--disc .retk-stamp__edge--dash { stroke: var(--retk-on-trip); stroke-width: 1.5; stroke-dasharray: 3 4; }
+.retk-stamp text { font-family: var(--retk-sans); text-anchor: middle; fill: currentColor; }
+.retk-stamp--disc text { fill: var(--retk-on-trip); }
+.retk-stamp__name { font-weight: 800; }
+.retk-stamp__date { font-weight: 600; }
+
+.retk-memory__daylist { display: flex; flex-direction: column; gap: 2.5rem; }
+.retk-memory__day { display: flex; flex-direction: column; gap: .75rem; }
+.retk-memory__day header { display: flex; flex-direction: column; gap: .125rem; }
+.retk-memory__day-line { font-size: .875rem; font-weight: 600; color: var(--retk-ink-2); }
+.retk-memory__day h3 { margin: 0; font-size: 1.375rem; line-height: 1.15; font-weight: 700; }
+.retk-memory__day p { margin: .25rem 0 0; color: var(--retk-ink-2); }
+.retk-memory__photos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; }
+.retk-memory__photos:empty { display: none; }
+.retk-memory__day-body { display: flex; flex-direction: column; gap: 1.25rem; }
+.retk-memory__day-body:empty { display: none; }
+.retk-entry { display: flex; flex-direction: column; gap: .5rem; }
+.retk-entry h4 { margin: 0; font-size: 1.125rem; font-weight: 700; }
+.retk-memory__day .retk-entry p { margin: 0; max-width: 65ch; color: var(--retk-ink); white-space: pre-line; overflow-wrap: anywhere; }
+.retk-memory__photo { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: var(--retk-radius); background: var(--retk-chip); }
+.retk-memory__photo:first-child { grid-column: 1 / -1; aspect-ratio: 4 / 5; }
+.retk-memory__photo:nth-child(2):last-child { grid-column: 1 / -1; aspect-ratio: 3 / 2; }
+.retk-memory__rows { list-style: none; margin: 0; padding: 0; border-bottom: 1px solid var(--retk-line); }
+.retk-memory__rows > li {
+  display: grid; grid-template-columns: 3.5rem minmax(0, 1fr) auto; gap: .75rem; align-items: baseline;
+  padding: .75rem 0; border-top: 1px solid var(--retk-line);
+}
+.retk-memory__row-when, .retk-memory__row-km { color: var(--retk-ink-2); font-size: .9375rem; }
+.retk-memory__row-title { display: block; overflow-wrap: anywhere; }
+.retk-memory__row-sub { display: block; color: var(--retk-ink-2); font-size: .9375rem; overflow-wrap: anywhere; }
+
+.retk-memory__end { display: flex; flex-direction: column; gap: 2.5rem; }
+.retk-memory__bye { margin: 0; padding: 1.5rem 0 .5rem; border-top: 1px solid var(--retk-line); color: var(--retk-trip); font-size: 2.25rem; line-height: 1; font-weight: 800; font-stretch: 85%; }
+.retk-memory__most p { margin: 0 0 .75rem; font-size: 1.125rem; }
+.retk-memory__most strong { color: var(--retk-trip); font-weight: 700; }
+.retk-memory__total { display: flex; flex-direction: column; gap: .375rem; padding-top: 1.25rem; border-top: 1px solid var(--retk-line); }
+.retk-memory__total-label { color: var(--retk-ink-2); font-size: .9375rem; }
+.retk-memory__total-sum { font-size: 1.875rem; line-height: 1.1; font-weight: 800; font-stretch: 85%; }
+.retk-memory__money { align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
+.retk-memory__actions { display: flex; flex-direction: column; gap: .625rem; margin-top: 1rem; }
+.retk-memory__share, .retk-memory__plan {
+  display: flex; align-items: center; justify-content: center; min-height: 52px; border-radius: 999px;
+  font-size: 1.0625rem; font-weight: 700; text-decoration: none;
+}
+.retk-memory__share { border: 0; background: var(--retk-brand); color: var(--retk-on-brand); }
+.retk-memory__plan { border: 1.5px solid var(--retk-line); font-weight: 600; }
+.retk-memory__copied:empty { display: none; }
+.retk-memory__copied { color: var(--retk-ink-2); font-size: .9375rem; text-align: center; }
+
+@media (min-width: 600px) {
+  .retk-memory__photo:first-child { aspect-ratio: 4 / 3; }
+}
+
+@media (min-width: 1024px) {
+  .retk-main.retk-main--memory { max-width: none; padding: 0 0 4rem; }
+  .retk-memory__hero { height: min(42.5rem, 80vh); }
+  .retk-memory__hero .retk-cover__band { padding: 2rem clamp(1.25rem, 4vw, 4rem) 3rem; }
+  .retk-memory__dates { font-size: 1.25rem; }
+  .retk-memory__title { font-size: clamp(3.5rem, 8vw, 7.5rem); line-height: .88; font-stretch: 80%; }
+  .retk-memory__stats { padding: 2.5rem clamp(1.25rem, 4vw, 4rem); gap: 1.5rem; }
+  .retk-memory__stats dt { font-size: 1.0625rem; }
+  .retk-memory__stats dd { font-size: 4.5rem; line-height: .9; font-stretch: 82%; }
+  .retk-memory__body { width: min(100%, 1280px); margin: 0 auto; gap: 5rem; padding: 5rem clamp(1.25rem, 4vw, 4rem) 0; }
+  .retk-memory__body h2 { font-size: 2.75rem; font-weight: 800; font-stretch: 85%; margin-bottom: 1.25rem; }
+  .retk-memory__route-row { flex-direction: row; align-items: center; gap: 3rem; }
+  .retk-memory__map { flex: 3 1 0; min-width: 0; }
+  .retk-memory__map text { font-size: 9px; }
+  .retk-stamps { flex: 2 1 0; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; justify-items: center; overflow: visible; }
+  .retk-stamp { width: 7.5rem; height: 7.5rem; }
+  .retk-memory__daylist { gap: 4rem; }
+  .retk-memory__day { flex-direction: row; gap: 2.5rem; }
+  .retk-memory__day header { flex: 1 1 0; }
+  .retk-memory__day h3 { font-size: 2rem; line-height: 1; font-weight: 800; font-stretch: 88%; }
+  .retk-memory__day p { font-size: 1.0625rem; }
+  .retk-memory__day-body { flex: 3 1 0; min-width: 0; }
+  .retk-memory__photo:first-child { aspect-ratio: 3 / 2; }
+  .retk-memory__rows { columns: 2; column-gap: 2rem; }
+  .retk-memory__rows > li { break-inside: avoid; }
+  .retk-memory__end { flex-direction: row; gap: 3rem; }
+  .retk-memory__bye { font-size: 4rem; padding-top: 3rem; }
+  .retk-memory__most { flex: 2 1 0; }
+  .retk-memory__most p { font-size: 1.375rem; }
+  .retk-memory__total { flex: 1 1 0; align-self: flex-start; padding: 1.75rem; border: 0; border-radius: var(--retk-radius); background: var(--retk-surface); }
+  .retk-memory__total-sum { font-size: 3.5rem; line-height: .9; }
+}
+@media (min-width: 1200px) {
+  .retk-memory__stats { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+/* On screen the plan waits unseen at the sheet's width, so its map draws to fit (RetkTrip's PrintPlan). */
+@media screen {
+  .retk-print { visibility: hidden; width: calc(var(--print-sheet-px) * 1px); height: 0; contain: paint; }
+}
+
+/* While printing the plan stands in for the view (usePrinting). */
+@media print {
+  .retk { min-height: 0; background: #FFFFFF; color: #141816; }
+  .retk-top, .retk-bar, .retk-nav, .retk-main { display: none; }
+}
+
+/* A stay's name that opens its sheet. */
+.retk-chip__link { padding: 0; border: 0; background: none; color: inherit; font: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+
+/* A photo that opens: the button is the photo's box. */
+button.retk-photo { padding: 0; border: 0; color: inherit; cursor: zoom-in; }
+.retk-photo > img { display: block; width: 100%; height: 100%; border-radius: inherit; object-fit: cover; }
+.retk-memory__open { position: absolute; inset: 0; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
+
+/* The photo viewer: a day's photos whole on the dark of the nav, one to a screen. */
+.retk-viewer {
+  position: fixed; inset: 0; width: 100%; max-width: none; height: 100dvh; max-height: none; margin: 0; padding: 0; border: 0;
+  overflow: hidden; background: #17120F; color: #F6EFE6;
+}
+.retk-viewer__strip {
+  display: flex; width: 100%; height: 100%; margin: 0; padding: 0; list-style: none;
+  overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior: contain; scrollbar-width: none;
+}
+.retk-viewer__strip > li { flex: 0 0 100%; display: flex; align-items: center; justify-content: center; scroll-snap-align: start; scroll-snap-stop: always; }
+.retk-viewer__strip p { margin: 0; padding: 0 4rem; text-align: center; }
+.retk-viewer__strip img { display: block; max-width: 100%; max-height: 100dvh; object-fit: contain; }
+.retk-viewer__title {
+  position: absolute; left: calc(1rem + env(safe-area-inset-left)); bottom: calc(1rem + env(safe-area-inset-bottom)); margin: 0;
+  padding: .375rem .75rem; border-radius: 8px; background: rgba(23, 18, 15, .72); font-weight: 700;
+}
+.retk-viewer__title span { margin-left: .5rem; font-weight: 500; }
+.retk-viewer__close, .retk-viewer__turn {
+  position: absolute; display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px;
+  border: 0; border-radius: 50%; background: rgba(23, 18, 15, .72); color: inherit; cursor: pointer;
+}
+.retk-viewer__close { top: calc(.75rem + env(safe-area-inset-top)); right: calc(.75rem + env(safe-area-inset-right)); }
+.retk-viewer__turn { top: calc(50% - 22px); }
+.retk-viewer__turn.is-before { left: calc(.75rem + env(safe-area-inset-left)); }
+.retk-viewer__turn.is-after { right: calc(.75rem + env(safe-area-inset-right)); }
+@media (prefers-reduced-motion: no-preference) { .retk-viewer__strip { scroll-behavior: smooth; } }
+
+/* A phone's day ends on its map and the way to the day before and after. */
+.retk-daymap { margin-top: 1.5rem; }
+/* Edge to edge, as Kaart's map is. */
+.retk-daymap__map {
+  height: 20rem; margin: 0 calc(-1.25rem - env(safe-area-inset-right)) 0 calc(-1.25rem - env(safe-area-inset-left));
+  background: var(--retk-chip);
+}
+.retk-pager { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: .5rem; margin: 1.5rem 0 1rem; }
+.retk-pager__link {
+  display: flex; align-items: center; gap: .375rem; min-width: 0; min-height: 44px; padding: .625rem .75rem;
+  border-radius: var(--retk-radius); background: var(--retk-chip); color: inherit; text-decoration: none;
+}
+.retk-pager__link--next { grid-column: 2; justify-content: flex-end; text-align: end; }
+.retk-pager__link > span { display: flex; flex-direction: column; min-width: 0; }
+.retk-pager__word { font-size: .8125rem; color: var(--retk-ink-2); }
+.retk-pager__title { font-weight: 700; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.retk-sheet__meal { margin: 0; font-size: 1rem; }
+.retk-sheet__meal a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }

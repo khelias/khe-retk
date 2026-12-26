@@ -1,0 +1,2092 @@
+{
+  "trip": {
+    "id": 5,
+    "title": "Norra fjordid",
+    "description": "Trollid Lillehammeris, praamisõit Geirangeri fjordil, gondel Loenis ja Flåmi raudtee. Lennukiga Oslosse, rendiautoga üle mägede Bergenisse.\n\nEelarve: Kroonides makstu on arvutatud eurodeks ja ümardatud.",
+    "start_date": "2025-07-05",
+    "end_date": "2025-07-12",
+    "cover_image": null,
+    "currency": "EUR"
+  },
+  "members": null,
+  "days": [
+    {
+      "id": 1,
+      "day_number": 1,
+      "date": "2025-07-05",
+      "title": "Oslost Lillehammerisse",
+      "assignments": [
+        {
+          "id": 1,
+          "order_index": 1,
+          "notes": "Toyota Corolla universaal. Kohvrid mahtusid napilt ära.",
+          "assignment_time": "13:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 1,
+            "lat": 60.19315,
+            "lng": 11.09682,
+            "address": "Oslo Airport, Edvard Munchs veg, Gardermoen",
+            "notes": null,
+            "image_url": null,
+            "website": "https://www.hertz.no/",
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Rendiauto"
+          }
+        },
+        {
+          "id": 2,
+          "order_index": 3,
+          "notes": "1994. aasta taliolümpia suusahüppemäed. Ronisime treppi mööda üles; suurem luges astmeid ja läks poole peal sassi.",
+          "assignment_time": "18:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 2,
+            "lat": 61.12518,
+            "lng": 10.48695,
+            "address": "Lysgårdsbakkene Hoppanlegg, Birkebeinervegen 122, Lillehammer",
+            "notes": null,
+            "image_url": null,
+            "website": "https://www.olympiaparken.no/en",
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Päeva põhiasi"
+              }
+            ],
+            "name": "Olümpia hüppemägi"
+          }
+        },
+        {
+          "id": 23,
+          "order_index": 901,
+          "notes": "Kaks suurt pitsat ja pikk vaidlus ananassi üle.",
+          "assignment_time": "19:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 23,
+            "lat": null,
+            "lng": null,
+            "address": "Storgata 69, Lillehammer",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Peppes Pizza"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "id": 1,
+          "text": "Sõit Lillehammerisse",
+          "time": "Kell ~14:00\nKaks tundi mööda E6 teed, suure osa ajast piki Mjøsa järve. Väiksem magas järve maha.",
+          "icon": null,
+          "sort_order": 2
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "day_number": 2,
+      "date": "2025-07-06",
+      "title": "Trollide juures Hunderfossenis",
+      "assignments": [
+        {
+          "id": 3,
+          "order_index": 1,
+          "notes": "Hiiglaslik troll, muinasjutuloss ja pere parvesõit. Suurem tuli parvelt läbimärjana ja läks kohe uuesti järjekorda.",
+          "assignment_time": "10:00",
+          "assignment_end_time": "17:00",
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 3,
+            "lat": 61.22585,
+            "lng": 10.43574,
+            "address": "Hunderfossen Eventyrpark, Fossekrovegen 22, Fåberg",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Päeva põhiasi"
+              }
+            ],
+            "name": "Hunderfosseni muinasjutupark"
+          }
+        },
+        {
+          "id": 4,
+          "order_index": 2,
+          "notes": "Väiksem sõitis väikese John Deere’iga ringi ringi järel ega tahtnud rooli kellelegi anda.",
+          "assignment_time": "14:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 4,
+            "lat": null,
+            "lng": null,
+            "address": null,
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Tipphetk"
+              }
+            ],
+            "name": "Traktorirada"
+          }
+        },
+        {
+          "id": 24,
+          "order_index": 902,
+          "notes": null,
+          "assignment_time": "08:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 24,
+            "lat": null,
+            "lng": null,
+            "address": "Scandic Lillehammer Hotel, Turisthotellvegen 6, Lillehammer",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Hommikusöök Scandicus"
+          }
+        },
+        {
+          "id": 26,
+          "order_index": 904,
+          "notes": null,
+          "assignment_time": "12:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 26,
+            "lat": null,
+            "lng": null,
+            "address": "Hunderfossen Eventyrpark, Fossekrovegen 22, Fåberg",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Lõuna pargis"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "id": 2,
+          "text": "Hotelli bassein",
+          "time": "Kell ~18:30\nKäisime sisebasseini ja õuebasseini vahet, kuni lastel olid huuled sinised.",
+          "icon": null,
+          "sort_order": 3
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "day_number": 3,
+      "date": "2025-07-07",
+      "title": "Üle mägede Geirangerisse",
+      "assignments": [
+        {
+          "id": 5,
+          "order_index": 1,
+          "notes": "Järjekord ulatus õue. Kaneelisaiad sõime murul vana tumedast puidust püstpalkkiriku kõrval.",
+          "assignment_time": "11:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 5,
+            "lat": 61.83787,
+            "lng": 8.56724,
+            "address": "Bakeriet i Lom, Sognefjellsvegen 7, Lom",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Tipphetk"
+              }
+            ],
+            "name": "Pagarikoda Lomis"
+          }
+        },
+        {
+          "id": 6,
+          "order_index": 2,
+          "notes": "Tasuline mäetee viis 1500 meetri kõrgusele, Geirangeri fjordi kohale. Üleval oli juulis lund ja lapsed tegid lühikestes pükstes lumesõda.",
+          "assignment_time": "15:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 6,
+            "lat": 62.04888,
+            "lng": 7.26919,
+            "address": "Geiranger Skywalk Dalsnibba, Nibbevegen, Geiranger",
+            "notes": null,
+            "image_url": null,
+            "website": "https://www.geirangerfjord.no/geiranger-skywalk-dalsnibba-2",
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Päeva põhiasi"
+              }
+            ],
+            "name": "Dalsnibba vaateplatvorm"
+          }
+        },
+        {
+          "id": 7,
+          "order_index": 3,
+          "notes": "Tasuta vaatekalju tee ääres. All oli fjord ja küla, kruiisilaev paistis nagu vannimänguasi.",
+          "assignment_time": "16:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 7,
+            "lat": 62.08987,
+            "lng": 7.22315,
+            "address": "Flydalsjuvet, Geirangervegen, Geiranger",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Tipphetk"
+              }
+            ],
+            "name": "Flydalsjuvet"
+          }
+        },
+        {
+          "id": 8,
+          "order_index": 4,
+          "notes": "Šokolaadi tehti sealsamas vanas paadikuuris. Suurem julges proovida pruunjuustuga kommi, väiksem mitte.",
+          "assignment_time": "16:45",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 8,
+            "lat": 62.1019,
+            "lng": 7.20633,
+            "address": "Geiranger Sjokolade, Geirangervegen, Geiranger",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Šokolaadipood"
+          }
+        },
+        {
+          "id": 25,
+          "order_index": 903,
+          "notes": null,
+          "assignment_time": "08:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 25,
+            "lat": null,
+            "lng": null,
+            "address": "Scandic Lillehammer Hotel, Turisthotellvegen 6, Lillehammer",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Hommikusöök Scandicus"
+          }
+        },
+        {
+          "id": 27,
+          "order_index": 905,
+          "notes": null,
+          "assignment_time": "12:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 27,
+            "lat": null,
+            "lng": null,
+            "address": "Sognefjellsvegen 7, Lom",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Bakeriet i Lom"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "id": 3,
+          "text": "Hütt fjordi ääres",
+          "time": "Kell ~17:30\nKeetsime pastat ja sõime verandal, lapsed viskasid pärast kive vette.",
+          "icon": null,
+          "sort_order": 5
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "day_number": 4,
+      "date": "2025-07-08",
+      "title": "Praamiga fjordil, gondliga mäkke",
+      "assignments": [
+        {
+          "id": 9,
+          "order_index": 0,
+          "notes": "Seitsme õe juga ja mahajäetud mäetalud libisesid otse teki kõrvalt mööda. Lapsed lugesid jugasid ja said kahe peale kaks eri tulemust.",
+          "assignment_time": "10:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 9,
+            "lat": 62.10347,
+            "lng": 7.2036,
+            "address": "Geiranger ferjekai, Geiranger",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Tipphetk"
+              }
+            ],
+            "name": "Autopraam Geirangerist"
+          }
+        },
+        {
+          "id": 10,
+          "order_index": 1,
+          "notes": null,
+          "assignment_time": "11:05",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 10,
+            "lat": 62.08744,
+            "lng": 6.87041,
+            "address": "Hellesylt ferjekai, Hellesylt",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Maale Hellesyltis"
+          }
+        },
+        {
+          "id": 11,
+          "order_index": 3,
+          "notes": "Viie minutiga fjordi äärest 1011 meetri kõrgusele Hoveni mäele. Üles sõites pigistas väiksem silmad kinni, alla sõites seisis ninaga vastu klaasi.",
+          "assignment_time": "16:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "walking",
+          "place": {
+            "id": 11,
+            "lat": 61.88015,
+            "lng": 6.83662,
+            "address": "Loen Skylift, Fjordvegen, Loen",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Päeva põhiasi"
+              }
+            ],
+            "name": "Loen Skylift"
+          }
+        },
+        {
+          "id": 28,
+          "order_index": 906,
+          "notes": null,
+          "assignment_time": null,
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 28,
+            "lat": null,
+            "lng": null,
+            "address": "Fjordvegen, Loen",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Shopping"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Varud"
+              }
+            ],
+            "name": "Joker Loen"
+          }
+        },
+        {
+          "id": 29,
+          "order_index": 907,
+          "notes": "Aknalaud, burgerid ja mägipitsa. Alla sõitsime alles pärast magustoitu.",
+          "assignment_time": "17:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 29,
+            "lat": null,
+            "lng": null,
+            "address": "Loen",
+            "notes": null,
+            "image_url": null,
+            "website": "https://en.loenskylift.no/restaurant",
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Hoven Restaurant"
+          }
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": 5,
+      "day_number": 5,
+      "date": "2025-07-09",
+      "title": "Liustike juurest Flåmi",
+      "assignments": [
+        {
+          "id": 12,
+          "order_index": 1,
+          "notes": "Sinakas liustikukeel paistis juba parklasse. Tasuta peatus.",
+          "assignment_time": "10:45",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 12,
+            "lat": 61.48491,
+            "lng": 6.7545,
+            "address": "Bøyabreen viewpoint, Fv5, Fjærland",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Tipphetk"
+              }
+            ],
+            "name": "Bøyabreeni liustik"
+          }
+        },
+        {
+          "id": 13,
+          "order_index": 2,
+          "notes": "Sai katsuda päris liustikujääd ja teha sellega katseid. Väiksem hoidis jäätükki käes, kuni sõrmed olid punased.",
+          "assignment_time": "11:15",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 13,
+            "lat": 61.42335,
+            "lng": 6.7634,
+            "address": "Norsk Bremuseum, Fjærlandsfjorden, Fjærland",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Päeva põhiasi"
+              }
+            ],
+            "name": "Norra liustikumuuseum"
+          }
+        },
+        {
+          "id": 14,
+          "order_index": 4,
+          "notes": "24,5 kilomeetrit mäe sees. Tagaistmel oodati kolme sinise valgusega koobassaali nagu rongipeatusi.",
+          "assignment_time": "15:15",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 14,
+            "lat": null,
+            "lng": null,
+            "address": null,
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Tipphetk"
+              }
+            ],
+            "name": "Lærdali tunnel"
+          }
+        },
+        {
+          "id": 30,
+          "order_index": 908,
+          "notes": null,
+          "assignment_time": "12:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 30,
+            "lat": null,
+            "lng": null,
+            "address": "Norsk Bremuseum, Fjærlandsfjorden, Fjærland",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Liustikumuuseumi kohvik"
+          }
+        },
+        {
+          "id": 31,
+          "order_index": 909,
+          "notes": null,
+          "assignment_time": "18:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 31,
+            "lat": null,
+            "lng": null,
+            "address": "Flåmsbrygga Hotel, A-Feltvegen 25, Flåm",
+            "notes": null,
+            "image_url": null,
+            "website": "https://en.flamsbrygga.no/",
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Fjord Bistro Flåm"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "id": 4,
+          "text": "Praam Mannheller–Fodnes",
+          "time": "Kell ~14:30\nVeerand tundi üle Sognefjordi haru, just nii palju aega, et autost välja tuule kätte minna.",
+          "icon": null,
+          "sort_order": 3
+        },
+        {
+          "id": 5,
+          "text": "Hotell Flåmi sadamas",
+          "time": "Kell ~16:00",
+          "icon": null,
+          "sort_order": 5
+        },
+        {
+          "id": 6,
+          "text": "Teemaksud",
+          "time": "Maanteedel ja Mannheller–Fodnes praamil loeti maks auto numbrimärgilt ning rendifirma võttis selle hiljem kaardilt.",
+          "icon": "🚗",
+          "sort_order": -1
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "day_number": 6,
+      "date": "2025-07-10",
+      "title": "Flåmi raudtee ja Stegastein",
+      "assignments": [
+        {
+          "id": 15,
+          "order_index": 0,
+          "notes": "Tunniga fjordi äärest Myrdali, 867 meetri kõrgusele, ja sama teed tagasi. Kjosfosseni joa juures tantsis kivide vahel metsahaldjas ja väiksem tahtis teada, kus ta talvel elab.",
+          "assignment_time": "09:35",
+          "assignment_end_time": "11:43",
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "transit",
+          "place": {
+            "id": 15,
+            "lat": 60.86295,
+            "lng": 7.11318,
+            "address": "Flåm stasjon, A-Feltvegen, Flåm",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Päeva põhiasi"
+              }
+            ],
+            "name": "Flåmi raudtee"
+          }
+        },
+        {
+          "id": 16,
+          "order_index": 1,
+          "notes": "Jaama kõrval ja tasuta. Suurem ei uskunud, et enamik tunneleid raiuti käsitsi.",
+          "assignment_time": "12:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "walking",
+          "place": {
+            "id": 16,
+            "lat": 60.86295,
+            "lng": 7.11318,
+            "address": "Flåm stasjon, A-Feltvegen, Flåm",
+            "notes": null,
+            "image_url": null,
+            "website": "https://www.norwaysbest.com/en/flam/things-to-do/flam-railway-museum",
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Raudteemuuseum"
+          }
+        },
+        {
+          "id": 17,
+          "order_index": 2,
+          "notes": "Puidust sild ulatus mäenõlvalt tühjusesse, 650 meetrit fjordi kohal. Päris otsa läks väiksem ainult süles.",
+          "assignment_time": "16:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 17,
+            "lat": 60.90863,
+            "lng": 7.21177,
+            "address": "Stegastein, Aurlandsvangen",
+            "notes": null,
+            "image_url": null,
+            "website": "https://www.nasjonaleturistveger.no/en/routes/aurlandsfjellet/stegastein",
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Tipphetk"
+              }
+            ],
+            "name": "Stegasteini vaateplatvorm"
+          }
+        },
+        {
+          "id": 32,
+          "order_index": 910,
+          "notes": null,
+          "assignment_time": "08:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 32,
+            "lat": null,
+            "lng": null,
+            "address": "Flåmsbrygga Hotel, A-Feltvegen 25, Flåm",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Hommikusöök Flåmsbryggas"
+          }
+        },
+        {
+          "id": 34,
+          "order_index": 912,
+          "notes": "Lapsed vahtisid tuld rohkem kui taldrikut.",
+          "assignment_time": "18:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 34,
+            "lat": null,
+            "lng": null,
+            "address": "A-Feltvegen, Flåm",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Ægir BryggeriPub"
+          }
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": 7,
+      "day_number": 7,
+      "date": "2025-07-11",
+      "title": "Bergen ja trollimets",
+      "assignments": [
+        {
+          "id": 18,
+          "order_index": 1,
+          "notes": "Otse maantee ääres Vossi lähedal, jalasirutuseks.",
+          "assignment_time": "10:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 18,
+            "lat": 60.7261,
+            "lng": 6.48578,
+            "address": "Tvindefossen, Voss",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Tipphetk"
+              }
+            ],
+            "name": "Tvindefosseni juga"
+          }
+        },
+        {
+          "id": 19,
+          "order_index": 2,
+          "notes": "Hansakaupmeeste viltuvajunud puumajad ja nende vahel kitsad käigud, kuhu lapsed kogu aeg ära kadusid.",
+          "assignment_time": "14:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "walking",
+          "place": {
+            "id": 19,
+            "lat": 60.39773,
+            "lng": 5.32293,
+            "address": "Bryggen, Bergen",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Tipphetk"
+              }
+            ],
+            "name": "Bryggen"
+          }
+        },
+        {
+          "id": 20,
+          "order_index": 3,
+          "notes": "Üleval ootas suur mänguväljak ja trollimets. Lapsed ronisid kaks tundi, meie vaatasime linna.",
+          "assignment_time": "15:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "transit",
+          "place": {
+            "id": 20,
+            "lat": 60.39641,
+            "lng": 5.32856,
+            "address": "Fløibanen, Vetrlidsallmenningen, Bergen",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Päeva põhiasi"
+              }
+            ],
+            "name": "Köisraudteega Fløyeni mäele"
+          }
+        },
+        {
+          "id": 33,
+          "order_index": 911,
+          "notes": null,
+          "assignment_time": "08:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 33,
+            "lat": null,
+            "lng": null,
+            "address": "Flåmsbrygga Hotel, A-Feltvegen 25, Flåm",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Hommikusöök Flåmsbryggas"
+          }
+        },
+        {
+          "id": 35,
+          "order_index": 913,
+          "notes": null,
+          "assignment_time": "13:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 35,
+            "lat": null,
+            "lng": null,
+            "address": "Fisketorget, Torget, Bergen",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Bergeni kalaturg"
+          }
+        },
+        {
+          "id": 36,
+          "order_index": 914,
+          "notes": "Põhjapõdravorst pohlamoosiga. Väiksem võttis tavalise.",
+          "assignment_time": "18:45",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 36,
+            "lat": null,
+            "lng": null,
+            "address": "Kong Oscars gate 1, Bergen",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Trekroneren"
+          }
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": 8,
+      "day_number": 8,
+      "date": "2025-07-12",
+      "title": "Helsingi kaudu koju",
+      "assignments": [
+        {
+          "id": 21,
+          "order_index": 0,
+          "notes": "Jätsime auto Fleslandi lennujaama, pool tundi kesklinnast.",
+          "assignment_time": "08:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 21,
+            "lat": 60.28835,
+            "lng": 5.23206,
+            "address": "Bergen Airport Flesland, Flyplassvegen 555, Bergen",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Auto tagasi"
+          }
+        },
+        {
+          "id": 22,
+          "order_index": 1,
+          "notes": "Suurem sai aknakoha ja otsis alt fjorde, kuni pilved ette tulid.",
+          "assignment_time": "10:50",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "transit",
+          "place": {
+            "id": 22,
+            "lat": 60.28835,
+            "lng": 5.23206,
+            "address": "Bergen Airport Flesland, Flyplassvegen 555, Bergen",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Päeva põhiasi"
+              }
+            ],
+            "name": "Lend Helsingisse"
+          }
+        },
+        {
+          "id": 37,
+          "order_index": 915,
+          "notes": null,
+          "assignment_time": "07:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 37,
+            "lat": null,
+            "lng": null,
+            "address": "Hotel Norge by Scandic, Nedre Ole Bulls plass 4, Bergen",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Hommikusöök Hotel Norges"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "id": 7,
+          "text": "Teemaksud",
+          "time": "Maanteedel ja Mannheller–Fodnes praamil loeti maks auto numbrimärgilt ning rendifirma võttis selle hiljem kaardilt.",
+          "icon": "🚗",
+          "sort_order": -1
+        }
+      ]
+    }
+  ],
+  "accommodations": [
+    {
+      "id": 1,
+      "place_id": 501,
+      "start_day_id": 1,
+      "end_day_id": 3,
+      "check_in": null,
+      "check_out": null,
+      "confirmation": null,
+      "notes": "Tuba: Kaks üheinimesevoodit ja lahtikäiv diivan.\nMaja: Täielikult uuendatud 2015–2017. Sise- ja välibassein.\nParkimine: Tasuta, hotelli juures.",
+      "place_name": "Scandic Lillehammer Hotel, peretuba",
+      "place_address": "Scandic Lillehammer Hotel, Turisthotellvegen 6, Lillehammer",
+      "place_image": null,
+      "place_lat": 61.1173,
+      "place_lng": 10.47707
+    },
+    {
+      "id": 2,
+      "place_id": 502,
+      "start_day_id": 3,
+      "end_day_id": 4,
+      "check_in": null,
+      "check_out": null,
+      "confirmation": null,
+      "notes": "Tuba: 35 m²: kaks magamistuba, kummaski kaheinimesevoodi.\nHütis: Köök, pesumasin, põrandaküte ja veranda.\nParkimine: Hüti kõrval.",
+      "place_name": "Geirangerfjorden Feriesenter, Premium-hütt",
+      "place_address": "Geirangerfjorden Feriesenter, Ørnevegen, Geiranger",
+      "place_image": null,
+      "place_lat": 62.11496,
+      "place_lng": 7.18432
+    },
+    {
+      "id": 3,
+      "place_id": 503,
+      "start_day_id": 4,
+      "end_day_id": 5,
+      "check_in": "15:00",
+      "check_out": "12:00",
+      "confirmation": null,
+      "notes": "Tuba: 48 m²: magamistoas kaks voodit kõrvuti, elutoas diivanvoodi lastele, täisköök.\nMaja: Korterid valmisid 2020.\nParkimine: Tasuta, otse maja ees.",
+      "place_name": "Loen Apartments, ühe magamistoaga korter",
+      "place_address": "Loen Apartments, Fjordvegen 1100, Loen",
+      "place_image": null,
+      "place_lat": 61.86804,
+      "place_lng": 6.85085
+    },
+    {
+      "id": 4,
+      "place_id": 504,
+      "start_day_id": 5,
+      "end_day_id": 7,
+      "check_in": "15:00",
+      "check_out": "11:00",
+      "confirmation": null,
+      "notes": "Tuba: 27 m²: kaks kaheinimesevoodit ja kitsas diivanvoodi, rõdu fjordi poole.\nMaja: Toad on täielikult uuendatud 2021.\nParkimine: Hotelli juures, kohti on vähe.",
+      "place_name": "Flåmsbrygga Hotel, peretuba rõduga",
+      "place_address": "Flåmsbrygga Hotel, A-Feltvegen 25, Flåm",
+      "place_image": null,
+      "place_lat": 60.86389,
+      "place_lng": 7.11763
+    },
+    {
+      "id": 5,
+      "place_id": 505,
+      "start_day_id": 7,
+      "end_day_id": 8,
+      "check_in": null,
+      "check_out": null,
+      "confirmation": null,
+      "notes": "Tuba: Kaks laia voodit.\nMaja: Põhjalik uuendus, taasavatud 2018.\nParkimine: Hotelli majas, tasuline.",
+      "place_name": "Hotel Norge by Scandic, peretuba",
+      "place_address": "Hotel Norge by Scandic, Nedre Ole Bulls plass 4, Bergen",
+      "place_image": null,
+      "place_lat": 60.39132,
+      "place_lng": 5.32335
+    }
+  ],
+  "reservations": [
+    {
+      "id": 1,
+      "day_id": 1,
+      "accommodation_id": null,
+      "assignment_id": null,
+      "title": "Lend Oslosse",
+      "type": "other",
+      "reservation_time": "2025-07-05T12:10",
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": "Poolteist tundi õhus, Norras tuli kell tund aega tagasi keerata.",
+      "url": "https://www.norwegian.com/",
+      "metadata": null,
+      "day_plan_position": 0,
+      "day_positions": {
+        "1": 0
+      },
+      "endpoints": []
+    },
+    {
+      "id": 2,
+      "day_id": 2,
+      "accommodation_id": null,
+      "assignment_id": null,
+      "title": "Sõit parki",
+      "type": "other",
+      "reservation_time": "2025-07-06T09:40",
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": "Veerand tundi põhja poole.",
+      "url": null,
+      "metadata": null,
+      "day_plan_position": 0,
+      "day_positions": {
+        "2": 0
+      },
+      "endpoints": []
+    },
+    {
+      "id": 3,
+      "day_id": 2,
+      "accommodation_id": null,
+      "assignment_id": 3,
+      "title": "Hunderfossen Eventyrpark",
+      "type": "activity",
+      "reservation_time": null,
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": null,
+      "url": "https://hunderfossen.no/en/",
+      "metadata": null,
+      "day_plan_position": null,
+      "day_positions": null,
+      "endpoints": []
+    },
+    {
+      "id": 4,
+      "day_id": 3,
+      "accommodation_id": null,
+      "assignment_id": null,
+      "title": "Teele",
+      "type": "other",
+      "reservation_time": "2025-07-07T08:30",
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": "Pikim sõidupäev, umbes 280 km: E6 teed Ottani ja sealt teed 15 mööda läände.",
+      "url": null,
+      "metadata": null,
+      "day_plan_position": 0,
+      "day_positions": {
+        "3": 0
+      },
+      "endpoints": []
+    },
+    {
+      "id": 5,
+      "day_id": 4,
+      "accommodation_id": null,
+      "assignment_id": 9,
+      "title": "Autopraam Geiranger–Hellesylt",
+      "type": "activity",
+      "reservation_time": null,
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": null,
+      "url": "https://www.fjordtours.com/en/norway/transportation/car-ferry/geiranger-hellesylt",
+      "metadata": null,
+      "day_plan_position": null,
+      "day_positions": null,
+      "endpoints": []
+    },
+    {
+      "id": 6,
+      "day_id": 4,
+      "accommodation_id": null,
+      "assignment_id": null,
+      "title": "Korter Loenis",
+      "type": "other",
+      "reservation_time": "2025-07-08T15:00",
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": "Kohvrid sisse ja poest hommikusöögi kraam.",
+      "url": null,
+      "metadata": null,
+      "day_plan_position": 2,
+      "day_positions": {
+        "4": 2
+      },
+      "endpoints": []
+    },
+    {
+      "id": 7,
+      "day_id": 4,
+      "accommodation_id": null,
+      "assignment_id": 11,
+      "title": "Loen Skylift",
+      "type": "activity",
+      "reservation_time": null,
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": null,
+      "url": "https://en.loenskylift.no/",
+      "metadata": null,
+      "day_plan_position": null,
+      "day_positions": null,
+      "endpoints": []
+    },
+    {
+      "id": 8,
+      "day_id": 5,
+      "accommodation_id": null,
+      "assignment_id": null,
+      "title": "Teele",
+      "type": "other",
+      "reservation_time": "2025-07-09T08:30",
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": "Loenist Flåmi umbes 200 km, vahel üks praam.",
+      "url": null,
+      "metadata": null,
+      "day_plan_position": 0,
+      "day_positions": {
+        "5": 0
+      },
+      "endpoints": []
+    },
+    {
+      "id": 9,
+      "day_id": 5,
+      "accommodation_id": null,
+      "assignment_id": 13,
+      "title": "Norsk Bremuseum",
+      "type": "activity",
+      "reservation_time": null,
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": null,
+      "url": "https://www.bremuseum.no/",
+      "metadata": null,
+      "day_plan_position": null,
+      "day_positions": null,
+      "endpoints": []
+    },
+    {
+      "id": 10,
+      "day_id": 6,
+      "accommodation_id": null,
+      "assignment_id": 15,
+      "title": "Flåmi raudtee",
+      "type": "activity",
+      "reservation_time": null,
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": null,
+      "url": "https://www.norwaysbest.com/en/flam/flam-railway-timetable-and-fares",
+      "metadata": null,
+      "day_plan_position": null,
+      "day_positions": null,
+      "endpoints": []
+    },
+    {
+      "id": 11,
+      "day_id": 7,
+      "accommodation_id": null,
+      "assignment_id": null,
+      "title": "Sõit Bergenisse",
+      "type": "other",
+      "reservation_time": "2025-07-11T09:00",
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": "Umbes kolm tundi mööda E16 teed, tunnel tunneli järel.",
+      "url": null,
+      "metadata": null,
+      "day_plan_position": 0,
+      "day_positions": {
+        "7": 0
+      },
+      "endpoints": []
+    },
+    {
+      "id": 12,
+      "day_id": 7,
+      "accommodation_id": null,
+      "assignment_id": 20,
+      "title": "Fløibanen",
+      "type": "activity",
+      "reservation_time": null,
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": null,
+      "url": "https://www.floyen.no/en",
+      "metadata": null,
+      "day_plan_position": null,
+      "day_positions": null,
+      "endpoints": []
+    },
+    {
+      "id": 13,
+      "day_id": 8,
+      "accommodation_id": null,
+      "assignment_id": 22,
+      "title": "Finnair, Bergen → Tallinn",
+      "type": "activity",
+      "reservation_time": null,
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": null,
+      "url": "https://www.finnair.com/",
+      "metadata": null,
+      "day_plan_position": null,
+      "day_positions": null,
+      "endpoints": []
+    },
+    {
+      "id": 14,
+      "day_id": 8,
+      "accommodation_id": null,
+      "assignment_id": null,
+      "title": "Tallinnas",
+      "type": "other",
+      "reservation_time": "2025-07-12T16:55",
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": null,
+      "url": null,
+      "metadata": null,
+      "day_plan_position": 2,
+      "day_positions": {
+        "8": 2
+      },
+      "endpoints": []
+    },
+    {
+      "id": 15,
+      "day_id": null,
+      "accommodation_id": 1,
+      "assignment_id": null,
+      "title": "Scandic Lillehammer Hotel, peretuba",
+      "type": "hotel",
+      "reservation_time": null,
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": null,
+      "url": "https://www.scandichotels.com/en/hotels/scandic-lillehammer-hotel",
+      "metadata": null,
+      "day_plan_position": null,
+      "day_positions": null,
+      "endpoints": []
+    },
+    {
+      "id": 16,
+      "day_id": null,
+      "accommodation_id": 2,
+      "assignment_id": null,
+      "title": "Geirangerfjorden Feriesenter, Premium-hütt",
+      "type": "hotel",
+      "reservation_time": null,
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": null,
+      "url": "https://www.geirangerfjorden.net/en/cabins",
+      "metadata": null,
+      "day_plan_position": null,
+      "day_positions": null,
+      "endpoints": []
+    },
+    {
+      "id": 17,
+      "day_id": null,
+      "accommodation_id": 3,
+      "assignment_id": null,
+      "title": "Loen Apartments, ühe magamistoaga korter",
+      "type": "hotel",
+      "reservation_time": null,
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": null,
+      "url": "https://www.loenapartments.no/home-english",
+      "metadata": null,
+      "day_plan_position": null,
+      "day_positions": null,
+      "endpoints": []
+    },
+    {
+      "id": 18,
+      "day_id": null,
+      "accommodation_id": 4,
+      "assignment_id": null,
+      "title": "Flåmsbrygga Hotel, peretuba rõduga",
+      "type": "hotel",
+      "reservation_time": null,
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": null,
+      "url": "https://en.flamsbrygga.no/overnatting/flamsbrygga-hotell/familierom-med-balkong",
+      "metadata": null,
+      "day_plan_position": null,
+      "day_positions": null,
+      "endpoints": []
+    },
+    {
+      "id": 19,
+      "day_id": null,
+      "accommodation_id": 5,
+      "assignment_id": null,
+      "title": "Hotel Norge by Scandic, peretuba",
+      "type": "hotel",
+      "reservation_time": null,
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": null,
+      "url": "https://www.fjordnorway.com/en/eat-and-sleep/hotel-norge-by-scandic",
+      "metadata": null,
+      "day_plan_position": null,
+      "day_positions": null,
+      "endpoints": []
+    }
+  ],
+  "budget": {
+    "items": [
+      {
+        "id": 1,
+        "category": "Lennud",
+        "name": "Lend Oslosse, 4 piletit",
+        "total_price": 276,
+        "currency": "EUR",
+        "note": "Norwegian",
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 0,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "category": "Lennud",
+        "name": "Lennud koju, 4 piletit",
+        "total_price": 548,
+        "currency": "EUR",
+        "note": "Finnair",
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 1,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "category": "Auto",
+        "name": "Rendiauto, 8 päeva ja teise linna jätmise tasu",
+        "total_price": 890,
+        "currency": "EUR",
+        "note": "Hertz",
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 2,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "category": "Auto",
+        "name": "Bensiin",
+        "total_price": 124,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 3,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "category": "Auto",
+        "name": "Teemaksud ja Mannheller–Fodnes praam",
+        "total_price": 58,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 4,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "category": "Auto",
+        "name": "Parkimine Bergenis",
+        "total_price": 28,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": 505,
+        "sort_order": 5,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "category": "Majutus",
+        "name": "Scandic Lillehammer, 2 ööd",
+        "total_price": 348,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": 501,
+        "sort_order": 6,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "category": "Majutus",
+        "name": "Hütt Geirangeris, 1 öö",
+        "total_price": 196,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": 502,
+        "sort_order": 7,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "category": "Majutus",
+        "name": "Korter Loenis, 1 öö",
+        "total_price": 172,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": 503,
+        "sort_order": 8,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "category": "Majutus",
+        "name": "Flåmsbrygga, 2 ööd",
+        "total_price": 562,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": 504,
+        "sort_order": 9,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "category": "Majutus",
+        "name": "Hotel Norge, 1 öö",
+        "total_price": 265,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": 505,
+        "sort_order": 10,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "category": "Elamused",
+        "name": "Hunderfossen, 4 piletit ja parkimine",
+        "total_price": 178,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 11,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "category": "Elamused",
+        "name": "Dalsnibba mäetee",
+        "total_price": 30,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 12,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "category": "Elamused",
+        "name": "Praam Geiranger–Hellesylt, auto ja 4 inimest",
+        "total_price": 140,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 13,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "category": "Elamused",
+        "name": "Loen Skylift, 2 täiskasvanut + 1 laps",
+        "total_price": 139,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 14,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "category": "Elamused",
+        "name": "Liustikumuuseum, perepilet",
+        "total_price": 33,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 15,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "category": "Elamused",
+        "name": "Flåmi raudtee, 2 täiskasvanut + 1 laps",
+        "total_price": 162,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 16,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "category": "Elamused",
+        "name": "Fløibanen, perepilet",
+        "total_price": 40,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 17,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "category": "Toit",
+        "name": "Söök ja poeskäigud, 8 päeva",
+        "total_price": 684,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 18,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      }
+    ],
+    "by_category": {
+      "Lennud": 824,
+      "Auto": 1100,
+      "Majutus": 1543,
+      "Elamused": 722,
+      "Toit": 684
+    },
+    "total": 4873,
+    "currency": "EUR"
+  },
+  "todos": [],
+  "collab_notes": [
+    {
+      "id": 1,
+      "title": "🗺️ Valged õhtud",
+      "content": "Õhtul kella üheteistkümne ajal oli õues veel valge. Lapsed läksid magama alles siis, kui aknad kinni katsime."
+    }
+  ],
+  "collab_links": [],
+  "dayDescriptions": {
+    "1": "Lend Tallinnast, rendiauto ja olümpia hüppemägi",
+    "2": "Terve päev muinasjutupargis, õhtul hotelli bassein",
+    "3": "Lomi kaneelisaiad, lumi Dalsnibbal ja õhtu fjordi ääres",
+    "4": "Üle Geirangeri fjordi Hellesylti ja õhtusöök mäe otsas",
+    "5": "Bøyabreen, liustikumuuseum, lühike praam ja pikk tunnel",
+    "6": "Hommikul rongiga mägedesse, pärastlõunal vaateplatvorm fjordi kohal",
+    "7": "Juga tee ääres, Bryggeni puumajad ja mänguväljak linna kohal",
+    "8": "Auto tagasi ja kaks lendu Tallinna"
+  },
+  "journal": [
+    {
+      "id": 1,
+      "type": "entry",
+      "title": "Esimene õhtu hüppemäel",
+      "story": "Hüppemäe treppi mööda üles ronides lugesid mõlemad lapsed astmeid ja said eri arvu. Ülal puhus tuul ja all oli Mjøsa järv, mida õhtupäike veel valgustas. Pärast lendu ja pikka autosõitu jäime hotellis kohe magama.",
+      "entry_date": "2025-07-05",
+      "location_lat": null,
+      "location_lng": null,
+      "is_draft": false,
+      "dismissed": false,
+      "sort_order": 0,
+      "photos": []
+    },
+    {
+      "id": 2,
+      "type": "entry",
+      "title": "Troll ja traktor",
+      "story": "Hunderfossenis oli kõige suurem troll, aga lastele jäi kõige rohkem meelde traktorirada. Õhtul basseinis said huuled siniseks ja kõik olid nõus, et see oli hea päev.",
+      "entry_date": "2025-07-06",
+      "location_lat": null,
+      "location_lng": null,
+      "is_draft": false,
+      "dismissed": false,
+      "sort_order": 0,
+      "photos": []
+    },
+    {
+      "id": 3,
+      "type": "entry",
+      "title": "Pikim sõidupäev",
+      "story": "Lomi pagarikoja järjekord oli pikk, aga kaneelisai oli seda väärt. Dalsnibba tipus oli juulis lund ja lapsed mängisid lumesõda lühikestes pükstes. Õhtul sõime hütiverandal ja fjord oli täiesti vaikne.",
+      "entry_date": "2025-07-07",
+      "location_lat": null,
+      "location_lng": null,
+      "is_draft": false,
+      "dismissed": false,
+      "sort_order": 0,
+      "photos": []
+    },
+    {
+      "id": 4,
+      "type": "entry",
+      "title": "Praam ja gondel",
+      "story": "Kui sõidaksime uuesti, paneksime praamile soojemad jakid: tekil oli juulis tuuline. Loenis viis gondel meid tuhande meetri kõrgusele ja alla tulles oli õhtusöök mäe otsas juba kindel plaan.",
+      "entry_date": "2025-07-08",
+      "location_lat": null,
+      "location_lng": null,
+      "is_draft": false,
+      "dismissed": false,
+      "sort_order": 0,
+      "photos": []
+    },
+    {
+      "id": 5,
+      "type": "entry",
+      "title": "Rong mägedesse",
+      "story": "Kjosfosseni joa juures peatub Flåmi raudtee korraks ja kivide vahel tantsib metsahaldjas, kes on tegelikult näitleja. Suurem kahtlustas seda kohe, väiksem uskus lõpuni. Stegasteini sillal ei tahtnud ta aga enam kellegi süles olla.",
+      "entry_date": "2025-07-10",
+      "location_lat": null,
+      "location_lng": null,
+      "is_draft": false,
+      "dismissed": false,
+      "sort_order": 0,
+      "photos": []
+    },
+    {
+      "id": 6,
+      "type": "entry",
+      "title": "Bergen ja trollimets",
+      "story": "Bryggeni kitsastes käikudes kadusid lapsed pidevalt silmist. Fløyeni mäel ronisid nad kaks tundi trollimetsas ja meie vaatasime linna. Paremat viimast päeva poleks osanud tellida.",
+      "entry_date": "2025-07-11",
+      "location_lat": null,
+      "location_lng": null,
+      "is_draft": false,
+      "dismissed": false,
+      "sort_order": 0,
+      "photos": []
+    }
+  ]
+}

@@ -1,0 +1,2181 @@
+{
+  "trip": {
+    "id": 1,
+    "title": "Lapimaa",
+    "description": "Jõuluvana polaarjoonel, huskyd, põhjapõdrad ja lumeliumäed. Laevaga Helsingisse, öörongiga Rovaniemisse ja rendiautoga Levisse.\n\nEelarve: Plaan 9.12 seisuga: makstud summad on täpsed, toit ja kütus hinnang. Makseseis on Raha all.",
+    "start_date": "2026-12-05",
+    "end_date": "2026-12-12",
+    "cover_image": null,
+    "currency": "EUR"
+  },
+  "members": null,
+  "days": [
+    {
+      "id": 1,
+      "day_number": 1,
+      "date": "2026-12-05",
+      "title": "Laevaga Helsingisse, öörongiga põhja",
+      "assignments": [
+        {
+          "id": 1,
+          "order_index": 0,
+          "notes": "D-terminalist. Auto jäi koju, Lapis sõidame rendiautoga.",
+          "assignment_time": "10:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "transit",
+          "place": {
+            "id": 1,
+            "lat": 59.44349,
+            "lng": 24.76674,
+            "address": "Tallinna Sadama D-terminal, Lootsi 13, Tallinn",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "MyStar väljub Tallinnast"
+          }
+        },
+        {
+          "id": 2,
+          "order_index": 1,
+          "notes": "Trammiga sadamast kesklinna, kohvrid jäid õhtuni peajaama.",
+          "assignment_time": "13:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "transit",
+          "place": {
+            "id": 2,
+            "lat": 60.17155,
+            "lng": 24.94059,
+            "address": "Helsingin päärautatieasema, Kaivokatu 1, Helsinki",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Kohvrid jaama hoiukappi"
+          }
+        },
+        {
+          "id": 3,
+          "order_index": 2,
+          "notes": "Jõuluturg Senaatintoril. Lapsed sõitsid tasuta karussellil kolm korda.",
+          "assignment_time": "14:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "walking",
+          "place": {
+            "id": 3,
+            "lat": 60.16951,
+            "lng": 24.95227,
+            "address": "Senaatintori, Helsinki",
+            "notes": null,
+            "image_url": null,
+            "website": "https://tuomaanmarkkinat.fi/",
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Tipphetk"
+              }
+            ],
+            "name": "Tuomaan Markkinat"
+          }
+        },
+        {
+          "id": 4,
+          "order_index": 3,
+          "notes": "Santa Claus Express peajaamast. Lapsed said ülemised voodid ja vaatasid aknast lumist metsa.",
+          "assignment_time": "19:29",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "transit",
+          "place": {
+            "id": 4,
+            "lat": 60.17155,
+            "lng": 24.94059,
+            "address": "Helsingin päärautatieasema, Kaivokatu 1, Helsinki",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Päeva põhiasi"
+              }
+            ],
+            "name": "Öörong Rovaniemisse"
+          }
+        },
+        {
+          "id": 25,
+          "order_index": 901,
+          "notes": null,
+          "assignment_time": "13:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 25,
+            "lat": null,
+            "lng": null,
+            "address": "Fazer Café Kluuvikatu 3, Helsinki",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Fazer Café Kluuvikatu"
+          }
+        },
+        {
+          "id": 26,
+          "order_index": 902,
+          "notes": "Laud võeti kohe pärast Pasilat.",
+          "assignment_time": "20:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 26,
+            "lat": null,
+            "lng": null,
+            "address": null,
+            "notes": null,
+            "image_url": null,
+            "website": "https://www.vr.fi/en/night-trains",
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Restoranvagun"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "id": 1,
+          "text": "Öö rongis",
+          "time": "öö",
+          "icon": null,
+          "sort_order": 4
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "day_number": 2,
+      "date": "2026-12-06",
+      "title": "Jõuluvana juures polaarjoonel",
+      "assignments": [
+        {
+          "id": 5,
+          "order_index": 0,
+          "notes": "Rong jõudis graafikus, väljas oli pakane ja veel täiesti pime.",
+          "assignment_time": "07:20",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "transit",
+          "place": {
+            "id": 5,
+            "lat": 66.49824,
+            "lng": 25.70532,
+            "address": "Rovaniemen rautatieasema, Ratakatu 3, Rovaniemi",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Rovaniemi"
+          }
+        },
+        {
+          "id": 6,
+          "order_index": 2,
+          "notes": "Hertzi Toyota RAV4, talverehvid ja mootori eelsoojendi juhe.",
+          "assignment_time": "08:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 6,
+            "lat": 66.5581,
+            "lng": 25.82795,
+            "address": "Rovaniemi Airport, Lentokentäntie 1, Rovaniemi",
+            "notes": null,
+            "image_url": null,
+            "website": "https://www.hertz.fi/",
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Rendiauto"
+          }
+        },
+        {
+          "id": 7,
+          "order_index": 3,
+          "notes": "Kohtumine Jõuluvanaga on tasuta, pilt maksab. Järjekord oli pool tundi, väiksem rääkis kogu aja ise.",
+          "assignment_time": "11:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "walking",
+          "place": {
+            "id": 7,
+            "lat": 66.54336,
+            "lng": 25.84835,
+            "address": "Santa Claus Office, Santa Claus Village, Rovaniemi",
+            "notes": null,
+            "image_url": null,
+            "website": "https://santaclausvillage.info/",
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Päeva põhiasi"
+              }
+            ],
+            "name": "Jõuluvana kontor"
+          }
+        },
+        {
+          "id": 8,
+          "order_index": 4,
+          "notes": "Valge joon küla platsil. Mõlemad lapsed hüppasid sellest üle ja tagasi.",
+          "assignment_time": "12:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 8,
+            "lat": null,
+            "lng": null,
+            "address": null,
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Tipphetk"
+              }
+            ],
+            "name": "Polaarjoon"
+          }
+        },
+        {
+          "id": 27,
+          "order_index": 903,
+          "notes": "Esimesel hommikul eraldi tasu, kotid jäid vastuvõttu.",
+          "assignment_time": "08:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 27,
+            "lat": null,
+            "lng": null,
+            "address": "Santa Claus Village, Rovaniemi",
+            "notes": null,
+            "image_url": null,
+            "website": "https://www.santaclausholidayvillage.fi/restaurants/christmas-house-restaurant",
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Christmas House Restaurant"
+          }
+        },
+        {
+          "id": 28,
+          "order_index": 904,
+          "notes": null,
+          "assignment_time": null,
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 28,
+            "lat": null,
+            "lng": null,
+            "address": "Pukinpolku 3, Rovaniemi",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Santa's Salmon Place"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "id": 5,
+          "text": "Talvel roolis",
+          "time": "Rendiautol on talverehvid ja mootori eelsoojendi juhe. Kui on alla −15 °C, ühenda see ööseks parkla pistikupessa. Põhjapõdrad seisavad teel ega kiirusta: hämaras ja pimedas sõida aeglasemalt.",
+          "icon": "🚗",
+          "sort_order": -1
+        },
+        {
+          "id": 8,
+          "text": "Soome iseseisvuspäev",
+          "time": "6. detsember on Soomes riigipüha: poed on lühemalt lahti, Jõuluvana küla töötab tavapäraselt.",
+          "icon": "🗺️",
+          "sort_order": -1
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "day_number": 3,
+      "date": "2026-12-07",
+      "title": "Huskyd Sinettäs",
+      "assignments": [
+        {
+          "id": 9,
+          "order_index": 1,
+          "notes": "Suurem juhtis koos isaga kelku, väiksem sõitis kelgus. Kõige rohkem meeldisid lastele kutsikad.",
+          "assignment_time": "10:00",
+          "assignment_end_time": "12:30",
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 9,
+            "lat": 66.61467,
+            "lng": 25.44973,
+            "address": "Bearhill Husky, Viiksojantie 192, Rovaniemi",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Päeva põhiasi"
+              }
+            ],
+            "name": "Husky perekonnaretk"
+          }
+        },
+        {
+          "id": 10,
+          "order_index": 2,
+          "notes": "Lõuna sama maja Hesburgeris, poest toit kaheks õhtuks.",
+          "assignment_time": "13:15",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 10,
+            "lat": 66.51857,
+            "lng": 25.75312,
+            "address": "K-Citymarket Rovaniemi, Pulkamontie 1, Rovaniemi",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "K-Citymarket"
+          }
+        },
+        {
+          "id": 29,
+          "order_index": 905,
+          "notes": null,
+          "assignment_time": "07:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 29,
+            "lat": null,
+            "lng": null,
+            "address": "Santa Claus Village, Rovaniemi",
+            "notes": null,
+            "image_url": null,
+            "website": "https://www.santaclausholidayvillage.fi/restaurants/christmas-house-restaurant",
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Christmas House Restaurant"
+          }
+        },
+        {
+          "id": 32,
+          "order_index": 908,
+          "notes": null,
+          "assignment_time": "12:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 32,
+            "lat": null,
+            "lng": null,
+            "address": "Hesburger, Pulkamontie 1, Rovaniemi",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Hesburger, K-Citymarket"
+          }
+        },
+        {
+          "id": 33,
+          "order_index": 909,
+          "notes": null,
+          "assignment_time": "18:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 33,
+            "lat": null,
+            "lng": null,
+            "address": "Valtakatu 20, Rovaniemi",
+            "notes": null,
+            "image_url": null,
+            "website": "https://www.nili.fi/",
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Ravintola Nili"
+          }
+        },
+        {
+          "id": 35,
+          "order_index": 911,
+          "notes": "Kaks õhtusööki suvilasse ja varu rongiks.",
+          "assignment_time": null,
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 35,
+            "lat": null,
+            "lng": null,
+            "address": "Pulkamontie 1, Rovaniemi",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Shopping"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Varud"
+              }
+            ],
+            "name": "K-Citymarket Rovaniemi"
+          }
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": 4,
+      "day_number": 4,
+      "date": "2026-12-08",
+      "title": "SantaPark ja põhjapõdrad",
+      "assignments": [
+        {
+          "id": 11,
+          "order_index": 0,
+          "notes": "Lumeliumäed olid laste päralt, täiskasvanud jõid jääbaaris kuuma mustsõstramahla.",
+          "assignment_time": "10:00",
+          "assignment_end_time": "12:00",
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "walking",
+          "place": {
+            "id": 11,
+            "lat": 66.54234,
+            "lng": 25.84578,
+            "address": "Snowman World, Joulumaantie 5, Rovaniemi",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Tipphetk"
+              }
+            ],
+            "name": "Snowman World"
+          }
+        },
+        {
+          "id": 12,
+          "order_index": 1,
+          "notes": "Päkapikukool, piparkookide kaunistamine ja võlurong koopas maa all. Lapsed said päkapikudiplomi.",
+          "assignment_time": "13:45",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 12,
+            "lat": 66.53925,
+            "lng": 25.79719,
+            "address": "SantaPark, Tarvantie 1, Rovaniemi",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Päeva põhiasi"
+              }
+            ],
+            "name": "SantaPark"
+          }
+        },
+        {
+          "id": 30,
+          "order_index": 906,
+          "notes": null,
+          "assignment_time": "07:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 30,
+            "lat": null,
+            "lng": null,
+            "address": "Santa Claus Village, Rovaniemi",
+            "notes": null,
+            "image_url": null,
+            "website": "https://www.santaclausholidayvillage.fi/restaurants/christmas-house-restaurant",
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Christmas House Restaurant"
+          }
+        },
+        {
+          "id": 34,
+          "order_index": 910,
+          "notes": null,
+          "assignment_time": "12:15",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 34,
+            "lat": null,
+            "lng": null,
+            "address": "Santa Claus Village, Rovaniemi",
+            "notes": null,
+            "image_url": null,
+            "website": "https://www.santaclausholidayvillage.fi/restaurants/christmas-house-restaurant",
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Christmas House Restaurant"
+          }
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": 5,
+      "day_number": 5,
+      "date": "2026-12-09",
+      "title": "Rovaniemist Levisse",
+      "assignments": [
+        {
+          "id": 13,
+          "order_index": 0,
+          "notes": "Lapsed saadavad kaardi iseendale. Punasest postkastist jõuab see koju jõuludeks.",
+          "assignment_time": "09:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "walking",
+          "place": {
+            "id": 13,
+            "lat": 66.54353,
+            "lng": 25.84542,
+            "address": "Santa Claus Main Post Office, Tähtikuja 1, Rovaniemi",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Tipphetk"
+              }
+            ],
+            "name": "Jõuluvana peapostkontor"
+          }
+        },
+        {
+          "id": 14,
+          "order_index": 3,
+          "notes": "Viimane suur peatus enne Levit.",
+          "assignment_time": "14:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 14,
+            "lat": 67.66066,
+            "lng": 24.90523,
+            "address": "ABC Kittilä, Valtatie 68, Kittilä",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Lõuna Kittiläs"
+          }
+        },
+        {
+          "id": 15,
+          "order_index": 5,
+          "notes": "Liumägi, kaks lastebasseini ja soe välibassein. Viimane sisenemine kell 19.",
+          "assignment_time": "16:00",
+          "assignment_end_time": "19:00",
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 15,
+            "lat": null,
+            "lng": null,
+            "address": null,
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Päeva põhiasi"
+              }
+            ],
+            "name": "Water World"
+          }
+        },
+        {
+          "id": 31,
+          "order_index": 907,
+          "notes": null,
+          "assignment_time": "07:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 31,
+            "lat": null,
+            "lng": null,
+            "address": "Santa Claus Village, Rovaniemi",
+            "notes": null,
+            "image_url": null,
+            "website": "https://www.santaclausholidayvillage.fi/restaurants/christmas-house-restaurant",
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Christmas House Restaurant"
+          }
+        },
+        {
+          "id": 36,
+          "order_index": 912,
+          "notes": null,
+          "assignment_time": "12:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 36,
+            "lat": null,
+            "lng": null,
+            "address": "Valtatie 68, Kittilä",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "ABC Kittilä"
+          }
+        },
+        {
+          "id": 37,
+          "order_index": 913,
+          "notes": null,
+          "assignment_time": "19:15",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 37,
+            "lat": null,
+            "lng": null,
+            "address": "Burger King, Levintie 1590, Levi",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Burger King, Levi Hotel Spa"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "id": 2,
+          "text": "Sõit Levisse",
+          "time": "Kell ~12:00\nTee 79 põhja, umbes kaks ja pool tundi. Põhjapõdrad seisavad teel, hämaras aeglasemalt.",
+          "icon": null,
+          "sort_order": 2
+        },
+        {
+          "id": 3,
+          "text": "Check-in Levi Hotel Spas",
+          "time": "Kell ~15:00",
+          "icon": null,
+          "sort_order": 4
+        },
+        {
+          "id": 6,
+          "text": "Talvel roolis",
+          "time": "Rendiautol on talverehvid ja mootori eelsoojendi juhe. Kui on alla −15 °C, ühenda see ööseks parkla pistikupessa. Põhjapõdrad seisavad teel ega kiirusta: hämaras ja pimedas sõida aeglasemalt.",
+          "icon": "🚗",
+          "sort_order": -1
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "day_number": 6,
+      "date": "2026-12-10",
+      "title": "Suusatund ja virmaliste ootel",
+      "assignments": [
+        {
+          "id": 16,
+          "order_index": 0,
+          "notes": "Eratund kahele lapsele. Suusad ja kiivrid laenutusest samas majas, ole kohal 9:30.",
+          "assignment_time": "10:00",
+          "assignment_end_time": "11:30",
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 16,
+            "lat": 67.76638,
+            "lng": 24.85954,
+            "address": "Levi South Point, Tievantie 2, Levi",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Päeva põhiasi"
+              }
+            ],
+            "name": "Laste suusatund"
+          }
+        },
+        {
+          "id": 17,
+          "order_index": 1,
+          "notes": "Kui lastel jaksu on. Pilet tuleb uuesti osta.",
+          "assignment_time": "15:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 17,
+            "lat": null,
+            "lng": null,
+            "address": null,
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": 84,
+            "currency": "EUR",
+            "tags": [
+              {
+                "name": "Varuvariant"
+              }
+            ],
+            "name": "Water World uuesti"
+          }
+        },
+        {
+          "id": 18,
+          "order_index": 2,
+          "notes": "Hotellist viis minutit jalgsi jääle. Enne vaata virmaliste prognoosi ja pilvi; pilves ööl jää ära.",
+          "assignment_time": "21:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "walking",
+          "place": {
+            "id": 18,
+            "lat": 67.79612,
+            "lng": 24.79045,
+            "address": "Immeljärvi, Levi",
+            "notes": null,
+            "image_url": null,
+            "website": "https://en.ilmatieteenlaitos.fi/auroras-and-space-weather",
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Tipphetk"
+              }
+            ],
+            "name": "Virmaliste ootel Immeljärvel"
+          }
+        },
+        {
+          "id": 38,
+          "order_index": 914,
+          "notes": null,
+          "assignment_time": "08:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 38,
+            "lat": null,
+            "lng": null,
+            "address": "Levi Hotel Spa, Levintie 1590, Levi",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Hommikusöök Ahkus"
+          }
+        },
+        {
+          "id": 40,
+          "order_index": 916,
+          "notes": null,
+          "assignment_time": "12:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 40,
+            "lat": null,
+            "lng": null,
+            "address": null,
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Kotipizza Levi"
+          }
+        },
+        {
+          "id": 41,
+          "order_index": 917,
+          "notes": "Laud on broneeritud.",
+          "assignment_time": "18:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 41,
+            "lat": null,
+            "lng": null,
+            "address": "Levi Hotel Spa, Levintie 1590, Levi",
+            "notes": null,
+            "image_url": null,
+            "website": "https://www.levihotelspa.fi/en/restaurants/",
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Ravintola Kekäle"
+          }
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": 7,
+      "day_number": 7,
+      "date": "2026-12-11",
+      "title": "Levist tagasi öörongile",
+      "assignments": [
+        {
+          "id": 19,
+          "order_index": 1,
+          "notes": "Teaduskeskus ja muuseum: virmaliste saal, Arktika loomad ja Lapi elu. Lõunaks Lapi puhvet samas majas.",
+          "assignment_time": "12:30",
+          "assignment_end_time": "16:00",
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 19,
+            "lat": 66.50754,
+            "lng": 25.72598,
+            "address": "Arktikum, Pohjoisranta 4, Rovaniemi",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Päeva põhiasi"
+              }
+            ],
+            "name": "Arktikum"
+          }
+        },
+        {
+          "id": 20,
+          "order_index": 2,
+          "notes": "Paak täis, auto lennujaama parklasse.",
+          "assignment_time": "18:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 20,
+            "lat": 66.5581,
+            "lng": 25.82795,
+            "address": "Rovaniemi Airport, Lentokentäntie 1, Rovaniemi",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Rendiauto tagasi"
+          }
+        },
+        {
+          "id": 21,
+          "order_index": 4,
+          "notes": "Rovaniemi jaamast, Helsingis kell 9:15.",
+          "assignment_time": "21:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "transit",
+          "place": {
+            "id": 21,
+            "lat": 66.49824,
+            "lng": 25.70532,
+            "address": "Rovaniemen rautatieasema, Ratakatu 3, Rovaniemi",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Öörong Helsingisse"
+          }
+        },
+        {
+          "id": 39,
+          "order_index": 915,
+          "notes": null,
+          "assignment_time": "08:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 39,
+            "lat": null,
+            "lng": null,
+            "address": "Levi Hotel Spa, Levintie 1590, Levi",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Hommikusöök Ahkus"
+          }
+        },
+        {
+          "id": 42,
+          "order_index": 918,
+          "notes": null,
+          "assignment_time": "12:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 42,
+            "lat": null,
+            "lng": null,
+            "address": "Arktikum, Pohjoisranta 4, Rovaniemi",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Arktikumi kohvik"
+          }
+        },
+        {
+          "id": 43,
+          "order_index": 919,
+          "notes": null,
+          "assignment_time": "17:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 43,
+            "lat": null,
+            "lng": null,
+            "address": "Hesburger, Maakuntakatu 29, Rovaniemi",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Hesburger, Maakuntakatu"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "id": 4,
+          "text": "Öö rongis",
+          "time": "öö",
+          "icon": null,
+          "sort_order": 5
+        },
+        {
+          "id": 7,
+          "text": "Talvel roolis",
+          "time": "Rendiautol on talverehvid ja mootori eelsoojendi juhe. Kui on alla −15 °C, ühenda see ööseks parkla pistikupessa. Põhjapõdrad seisavad teel ega kiirusta: hämaras ja pimedas sõida aeglasemalt.",
+          "icon": "🚗",
+          "sort_order": -1
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "day_number": 8,
+      "date": "2026-12-12",
+      "title": "Helsingi kaudu koju",
+      "assignments": [
+        {
+          "id": 22,
+          "order_index": 0,
+          "notes": "Kohvrid jaama hoiukappi kuni lõunani.",
+          "assignment_time": "09:15",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "transit",
+          "place": {
+            "id": 22,
+            "lat": 60.17155,
+            "lng": 24.94059,
+            "address": "Helsingin päärautatieasema, Kaivokatu 1, Helsinki",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Helsingi peajaam"
+          }
+        },
+        {
+          "id": 23,
+          "order_index": 1,
+          "notes": "Kolmandal korrusel on lasteosakond ja suured aknad Töölönlahe poole. Tasuta.",
+          "assignment_time": "10:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "walking",
+          "place": {
+            "id": 23,
+            "lat": 60.17394,
+            "lng": 24.93798,
+            "address": "Helsinki Central Library Oodi, Töölönlahdenkatu 4, Helsinki",
+            "notes": null,
+            "image_url": null,
+            "website": "https://www.oodihelsinki.fi/en/",
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Tipphetk"
+              }
+            ],
+            "name": "Oodi raamatukogu"
+          }
+        },
+        {
+          "id": 24,
+          "order_index": 2,
+          "notes": "Länsiterminaalist T2, Tallinnas 15:30. Trammiga sadamasse, ole kohal 13:00.",
+          "assignment_time": "13:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "transit",
+          "place": {
+            "id": 24,
+            "lat": 60.14964,
+            "lng": 24.9142,
+            "address": "Länsiterminaali 2, Tyynenmerenkatu 14, Helsinki",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Päeva põhiasi"
+              }
+            ],
+            "name": "Megastar koju"
+          }
+        },
+        {
+          "id": 44,
+          "order_index": 920,
+          "notes": null,
+          "assignment_time": "12:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 44,
+            "lat": null,
+            "lng": null,
+            "address": null,
+            "notes": null,
+            "image_url": null,
+            "website": "https://www.tallink.com/on-board/fleet/megastar",
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "The Chef's Kitchen, Megastar"
+          }
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "accommodations": [
+    {
+      "id": 1,
+      "place_id": 501,
+      "start_day_id": 2,
+      "end_day_id": 5,
+      "check_in": "16:00",
+      "check_out": "12:00",
+      "confirmation": null,
+      "notes": "Tuba: Uus paarismaja, 37 m²: kaks üheinimesevoodit ja kaheinimese diivanvoodi, oma saun ja kööginurk.\nHommikusöök: Hinnas, Christmas House restoranis 7–10.\nParkimine: Tasuta, oma parkla.",
+      "place_name": "Santa Claus Holiday Village, Superior Plus suvila",
+      "place_address": "Santa Claus Holiday Village, Tähtikuja 2, 96930 Rovaniemi",
+      "place_image": null,
+      "place_lat": 66.54303,
+      "place_lng": 25.84489
+    },
+    {
+      "id": 2,
+      "place_id": 502,
+      "start_day_id": 5,
+      "end_day_id": 7,
+      "check_in": null,
+      "check_out": null,
+      "confirmation": null,
+      "notes": "Tuba: 64 m²: kaheinimesevoodi magamisosas ja diivanvoodi elutoas, oma saun.\nParkimine: Hotelli hoovis, 15 € päev; elektriauto laadija.\nMajas: Water World, Burger King, Classic Pizza ja restoran Kekäle.",
+      "place_name": "Levi Hotel Spa, Sammal-sviit",
+      "place_address": "Levi Hotel Spa, Levintie 1590, 99130 Levi",
+      "place_image": null,
+      "place_lat": 67.80377,
+      "place_lng": 24.80324
+    }
+  ],
+  "reservations": [
+    {
+      "id": 1,
+      "day_id": 1,
+      "accommodation_id": null,
+      "assignment_id": 1,
+      "title": "MyStar, Tallinn → Helsinki",
+      "type": "activity",
+      "reservation_time": null,
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": null,
+      "url": "https://www.tallink.com/on-board/fleet/mystar",
+      "metadata": null,
+      "day_plan_position": null,
+      "day_positions": null,
+      "endpoints": []
+    },
+    {
+      "id": 2,
+      "day_id": 1,
+      "accommodation_id": null,
+      "assignment_id": 4,
+      "title": "VR öörongid",
+      "type": "activity",
+      "reservation_time": null,
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": null,
+      "url": "https://www.vr.fi/en/santa-claus-express",
+      "metadata": null,
+      "day_plan_position": null,
+      "day_positions": null,
+      "endpoints": []
+    },
+    {
+      "id": 3,
+      "day_id": 2,
+      "accommodation_id": null,
+      "assignment_id": null,
+      "title": "Taksoga lennujaama",
+      "type": "other",
+      "reservation_time": "2026-12-06T07:40",
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": "Kümme kilomeetrit, autorent on lennujaamas.",
+      "url": null,
+      "metadata": null,
+      "day_plan_position": 1,
+      "day_positions": {
+        "2": 1
+      },
+      "endpoints": []
+    },
+    {
+      "id": 4,
+      "day_id": 2,
+      "accommodation_id": null,
+      "assignment_id": null,
+      "title": "Check-in suvilas",
+      "type": "other",
+      "reservation_time": "2026-12-06T16:00",
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": "Kotid olid hommikust saati vastuvõtus. Õhtul oma saun.",
+      "url": null,
+      "metadata": null,
+      "day_plan_position": 5,
+      "day_positions": {
+        "2": 5
+      },
+      "endpoints": []
+    },
+    {
+      "id": 5,
+      "day_id": 3,
+      "accommodation_id": null,
+      "assignment_id": null,
+      "title": "Sõit kennelisse",
+      "type": "other",
+      "reservation_time": "2026-12-07T09:25",
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": "Pool tundi läände, tee 79 kaudu.",
+      "url": null,
+      "metadata": null,
+      "day_plan_position": 0,
+      "day_positions": {
+        "3": 0
+      },
+      "endpoints": []
+    },
+    {
+      "id": 6,
+      "day_id": 3,
+      "accommodation_id": null,
+      "assignment_id": 9,
+      "title": "Bearhill Husky",
+      "type": "activity",
+      "reservation_time": null,
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": null,
+      "url": "https://www.bearhillhusky.com/",
+      "metadata": null,
+      "day_plan_position": null,
+      "day_positions": null,
+      "endpoints": []
+    },
+    {
+      "id": 7,
+      "day_id": 4,
+      "accommodation_id": null,
+      "assignment_id": 11,
+      "title": "Snowman World",
+      "type": "activity",
+      "reservation_time": null,
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": null,
+      "url": "https://snowmanworld.fi/",
+      "metadata": null,
+      "day_plan_position": null,
+      "day_positions": null,
+      "endpoints": []
+    },
+    {
+      "id": 8,
+      "day_id": 4,
+      "accommodation_id": null,
+      "assignment_id": 12,
+      "title": "SantaPark ja põhjapõdrad",
+      "type": "activity",
+      "reservation_time": null,
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": null,
+      "url": "https://santapark.fi/tickets-packages/santapark-reindeer-duo-ticket/",
+      "metadata": null,
+      "day_plan_position": null,
+      "day_positions": null,
+      "endpoints": []
+    },
+    {
+      "id": 9,
+      "day_id": 4,
+      "accommodation_id": null,
+      "assignment_id": null,
+      "title": "Põhjapõdrapark",
+      "type": "other",
+      "reservation_time": "2026-12-08T16:00",
+      "reservation_end_time": "2026-12-08T17:00",
+      "confirmation_number": null,
+      "notes": "Lühike saanisõit põhjapõdraga, siis kuum mahl ja piparkoogid põdrakasvataja lõkke ääres.",
+      "url": null,
+      "metadata": null,
+      "day_plan_position": 2,
+      "day_positions": {
+        "4": 2
+      },
+      "endpoints": []
+    },
+    {
+      "id": 10,
+      "day_id": 4,
+      "accommodation_id": null,
+      "assignment_id": null,
+      "title": "Saun ja õhtusöök suvilas",
+      "type": "other",
+      "reservation_time": "2026-12-08T18:00",
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": null,
+      "url": null,
+      "metadata": null,
+      "day_plan_position": 3,
+      "day_positions": {
+        "4": 3
+      },
+      "endpoints": []
+    },
+    {
+      "id": 11,
+      "day_id": 5,
+      "accommodation_id": null,
+      "assignment_id": null,
+      "title": "Check-out",
+      "type": "other",
+      "reservation_time": "2026-12-09T11:30",
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": "Suvilast hiljemalt kell 12.",
+      "url": null,
+      "metadata": null,
+      "day_plan_position": 1,
+      "day_positions": {
+        "5": 1
+      },
+      "endpoints": []
+    },
+    {
+      "id": 12,
+      "day_id": 5,
+      "accommodation_id": null,
+      "assignment_id": 15,
+      "title": "Water World Levi",
+      "type": "activity",
+      "reservation_time": null,
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": null,
+      "url": "https://www.levihotelspa.fi/en/water-world-levi-2/",
+      "metadata": null,
+      "day_plan_position": null,
+      "day_positions": null,
+      "endpoints": []
+    },
+    {
+      "id": 13,
+      "day_id": 6,
+      "accommodation_id": null,
+      "assignment_id": 16,
+      "title": "Levi suusakool",
+      "type": "activity",
+      "reservation_time": null,
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": null,
+      "url": "https://www.levi.fi/en/ski/ski-school",
+      "metadata": null,
+      "day_plan_position": null,
+      "day_positions": null,
+      "endpoints": []
+    },
+    {
+      "id": 14,
+      "day_id": 7,
+      "accommodation_id": null,
+      "assignment_id": null,
+      "title": "Check-out ja sõit Rovaniemisse",
+      "type": "other",
+      "reservation_time": "2026-12-11T10:00",
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": "Umbes kaks ja pool tundi, valges.",
+      "url": null,
+      "metadata": null,
+      "day_plan_position": 0,
+      "day_positions": {
+        "7": 0
+      },
+      "endpoints": []
+    },
+    {
+      "id": 15,
+      "day_id": 7,
+      "accommodation_id": null,
+      "assignment_id": 19,
+      "title": "Arktikum",
+      "type": "activity",
+      "reservation_time": null,
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": null,
+      "url": "https://www.arktikum.fi/en/visit/",
+      "metadata": null,
+      "day_plan_position": null,
+      "day_positions": null,
+      "endpoints": []
+    },
+    {
+      "id": 16,
+      "day_id": 7,
+      "accommodation_id": null,
+      "assignment_id": null,
+      "title": "Taksoga jaama",
+      "type": "other",
+      "reservation_time": "2026-12-11T19:00",
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": null,
+      "url": null,
+      "metadata": null,
+      "day_plan_position": 3,
+      "day_positions": {
+        "7": 3
+      },
+      "endpoints": []
+    },
+    {
+      "id": 17,
+      "day_id": 8,
+      "accommodation_id": null,
+      "assignment_id": 24,
+      "title": "Megastar, Helsinki → Tallinn",
+      "type": "activity",
+      "reservation_time": null,
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": null,
+      "url": "https://www.tallink.com/on-board/fleet/megastar",
+      "metadata": null,
+      "day_plan_position": null,
+      "day_positions": null,
+      "endpoints": []
+    },
+    {
+      "id": 18,
+      "day_id": null,
+      "accommodation_id": 1,
+      "assignment_id": null,
+      "title": "Santa Claus Holiday Village, Superior Plus suvila",
+      "type": "hotel",
+      "reservation_time": null,
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": null,
+      "url": "https://www.santaclausholidayvillage.fi/accommodation/superior-plus-cottage",
+      "metadata": null,
+      "day_plan_position": null,
+      "day_positions": null,
+      "endpoints": []
+    },
+    {
+      "id": 19,
+      "day_id": null,
+      "accommodation_id": 2,
+      "assignment_id": null,
+      "title": "Levi Hotel Spa, Sammal-sviit",
+      "type": "hotel",
+      "reservation_time": null,
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": null,
+      "url": "https://www.levihotelspa.fi/en/rooms/",
+      "metadata": null,
+      "day_plan_position": null,
+      "day_positions": null,
+      "endpoints": []
+    }
+  ],
+  "budget": {
+    "items": [
+      {
+        "id": 1,
+        "category": "Laevad",
+        "name": "MyStar, 2 täiskasvanut + 2 last",
+        "total_price": 96,
+        "currency": "EUR",
+        "note": "Tallink",
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 0,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "category": "Laevad",
+        "name": "Megastar, 2 täiskasvanut + 2 last",
+        "total_price": 104,
+        "currency": "EUR",
+        "note": "Tallink",
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 1,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "category": "Öörongid",
+        "name": "Öörong põhja, kaks kajutit",
+        "total_price": 398,
+        "currency": "EUR",
+        "note": "VR",
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 2,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "category": "Öörongid",
+        "name": "Öörong lõunasse, kaks kajutit",
+        "total_price": 372,
+        "currency": "EUR",
+        "note": "VR",
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 3,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "category": "Majutus",
+        "name": "Suvila, 3 ööd",
+        "total_price": 1185,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": 501,
+        "sort_order": 4,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "category": "Majutus",
+        "name": "Sammal-sviit, 2 ööd",
+        "total_price": 640,
+        "currency": "EUR",
+        "note": "Vastuvõtus saabumisel.",
+        "expense_date": "2026-12-09",
+        "reservation_id": null,
+        "place_id": 502,
+        "sort_order": 5,
+        "payers": []
+      },
+      {
+        "id": 8,
+        "category": "Majutus",
+        "name": "Parkimine, 2 päeva",
+        "total_price": 30,
+        "currency": "EUR",
+        "note": "Lahkudes vastuvõtus.",
+        "expense_date": "2026-12-11",
+        "reservation_id": null,
+        "place_id": 502,
+        "sort_order": 6,
+        "payers": []
+      },
+      {
+        "id": 4,
+        "category": "Rendiauto ja kütus",
+        "name": "Rendiauto, 6 päeva",
+        "total_price": 486,
+        "currency": "EUR",
+        "note": "Hertz",
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 7,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "category": "Tegevused",
+        "name": "Pilt Jõuluvanaga",
+        "total_price": 45,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 8,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "category": "Tegevused",
+        "name": "Husky perekonnaretk, 2 + 2",
+        "total_price": 398,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 9,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "category": "Tegevused",
+        "name": "Snowman World, 4 päevapiletit",
+        "total_price": 140,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 10,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "category": "Tegevused",
+        "name": "SantaPark ja põhjapõdrad, 2 + 2",
+        "total_price": 318,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 11,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "category": "Tegevused",
+        "name": "Water World, 2 + 2",
+        "total_price": 84,
+        "currency": "EUR",
+        "note": "Kassas.",
+        "expense_date": "2026-12-09",
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 12,
+        "payers": []
+      },
+      {
+        "id": 14,
+        "category": "Tegevused",
+        "name": "Laste suusatund, 1,5 h",
+        "total_price": 165,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 13,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "category": "Tegevused",
+        "name": "Suusad ja kiivrid kahele",
+        "total_price": 64,
+        "currency": "EUR",
+        "note": "Laenutuses enne tundi.",
+        "expense_date": "2026-12-10",
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 14,
+        "payers": []
+      },
+      {
+        "id": 16,
+        "category": "Tegevused",
+        "name": "Arktikum, 2 + 2",
+        "total_price": 78,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": "2026-12-11",
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 15,
+        "payers": []
+      },
+      {
+        "id": 18,
+        "category": "Toit",
+        "name": "Toit, hinnang",
+        "total_price": 750,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 16,
+        "payers": []
+      },
+      {
+        "id": 5,
+        "category": "Tagatisrahad",
+        "name": "Rendiauto tagatis",
+        "total_price": 300,
+        "currency": "EUR",
+        "note": "Kaardil kuni auto tagastamiseni.",
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 17,
+        "payers": []
+      }
+    ],
+    "by_category": {
+      "Laevad": 200,
+      "Öörongid": 770,
+      "Majutus": 1855,
+      "Rendiauto ja kütus": 576,
+      "Tegevused": 1292,
+      "Toit": 750,
+      "Tagatisrahad": 300
+    },
+    "total": 5743,
+    "currency": "EUR"
+  },
+  "todos": [
+    {
+      "id": 1,
+      "name": "Piletid",
+      "description": "laeva- ja rongipiletid Tallinki ja VR-i äpis.",
+      "sort_order": 0,
+      "due_date": null
+    },
+    {
+      "id": 2,
+      "name": "Juhiluba",
+      "description": "mõlemal juhil kaasas, krediitkaart tagatiseks.",
+      "sort_order": 1,
+      "due_date": null
+    },
+    {
+      "id": 3,
+      "name": "Istmekõrgendused",
+      "description": "kodust kaasa, rongis ja laevas käsipagasis.",
+      "sort_order": 2,
+      "due_date": null
+    },
+    {
+      "id": 4,
+      "name": "Ujumisriided",
+      "description": "Water Worldi jaoks; käterätiku saab hotellist.",
+      "sort_order": 3,
+      "due_date": null
+    },
+    {
+      "id": 5,
+      "name": "Kirjad Jõuluvanale",
+      "description": "lapsed kirjutavad soovikirjad enne reisi valmis.",
+      "sort_order": 4,
+      "due_date": null
+    }
+  ],
+  "collab_notes": [
+    {
+      "id": 1,
+      "title": "🧳 Riided külmaks",
+      "content": "Lastele villane aluskiht, talvekombinesoon, kaks paari kindaid ja helkur. Märjad kindad kuivavad öö jooksul saunas."
+    },
+    {
+      "id": 2,
+      "title": "🚗 Lapsed autos",
+      "content": "Rovaniemist Levini on umbes kaks tundi sõitu. Istmekõrgendused on kodust kaasas, õunad ja pähklid kotis ning kõrvaklapid mõlemale lapsele, et audioraamat kaua ei katkeks."
+    }
+  ],
+  "collab_links": [
+    {
+      "id": 1,
+      "title": "Levi Hotel Spa",
+      "url": "https://www.levihotelspa.fi/en/"
+    },
+    {
+      "id": 2,
+      "title": "Rovaniemi turismiportaal",
+      "url": "https://www.visitrovaniemi.fi/"
+    },
+    {
+      "id": 3,
+      "title": "Levi külastajaportaal",
+      "url": "https://www.levi.fi/en/"
+    }
+  ],
+  "dayDescriptions": {
+    "1": "MyStar, jõuluturg Senaatintoril ja Santa Claus Express",
+    "2": "Rovaniemi hommikul, rendiauto ja Jõuluvana küla",
+    "3": "Kelgusõit kennelis, Hesburger ja Nili",
+    "4": "Lumeliumäed hommikul, päkapikukool maa all, õhtul põhjapõdrad",
+    "5": "Kaardid Jõuluvana postist, tee 79 põhja ja pärastlõuna veepargis",
+    "6": "Laste suusatund South Pointis, õhtusöök Kekäles, öösel Immeljärve jääl",
+    "7": "Arktikum Rovaniemis, auto tagasi ja öörong lõunasse",
+    "8": "Oodi raamatukogu ja Megastar Tallinna"
+  },
+  "journal": []
+}

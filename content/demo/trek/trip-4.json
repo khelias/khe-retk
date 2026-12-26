@@ -1,0 +1,1678 @@
+{
+  "trip": {
+    "id": 4,
+    "title": "Kreeta",
+    "description": "Veepark, liivarand ja soe meri Hersonissoses. Vahepeal haid CretAquariumis, Heraklioni vanalinn ja õhtusöök mägikülas.\n\nEelarve: Hotellis olid söögid, joogid, veepark ja rannatoolid toa hinna sees.",
+    "start_date": "2025-10-18",
+    "end_date": "2025-10-25",
+    "cover_image": null,
+    "currency": "EUR"
+  },
+  "members": null,
+  "days": [
+    {
+      "id": 1,
+      "day_number": 1,
+      "date": "2025-10-18",
+      "title": "Riia kaudu tagasi suvesse",
+      "assignments": [
+        {
+          "id": 1,
+          "order_index": 1,
+          "notes": "Ümberistumiseks oli kolmveerand tundi ja kohvrid jõudsid ka kaasa.",
+          "assignment_time": "07:15",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "transit",
+          "place": {
+            "id": 1,
+            "lat": 56.9234,
+            "lng": 23.97916,
+            "address": "Riga International Airport, Lidosta Rīga, Mārupe",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Riiast Kreetale"
+          }
+        },
+        {
+          "id": 2,
+          "order_index": 2,
+          "notes": "Väljas oli 25 kraadi. Taksoga Hersonissosesse kulus pool tundi.",
+          "assignment_time": "10:50",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "transit",
+          "place": {
+            "id": 2,
+            "lat": 35.33706,
+            "lng": 25.18097,
+            "address": "Heraklion International Airport Nikos Kazantzakis, Nea Alikarnassos, Heraklion",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Maandumine Heraklionis"
+          }
+        },
+        {
+          "id": 3,
+          "order_index": 3,
+          "notes": "Lapsed võtsid magamistoa kaks voodit endale, vanemad jäid elutoa diivanvooditele.",
+          "assignment_time": "15:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "transit",
+          "place": {
+            "id": 3,
+            "lat": 35.32367,
+            "lng": 25.38733,
+            "address": "Creta Maris Resort, Dimokratias, Limenas Chersonisou",
+            "notes": null,
+            "image_url": null,
+            "website": "https://www.cretamaris.gr/",
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Tuba kätte"
+          }
+        },
+        {
+          "id": 4,
+          "order_index": 4,
+          "notes": "Hotelli liivarannas, kohvrid veel lahti pakkimata. Suurem ei tahtnud veest välja tulla.",
+          "assignment_time": "16:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "walking",
+          "place": {
+            "id": 4,
+            "lat": 35.32367,
+            "lng": 25.38733,
+            "address": "Creta Maris Resort, Dimokratias, Limenas Chersonisou",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Päeva põhiasi"
+              }
+            ],
+            "name": "Esimene ujumine"
+          }
+        },
+        {
+          "id": 25,
+          "order_index": 908,
+          "notes": null,
+          "assignment_time": "19:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 25,
+            "lat": null,
+            "lng": null,
+            "address": "Creta Maris Resort, Dimokratias, Limenas Chersonisou",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Enomy puhvetrestoran"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "id": 1,
+          "text": "Miks Riia kaudu",
+          "time": "airBalticu otselennud Tallinnast Heraklioni lõppesid sel sügisel enne koolivaheaja lõppu: viimane sinna 15. oktoobril, viimane tagasi 22. oktoobril.",
+          "icon": "🗺️",
+          "sort_order": -1
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "day_number": 2,
+      "date": "2025-10-19",
+      "title": "Veepargi päev",
+      "assignments": [
+        {
+          "id": 5,
+          "order_index": 0,
+          "notes": "Suurtele torudele pääseb alates 1,20 meetrist. Suurem mahtus napilt, väiksem võttis madalama Aquatoweri basseini enda valdusse.",
+          "assignment_time": "10:00",
+          "assignment_end_time": "13:00",
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "walking",
+          "place": {
+            "id": 5,
+            "lat": 35.32367,
+            "lng": 25.38733,
+            "address": "Creta Maris Resort, Dimokratias, Limenas Chersonisou",
+            "notes": null,
+            "image_url": null,
+            "website": "https://www.cretamaris.gr/",
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Päeva põhiasi"
+              }
+            ],
+            "name": "Hotelli veepark"
+          }
+        },
+        {
+          "id": 6,
+          "order_index": 1,
+          "notes": "Promenaadil on Rooma-aegne purskkaev. Lapsed otsisid mosaiigilt kalu ja kaheksajalga, siis jalutasime edasi sadama neemele kabeli juurde.",
+          "assignment_time": "17:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "walking",
+          "place": {
+            "id": 6,
+            "lat": 35.3229,
+            "lng": 25.39295,
+            "address": "Agia Paraskevi Church, Navarchou Nearchou, Limenas Chersonisou",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Tipphetk"
+              }
+            ],
+            "name": "Jalutuskäik sadamasse"
+          }
+        },
+        {
+          "id": 18,
+          "order_index": 901,
+          "notes": null,
+          "assignment_time": "08:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 18,
+            "lat": null,
+            "lng": null,
+            "address": "Creta Maris Resort, Dimokratias, Limenas Chersonisou",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Enomy puhvetrestoran"
+          }
+        },
+        {
+          "id": 26,
+          "order_index": 909,
+          "notes": null,
+          "assignment_time": "13:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 26,
+            "lat": null,
+            "lng": null,
+            "address": "Creta Maris Resort, Dimokratias, Limenas Chersonisou",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Veepargi köök"
+          }
+        },
+        {
+          "id": 31,
+          "order_index": 914,
+          "notes": null,
+          "assignment_time": "19:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 31,
+            "lat": null,
+            "lng": null,
+            "address": "Creta Maris Resort, Dimokratias, Limenas Chersonisou",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Enomy puhvetrestoran"
+          }
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": 3,
+      "day_number": 3,
+      "date": "2025-10-20",
+      "title": "Haid CretAquariumis",
+      "assignments": [
+        {
+          "id": 7,
+          "order_index": 1,
+          "notes": "Väiksem seisis haide akna ees nii kaua, et teised jõudsid vahepeal meduusid ära vaadata ja tagasi tulla.",
+          "assignment_time": "10:15",
+          "assignment_end_time": "12:30",
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "transit",
+          "place": {
+            "id": 7,
+            "lat": 35.33225,
+            "lng": 25.28252,
+            "address": "CretAquarium, Gournes, Heraklion",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Päeva põhiasi"
+              }
+            ],
+            "name": "CretAquarium"
+          }
+        },
+        {
+          "id": 8,
+          "order_index": 2,
+          "notes": "Pilved läksid laiali ja lapsed olid õhtusöögini vees.",
+          "assignment_time": "15:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "transit",
+          "place": {
+            "id": 8,
+            "lat": 35.32367,
+            "lng": 25.38733,
+            "address": "Creta Maris Resort, Dimokratias, Limenas Chersonisou",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Soojendusega bassein"
+          }
+        },
+        {
+          "id": 19,
+          "order_index": 902,
+          "notes": null,
+          "assignment_time": "08:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 19,
+            "lat": null,
+            "lng": null,
+            "address": "Creta Maris Resort, Dimokratias, Limenas Chersonisou",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Enomy puhvetrestoran"
+          }
+        },
+        {
+          "id": 28,
+          "order_index": 911,
+          "notes": null,
+          "assignment_time": "13:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 28,
+            "lat": null,
+            "lng": null,
+            "address": "Creta Maris Resort, Dimokratias, Limenas Chersonisou",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Delogo güroseputka"
+          }
+        },
+        {
+          "id": 32,
+          "order_index": 915,
+          "notes": null,
+          "assignment_time": "19:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 32,
+            "lat": null,
+            "lng": null,
+            "address": "Creta Maris Resort, Dimokratias, Limenas Chersonisou",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Enomy puhvetrestoran"
+          }
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": 4,
+      "day_number": 4,
+      "date": "2025-10-21",
+      "title": "Liivaloss ja lasteklubi",
+      "assignments": [
+        {
+          "id": 9,
+          "order_index": 0,
+          "notes": "Liivalossil oli lõunaks kolm torni ja vallikraav, mille väiksem ämbriga ikka ja jälle täis valas.",
+          "assignment_time": "09:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "walking",
+          "place": {
+            "id": 9,
+            "lat": 35.32367,
+            "lng": 25.38733,
+            "address": "Creta Maris Resort, Dimokratias, Limenas Chersonisou",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Päeva põhiasi"
+              }
+            ],
+            "name": "Päev rannas"
+          }
+        },
+        {
+          "id": 10,
+          "order_index": 1,
+          "notes": "Lapsed läksid kahekesi ja tulid tagasi näomaalingutega: üks oli kass, teine krabi.",
+          "assignment_time": "11:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 10,
+            "lat": null,
+            "lng": null,
+            "address": null,
+            "notes": null,
+            "image_url": null,
+            "website": "https://www.cretamaris.gr/",
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Tipphetk"
+              }
+            ],
+            "name": "Asteriase lasteklubi"
+          }
+        },
+        {
+          "id": 20,
+          "order_index": 903,
+          "notes": null,
+          "assignment_time": "08:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 20,
+            "lat": null,
+            "lng": null,
+            "address": "Creta Maris Resort, Dimokratias, Limenas Chersonisou",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Enomy puhvetrestoran"
+          }
+        },
+        {
+          "id": 29,
+          "order_index": 912,
+          "notes": null,
+          "assignment_time": "13:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 29,
+            "lat": null,
+            "lng": null,
+            "address": "Creta Maris Resort, Dimokratias, Limenas Chersonisou",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Delogo güroseputka"
+          }
+        },
+        {
+          "id": 35,
+          "order_index": 918,
+          "notes": "Laud pandi kinni juba hommikul.",
+          "assignment_time": "19:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 35,
+            "lat": null,
+            "lng": null,
+            "address": "Creta Maris Resort, Dimokratias, Limenas Chersonisou",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Mademi liharestoran"
+          }
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": 5,
+      "day_number": 5,
+      "date": "2025-10-22",
+      "title": "Heraklioni vanalinn",
+      "assignments": [
+        {
+          "id": 11,
+          "order_index": 1,
+          "notes": "Veneetslaste ehitatud Morosini purskkaevu kaussi kannavad lõvid. Väiksem pani igaühele nime.",
+          "assignment_time": "10:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "transit",
+          "place": {
+            "id": 11,
+            "lat": 35.33916,
+            "lng": 25.13321,
+            "address": "Morosini Fountain, Plateia Eleftheriou Venizelou, Heraklion",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Tipphetk"
+              }
+            ],
+            "name": "Lõvide purskkaev"
+          }
+        },
+        {
+          "id": 12,
+          "order_index": 2,
+          "notes": "Veneetslaste merekindlus vana sadama muuli otsas. Suurem otsis seintelt tiivulisi lõvisid ja katuselt vaatasime laevu.",
+          "assignment_time": "12:30",
+          "assignment_end_time": "14:00",
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "walking",
+          "place": {
+            "id": 12,
+            "lat": 35.34458,
+            "lng": 25.13691,
+            "address": "Koules Fortress, Old Venetian Harbour, Heraklion",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Päeva põhiasi"
+              }
+            ],
+            "name": "Koulese kindlus"
+          }
+        },
+        {
+          "id": 21,
+          "order_index": 904,
+          "notes": null,
+          "assignment_time": "08:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 21,
+            "lat": null,
+            "lng": null,
+            "address": "Creta Maris Resort, Dimokratias, Limenas Chersonisou",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Enomy puhvetrestoran"
+          }
+        },
+        {
+          "id": 33,
+          "order_index": 916,
+          "notes": null,
+          "assignment_time": "19:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 33,
+            "lat": null,
+            "lng": null,
+            "address": "Creta Maris Resort, Dimokratias, Limenas Chersonisou",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Enomy puhvetrestoran"
+          }
+        },
+        {
+          "id": 36,
+          "order_index": 919,
+          "notes": "Lapsed sõid kahe peale kolm portsjonit.",
+          "assignment_time": "11:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 36,
+            "lat": null,
+            "lng": null,
+            "address": "Kirkor, Plateia Eleftheriou Venizelou, Heraklion",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Kirkor, bougatsa"
+          }
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": 6,
+      "day_number": 6,
+      "date": "2025-10-23",
+      "title": "Õhtu Koutouloufari mägikülas",
+      "assignments": [
+        {
+          "id": 13,
+          "order_index": 0,
+          "notes": "Suurem laskis samast torust nii mitu korda järjest, et lugemine läks sassi.",
+          "assignment_time": "10:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "walking",
+          "place": {
+            "id": 13,
+            "lat": 35.32367,
+            "lng": 25.38733,
+            "address": "Creta Maris Resort, Dimokratias, Limenas Chersonisou",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Veel kord veeparki"
+          }
+        },
+        {
+          "id": 14,
+          "order_index": 2,
+          "notes": "Kitsad kivitänavad, õitsvad põõsad üle müüride ja kassid treppidel. Lapsed lugesid kokku üksteist kassi.",
+          "assignment_time": "18:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "transit",
+          "place": {
+            "id": 14,
+            "lat": 35.30616,
+            "lng": 25.39246,
+            "address": "Taverna Pithari, Agiou Vasileiou, Koutouloufari",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Päeva põhiasi"
+              }
+            ],
+            "name": "Külatänavad ja õhtusöök"
+          }
+        },
+        {
+          "id": 22,
+          "order_index": 905,
+          "notes": null,
+          "assignment_time": "08:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 22,
+            "lat": null,
+            "lng": null,
+            "address": "Creta Maris Resort, Dimokratias, Limenas Chersonisou",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Enomy puhvetrestoran"
+          }
+        },
+        {
+          "id": 27,
+          "order_index": 910,
+          "notes": null,
+          "assignment_time": "13:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 27,
+            "lat": null,
+            "lng": null,
+            "address": "Creta Maris Resort, Dimokratias, Limenas Chersonisou",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Veepargi köök"
+          }
+        },
+        {
+          "id": 37,
+          "order_index": 920,
+          "notes": "Katuseterrassilt paistis alla sadamasse.",
+          "assignment_time": "19:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 37,
+            "lat": null,
+            "lng": null,
+            "address": "Agiou Vasileiou, Koutouloufari",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Taverna Pithari"
+          }
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": 7,
+      "day_number": 7,
+      "date": "2025-10-24",
+      "title": "Ujudes poini ja tagasi",
+      "assignments": [
+        {
+          "id": 15,
+          "order_index": 0,
+          "notes": "Suurem ujus nii kaugele esimest korda, isa kõrval. Väiksem plaksutas kaldal.",
+          "assignment_time": "09:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "walking",
+          "place": {
+            "id": 15,
+            "lat": 35.32367,
+            "lng": 25.38733,
+            "address": "Creta Maris Resort, Dimokratias, Limenas Chersonisou",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Päeva põhiasi"
+              }
+            ],
+            "name": "Pikk hommik meres"
+          }
+        },
+        {
+          "id": 16,
+          "order_index": 2,
+          "notes": "Kõige esimesena pandi kohvrisse väiksema joonistatud hai, päris sirgelt, et see kortsu ei läheks.",
+          "assignment_time": null,
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 16,
+            "lat": null,
+            "lng": null,
+            "address": null,
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Tipphetk"
+              }
+            ],
+            "name": "Kohvrite pakkimine"
+          }
+        },
+        {
+          "id": 23,
+          "order_index": 906,
+          "notes": null,
+          "assignment_time": "08:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 23,
+            "lat": null,
+            "lng": null,
+            "address": "Creta Maris Resort, Dimokratias, Limenas Chersonisou",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Enomy puhvetrestoran"
+          }
+        },
+        {
+          "id": 30,
+          "order_index": 913,
+          "notes": null,
+          "assignment_time": "13:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 30,
+            "lat": null,
+            "lng": null,
+            "address": "Creta Maris Resort, Dimokratias, Limenas Chersonisou",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Delogo güroseputka"
+          }
+        },
+        {
+          "id": 34,
+          "order_index": 917,
+          "notes": null,
+          "assignment_time": "19:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 34,
+            "lat": null,
+            "lng": null,
+            "address": "Creta Maris Resort, Dimokratias, Limenas Chersonisou",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Enomy puhvetrestoran"
+          }
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": 8,
+      "day_number": 8,
+      "date": "2025-10-25",
+      "title": "Riia kaudu koju",
+      "assignments": [
+        {
+          "id": 17,
+          "order_index": 1,
+          "notes": "Suurem sai aknakoha ja otsis alt meie randa, kuni pilved ette tulid.",
+          "assignment_time": null,
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "transit",
+          "place": {
+            "id": 17,
+            "lat": 35.33706,
+            "lng": 25.18097,
+            "address": "Heraklion International Airport Nikos Kazantzakis, Nea Alikarnassos, Heraklion",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Päeva põhiasi"
+              }
+            ],
+            "name": "Lend Riiga ja sealt Tallinna"
+          }
+        },
+        {
+          "id": 24,
+          "order_index": 907,
+          "notes": null,
+          "assignment_time": "08:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 24,
+            "lat": null,
+            "lng": null,
+            "address": "Creta Maris Resort, Dimokratias, Limenas Chersonisou",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Enomy puhvetrestoran"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "id": 2,
+          "text": "Miks Riia kaudu",
+          "time": "airBalticu otselennud Tallinnast Heraklioni lõppesid sel sügisel enne koolivaheaja lõppu: viimane sinna 15. oktoobril, viimane tagasi 22. oktoobril.",
+          "icon": "🗺️",
+          "sort_order": -1
+        }
+      ]
+    }
+  ],
+  "accommodations": [
+    {
+      "id": 1,
+      "place_id": 501,
+      "start_day_id": 1,
+      "end_day_id": 8,
+      "check_in": "15:00",
+      "check_out": "11:00",
+      "confirmation": null,
+      "notes": "Tuba: Eraldi magamistoas kaks üheinimesevoodit, elutoas kaks diivanvoodit.\nMaja: Ehitatud 1975, viimati uuendatud 2022–2023.\nVesi: Veepark, soojendusega basseinid ja 250 m liivarand.",
+      "place_name": "Creta Maris Resort, magamistoaga peretuba",
+      "place_address": "Creta Maris Resort, Dimokratias, Limenas Chersonisou",
+      "place_image": null,
+      "place_lat": 35.32367,
+      "place_lng": 25.38733
+    }
+  ],
+  "reservations": [
+    {
+      "id": 1,
+      "day_id": 1,
+      "accommodation_id": null,
+      "assignment_id": null,
+      "title": "Lend Tallinnast Riiga",
+      "type": "other",
+      "reservation_time": "2025-10-18T05:40",
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": "Väiksem tuli lennujaama pidžaamapluusis ja magas Riiani edasi.",
+      "url": "https://www.airbaltic.com/",
+      "metadata": null,
+      "day_plan_position": 0,
+      "day_positions": {
+        "1": 0
+      },
+      "endpoints": []
+    },
+    {
+      "id": 2,
+      "day_id": 3,
+      "accommodation_id": null,
+      "assignment_id": null,
+      "title": "Taksoga Gournesisse",
+      "type": "other",
+      "reservation_time": "2025-10-20T09:45",
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": "Hommik oli pilves ja tibutas, paras ilm kalu vaadata.",
+      "url": null,
+      "metadata": null,
+      "day_plan_position": 0,
+      "day_positions": {
+        "3": 0
+      },
+      "endpoints": []
+    },
+    {
+      "id": 3,
+      "day_id": 3,
+      "accommodation_id": null,
+      "assignment_id": 7,
+      "title": "CretAquarium",
+      "type": "activity",
+      "reservation_time": null,
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": null,
+      "url": "https://cretaquarium.gr/",
+      "metadata": null,
+      "day_plan_position": null,
+      "day_positions": null,
+      "endpoints": []
+    },
+    {
+      "id": 4,
+      "day_id": 4,
+      "accommodation_id": null,
+      "assignment_id": null,
+      "title": "Minidisko",
+      "type": "other",
+      "reservation_time": null,
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": "Väiksem tantsis esireas ja õpetas tantsu pärast kogu perele selgeks.",
+      "url": null,
+      "metadata": null,
+      "day_plan_position": 2,
+      "day_positions": {
+        "4": 2
+      },
+      "endpoints": []
+    },
+    {
+      "id": 5,
+      "day_id": 5,
+      "accommodation_id": null,
+      "assignment_id": null,
+      "title": "Bussiga Heraklioni",
+      "type": "other",
+      "reservation_time": "2025-10-22T09:30",
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": "KTEL-i buss peatus hotelli lähedal, sõit kestis umbes kolmveerand tundi.",
+      "url": "https://www.ktelherlas.gr/en",
+      "metadata": null,
+      "day_plan_position": 0,
+      "day_positions": {
+        "5": 0
+      },
+      "endpoints": []
+    },
+    {
+      "id": 6,
+      "day_id": 5,
+      "accommodation_id": null,
+      "assignment_id": 12,
+      "title": "Koulese kindlus",
+      "type": "activity",
+      "reservation_time": null,
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": null,
+      "url": "https://www.hh.gr/en/?p=2529",
+      "metadata": null,
+      "day_plan_position": null,
+      "day_positions": null,
+      "endpoints": []
+    },
+    {
+      "id": 7,
+      "day_id": 5,
+      "accommodation_id": null,
+      "assignment_id": null,
+      "title": "Bussiga tagasi",
+      "type": "other",
+      "reservation_time": "2025-10-22T15:00",
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": "Väiksem jäi enne linna piiri magama.",
+      "url": null,
+      "metadata": null,
+      "day_plan_position": 3,
+      "day_positions": {
+        "5": 3
+      },
+      "endpoints": []
+    },
+    {
+      "id": 8,
+      "day_id": 6,
+      "accommodation_id": null,
+      "assignment_id": null,
+      "title": "Taksoga Koutouloufarisse",
+      "type": "other",
+      "reservation_time": "2025-10-23T17:30",
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": "Kümme minutit mööda käänulist teed üles.",
+      "url": null,
+      "metadata": null,
+      "day_plan_position": 1,
+      "day_positions": {
+        "6": 1
+      },
+      "endpoints": []
+    },
+    {
+      "id": 9,
+      "day_id": 7,
+      "accommodation_id": null,
+      "assignment_id": null,
+      "title": "Viimased torusõidud",
+      "type": "other",
+      "reservation_time": "2025-10-24T14:00",
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": null,
+      "url": null,
+      "metadata": null,
+      "day_plan_position": 1,
+      "day_positions": {
+        "7": 1
+      },
+      "endpoints": []
+    },
+    {
+      "id": 10,
+      "day_id": 8,
+      "accommodation_id": null,
+      "assignment_id": null,
+      "title": "Taksoga lennujaama",
+      "type": "other",
+      "reservation_time": null,
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": null,
+      "url": null,
+      "metadata": null,
+      "day_plan_position": 0,
+      "day_positions": {
+        "8": 0
+      },
+      "endpoints": []
+    },
+    {
+      "id": 11,
+      "day_id": 8,
+      "accommodation_id": null,
+      "assignment_id": 17,
+      "title": "airBaltic, Heraklion → Tallinn",
+      "type": "activity",
+      "reservation_time": null,
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": null,
+      "url": "https://www.airbaltic.com/",
+      "metadata": null,
+      "day_plan_position": null,
+      "day_positions": null,
+      "endpoints": []
+    },
+    {
+      "id": 12,
+      "day_id": 8,
+      "accommodation_id": null,
+      "assignment_id": null,
+      "title": "Tallinn",
+      "type": "other",
+      "reservation_time": null,
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": "Lennujaamas tõmbasime joped selga ja väiksem küsis, kas homme saab jälle basseini.",
+      "url": null,
+      "metadata": null,
+      "day_plan_position": 2,
+      "day_positions": {
+        "8": 2
+      },
+      "endpoints": []
+    },
+    {
+      "id": 13,
+      "day_id": null,
+      "accommodation_id": 1,
+      "assignment_id": null,
+      "title": "Creta Maris Resort, magamistoaga peretuba",
+      "type": "hotel",
+      "reservation_time": null,
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": null,
+      "url": "https://www.cretamaris.gr/",
+      "metadata": null,
+      "day_plan_position": null,
+      "day_positions": null,
+      "endpoints": []
+    }
+  ],
+  "budget": {
+    "items": [
+      {
+        "id": 1,
+        "category": "Lennud",
+        "name": "Lennud Riia kaudu, edasi-tagasi neljale",
+        "total_price": 1196,
+        "currency": "EUR",
+        "note": "airBaltic",
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 0,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "category": "Hotell",
+        "name": "Creta Maris, 7 ööd",
+        "total_price": 1890,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": 501,
+        "sort_order": 1,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "category": "Hotell",
+        "name": "Kliimamaks, 7 ööd",
+        "total_price": 105,
+        "currency": "EUR",
+        "note": "Hotelli vastuvõtus.",
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": 501,
+        "sort_order": 2,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "category": "Takso ja buss",
+        "name": "Takso lennujaamast hotelli ja tagasi",
+        "total_price": 80,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 3,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "category": "Takso ja buss",
+        "name": "Takso akvaariumisse ja tagasi",
+        "total_price": 40,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 4,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "category": "Takso ja buss",
+        "name": "Buss Heraklioni ja tagasi",
+        "total_price": 22,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 5,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "category": "Takso ja buss",
+        "name": "Takso Koutouloufarisse ja tagasi",
+        "total_price": 20,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 6,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "category": "Piletid",
+        "name": "CretAquarium, 2 täiskasvanut + 2 last",
+        "total_price": 46,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 7,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "category": "Piletid",
+        "name": "Koulese kindlus, kaks täiskasvanut",
+        "total_price": 20,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 8,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "category": "Söök väljas ja muu",
+        "name": "Bougatsa ja joogid Heraklionis",
+        "total_price": 24,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 9,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "category": "Söök väljas ja muu",
+        "name": "Õhtusöök Pitharis",
+        "total_price": 78,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 10,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "category": "Söök väljas ja muu",
+        "name": "Jäätised, meened ja muu pisiasi",
+        "total_price": 95,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 11,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      }
+    ],
+    "by_category": {
+      "Lennud": 1196,
+      "Hotell": 1995,
+      "Takso ja buss": 162,
+      "Piletid": 66,
+      "Söök väljas ja muu": 197
+    },
+    "total": 3616,
+    "currency": "EUR"
+  },
+  "todos": [],
+  "collab_notes": [],
+  "collab_links": [],
+  "dayDescriptions": {
+    "1": "Varahommikune lend, takso Hersonissosesse ja esimene ujumine",
+    "2": "Torud ja basseinid, õhtul jalutuskäik sadamasse",
+    "3": "Hommik kalade juures, pärast lõunat jälle vette",
+    "4": "Terve päev hotellis ja rannas, õhtul liharestoran",
+    "5": "Bussiga linna: lõvide purskkaev, bougatsa ja Koulese kindlus",
+    "6": "Hommik veepargis, õhtul taksoga mäkke tavernasse",
+    "7": "Hommik meres, pärast lõunat torud ja õhtul kohvrid",
+    "8": "Takso lennujaama ja kaks lendu"
+  },
+  "journal": []
+}

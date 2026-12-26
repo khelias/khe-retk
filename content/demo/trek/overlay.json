@@ -1,0 +1,315 @@
+{
+  "trips": [
+    {
+      "trek": 1,
+      "id": "lapland-2026",
+      "color": "#2B5A78",
+      "heroArt": "aurora",
+      "season": "Talv 2026",
+      "subtitle": "Rovaniemi ja Levi / talv 2026",
+      "region": "Soome Lapimaa",
+      "travelers": "2 täiskasvanut + 2 last",
+      "transportChip": "MyStar · öörong ⇆ öörong · Megastar",
+      "routeKey": "lapland-2026",
+      "nights": 7,
+      "stats": [
+        {
+          "value": "7",
+          "label": "ööd"
+        },
+        {
+          "value": "2",
+          "label": "öörongi"
+        },
+        {
+          "value": "2",
+          "label": "baasi"
+        },
+        {
+          "value": "440",
+          "label": "km sõitu"
+        }
+      ],
+      "bases": [
+        {
+          "id": "rovaniemi",
+          "name": "Rovaniemi",
+          "meta": "Jõuluvana küla, Rovaniemi",
+          "stays": [
+            1
+          ],
+          "coords": [
+            66.543,
+            25.8449
+          ]
+        },
+        {
+          "id": "levi",
+          "name": "Levi",
+          "meta": "Levintie 1590, Levi",
+          "stays": [
+            2
+          ],
+          "coords": [
+            67.8038,
+            24.8032
+          ]
+        }
+      ]
+    },
+    {
+      "trek": 2,
+      "id": "baltikum-2026",
+      "color": "#7B3558",
+      "heroArt": "tower",
+      "season": "Kevad 2026",
+      "subtitle": "Jūrmala, Rundāle ja Ristimägi / kevad 2026",
+      "region": "Läti ja Leedu",
+      "travelers": "2 täiskasvanut + 2 last",
+      "party": {
+        "adults": 2,
+        "childAges": [
+          3,
+          7
+        ]
+      },
+      "transportChip": "Oma autoga Tallinnast",
+      "routeKey": "baltikum-2026",
+      "nights": 2,
+      "stats": [
+        {
+          "value": "2",
+          "label": "ööd"
+        },
+        {
+          "value": "3",
+          "label": "riiki"
+        },
+        {
+          "value": "964",
+          "label": "km sõitu"
+        },
+        {
+          "value": "1",
+          "label": "veepark"
+        }
+      ],
+      "bases": [
+        {
+          "id": "riga",
+          "name": "Riia",
+          "meta": "Mārupe, Riia lennujaama juures",
+          "stays": [
+            1
+          ],
+          "coords": [
+            56.9228,
+            23.99822
+          ]
+        }
+      ]
+    },
+    {
+      "trek": 3,
+      "id": "rooma-2027",
+      "color": "#A8482A",
+      "heroArt": "arch",
+      "season": "Kevad 2027",
+      "subtitle": "Rooma / kevad 2027",
+      "region": "Itaalia",
+      "travelers": "2 täiskasvanut + 2 last",
+      "party": {
+        "adults": 2,
+        "childAges": [
+          4,
+          8
+        ]
+      },
+      "transportChip": "Finnair · Leonardo Express",
+      "nights": 4,
+      "stats": [
+        {
+          "value": "4",
+          "label": "ööd"
+        },
+        {
+          "value": "4",
+          "label": "lendu"
+        },
+        {
+          "value": "1",
+          "label": "baas"
+        },
+        {
+          "value": "6",
+          "label": "suurt vaatamisväärsust"
+        }
+      ],
+      "bases": [
+        {
+          "id": "rooma",
+          "name": "Rooma",
+          "meta": "Via Cavour 213/M, Monti",
+          "stays": [
+            1
+          ],
+          "coords": [
+            41.8945,
+            12.4923
+          ]
+        }
+      ]
+    },
+    {
+      "trek": 4,
+      "id": "kreeta-2025",
+      "color": "#0f6c7d",
+      "heroArt": "beach-med",
+      "season": "Sügis 2025",
+      "subtitle": "Hersonissos / sügisvaheaeg 2025",
+      "region": "Kreeta, Kreeka",
+      "travelers": "2 täiskasvanut + 2 last",
+      "party": {
+        "adults": 2,
+        "childAges": [
+          7,
+          3
+        ]
+      },
+      "transportChip": "airBaltic Riia kaudu · takso ja buss",
+      "nights": 7,
+      "stats": [
+        {
+          "value": "7",
+          "label": "ööd"
+        },
+        {
+          "value": "16",
+          "label": "basseini hotellis"
+        },
+        {
+          "value": "3",
+          "label": "väljasõitu"
+        },
+        {
+          "value": "29°",
+          "label": "soojim päev"
+        }
+      ],
+      "bases": [
+        {
+          "id": "hersonissos",
+          "name": "Hersonissos",
+          "meta": "Hersonissos, otse rannas",
+          "stays": [
+            1
+          ],
+          "coords": [
+            35.3237,
+            25.3873
+          ]
+        }
+      ]
+    },
+    {
+      "trek": 5,
+      "id": "norra-2025",
+      "color": "#2e6b4a",
+      "heroArt": "mountains",
+      "season": "Suvi 2025",
+      "subtitle": "Lillehammerist Bergenisse / suvi 2025",
+      "region": "Lõuna-Norra",
+      "travelers": "2 täiskasvanut + 2 last",
+      "party": {
+        "adults": 2,
+        "childAges": [
+          3,
+          7
+        ]
+      },
+      "transportChip": "lennuk · rendiauto · lennuk",
+      "routeKey": "norra-2025",
+      "nights": 7,
+      "stats": [
+        {
+          "value": "7",
+          "label": "ööd"
+        },
+        {
+          "value": "5",
+          "label": "ööbimiskohta"
+        },
+        {
+          "value": "965",
+          "label": "km sõitu"
+        },
+        {
+          "value": "1500",
+          "label": "m kõrgeim vaatekoht"
+        }
+      ],
+      "bases": [
+        {
+          "id": "lillehammer",
+          "name": "Lillehammer",
+          "meta": "Turisthotellvegen 6, Lillehammer",
+          "stays": [
+            1
+          ],
+          "coords": [
+            61.1173,
+            10.47707
+          ]
+        },
+        {
+          "id": "geiranger",
+          "name": "Geiranger",
+          "meta": "Fjordi ääres, 2 km Geirangeri külast",
+          "stays": [
+            2
+          ],
+          "coords": [
+            62.11496,
+            7.18432
+          ]
+        },
+        {
+          "id": "loen",
+          "name": "Loen",
+          "meta": "Fjordvegen 1100, Loen",
+          "stays": [
+            3
+          ],
+          "coords": [
+            61.86804,
+            6.85085
+          ]
+        },
+        {
+          "id": "flam",
+          "name": "Flåm",
+          "meta": "A-Feltvegen 25, Flåm",
+          "stays": [
+            4
+          ],
+          "coords": [
+            60.86389,
+            7.11763
+          ]
+        },
+        {
+          "id": "bergen",
+          "name": "Bergen",
+          "meta": "Nedre Ole Bulls plass 4, Bergen",
+          "stays": [
+            5
+          ],
+          "coords": [
+            60.39132,
+            5.32335
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "extends": "./tsconfig.app.json",
+  "compilerOptions": {
+    "types": ["node", "vite/client"],
+    "paths": { "@/*": ["./src/*"], "@code/*": ["./*"] }
+  },
+  "include": [
+    "src",
+    "scripts",
+    "tests",
+    "e2e",
+    "install",
+    "server",
+    "family",
+    "vite.reader.config.ts",
+    "vite.config.ts",
+    "vitest.config.ts",
+    "playwright.config.ts"
+  ]
+}

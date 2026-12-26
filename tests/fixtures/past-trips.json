@@ -1,0 +1,78 @@
+{
+  "trips": [
+    {
+      "id": "praha-2024",
+      "title": { "et": "Praha", "en": "Prague" },
+      "shortTitle": { "et": "Praha", "en": "Prague" },
+      "color": "#4A3F6B",
+      "subtitle": { "et": "Vanalinn / august 2024", "en": "Old town / August 2024" },
+      "region": { "et": "Praha, Tšehhi", "en": "Prague, Czechia" },
+      "season": { "et": "Suvi 2024", "en": "Summer 2024" },
+      "travelers": { "et": "2 täiskasvanut + 2 last", "en": "2 adults + 2 kids" },
+      "heroArt": "city-dusk",
+      "summary": { "et": "Neli päeva Prahas: linnus, jõelaev ja loomaaed.", "en": "Four days in Prague: the castle, a river boat and the zoo." },
+      "status": "archived",
+      "startDate": "2024-08-20",
+      "nights": 3,
+      "coords": [50.087, 14.421],
+      "stats": [
+        { "value": "3", "label": { "et": "ööd", "en": "nights" } },
+        { "value": "1", "label": { "et": "linn", "en": "city" } }
+      ],
+      "route": ["praha"],
+      "stops": [{ "id": "praha", "shortName": { "et": "Praha", "en": "Prague" }, "from": "2024-08-20", "nights": 3, "coords": [50.087, 14.421], "weather": { "high": 26, "low": 14, "wet": 0.25, "basis": "observed", "elevation": 235, "forecastUrl": "https://www.yr.no/en/forecast/daily-table/50.087,14.421" } }],
+      "itinerary": [
+        {
+          "id": "praha-saabumine", "date": "2024-08-20", "stopId": "praha",
+          "title": { "et": "Praha", "en": "Prague" }, "subtitle": { "et": "Saabumine", "en": "Arrival" },
+          "events": [
+            { "id": "praha-lend", "time": { "et": "hommik", "en": "morning" }, "label": { "et": "Lend Tallinnast", "en": "Flight from Tallinn" } },
+            { "id": "praha-ohtu", "time": { "et": "õhtu", "en": "evening" }, "label": { "et": "Jalutuskäik vanalinnas", "en": "A walk in the old town" } }
+          ]
+        },
+        {
+          "id": "praha-linnus", "date": "2024-08-21", "stopId": "praha",
+          "title": { "et": "Praha linnus", "en": "Prague Castle" },
+          "events": [
+            { "id": "praha-linnuse-aed", "time": { "et": "päev", "en": "day" }, "label": { "et": "Linnus ja selle aed", "en": "The castle and its garden" } },
+            { "id": "praha-sild", "time": { "et": "õhtu", "en": "evening" }, "label": { "et": "Karli sild", "en": "Charles Bridge" } }
+          ]
+        },
+        {
+          "id": "praha-loomaaed", "date": "2024-08-22", "stopId": "praha",
+          "title": { "et": "Loomaaed", "en": "The zoo" },
+          "events": [
+            { "id": "praha-laev", "time": { "et": "hommik", "en": "morning" }, "label": { "et": "Laevaga loomaaeda", "en": "By boat to the zoo" } },
+            { "id": "praha-elevandid", "time": { "et": "päev", "en": "day" }, "label": { "et": "Elevandid ja hiidsalamander", "en": "Elephants and the giant salamander" } }
+          ]
+        },
+        {
+          "id": "praha-lahkumine", "date": "2024-08-23", "stopId": "praha",
+          "title": { "et": "Kojusõit", "en": "Home" },
+          "events": [{ "id": "praha-koju", "time": { "et": "päev", "en": "day" }, "label": { "et": "Lend Tallinna", "en": "Flight to Tallinn" } }]
+        }
+      ],
+      "routeCoordinates": [[59.4133, 24.8328], [50.1008, 14.26], [50.087, 14.421], [50.0909, 14.4005], [50.1167, 14.4061], [50.1008, 14.26], [59.4133, 24.8328]]
+    },
+    {
+      "id": "krakov-2019",
+      "title": { "et": "Kraków", "en": "Kraków" },
+      "shortTitle": { "et": "Kraków", "en": "Kraków" },
+      "color": "#2C5F9E",
+      "season": { "et": "Suvi 2019", "en": "Summer 2019" },
+      "heroArt": "city-day",
+      "summary": { "et": "Nädalavahetus Krakówis: Wawel ja soolakaevandus.", "en": "A weekend in Kraków: Wawel and the salt mine." },
+      "status": "archived", "startDate": "2019-06-14", "nights": 2, "coords": [50.061, 19.937]
+    },
+    {
+      "id": "budapest-2016",
+      "title": { "et": "Budapest", "en": "Budapest" },
+      "shortTitle": { "et": "Budapest", "en": "Budapest" },
+      "color": "#A65A2E",
+      "season": { "et": "Sügis 2016", "en": "Autumn 2016" },
+      "heroArt": "city-day",
+      "summary": { "et": "Termid ja Doonau.", "en": "The baths and the Danube." },
+      "status": "archived", "startDate": "2016-09-22", "nights": 4, "coords": [47.498, 19.04]
+    }
+  ]
+}

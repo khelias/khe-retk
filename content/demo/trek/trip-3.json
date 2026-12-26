@@ -1,0 +1,1511 @@
+{
+  "trip": {
+    "id": 3,
+    "title": "Rooma",
+    "description": "Colosseum, Vatikan ja münt Trevi purskkaevu. Lastele muuseum, kus kõike tohib katsuda, väntauto Villa Borghese pargis ja palju jäätist. Linnas liigume jala ja metrooga.\n\nEelarve: Plaan 9.12 seisuga: makstud on ainult lennud. Kupli piletid pole summas.",
+    "start_date": "2027-04-09",
+    "end_date": "2027-04-13",
+    "cover_image": null,
+    "currency": "EUR"
+  },
+  "members": null,
+  "days": [
+    {
+      "id": 1,
+      "day_number": 1,
+      "date": "2027-04-09",
+      "title": "Saabumine ja münt Trevi purskkaevu",
+      "assignments": [
+        {
+          "id": 1,
+          "order_index": 1,
+          "notes": "Leonardo Express viib 32 minutiga Termini jaama.",
+          "assignment_time": "10:45",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "transit",
+          "place": {
+            "id": 1,
+            "lat": 41.79288,
+            "lng": 12.25243,
+            "address": "Stazione Fiumicino Aeroporto, Via Francesco Aurelio Di Bella, Fiumicino",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Rongiga kesklinna"
+          }
+        },
+        {
+          "id": 2,
+          "order_index": 2,
+          "notes": "Üks metroopeatus Cavourini. Kui tuba on valmis, magame enne õhtut tunnikese.",
+          "assignment_time": "13:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "transit",
+          "place": {
+            "id": 2,
+            "lat": 41.89454,
+            "lng": 12.49233,
+            "address": "FH55 Grand Hotel Palatino, Via Cavour 213/M, Roma",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Kohvrid hotelli"
+          }
+        },
+        {
+          "id": 3,
+          "order_index": 3,
+          "notes": "Kupli keskel on lahtine ava: kui sajab, sajab otse põrandale.",
+          "assignment_time": "17:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "walking",
+          "place": {
+            "id": 3,
+            "lat": 41.89862,
+            "lng": 12.47683,
+            "address": "Pantheon, Piazza della Rotonda, Roma",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Tipphetk"
+              }
+            ],
+            "name": "Panteon"
+          }
+        },
+        {
+          "id": 4,
+          "order_index": 4,
+          "notes": "Viis minutit Panteonist. Lapsed valivad kumbki kaks maitset.",
+          "assignment_time": "20:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "walking",
+          "place": {
+            "id": 4,
+            "lat": 41.90106,
+            "lng": 12.47725,
+            "address": "Giolitti, Via degli Uffici del Vicario 40, Roma",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Tipphetk"
+              }
+            ],
+            "name": "Jäätis Giolittis"
+          }
+        },
+        {
+          "id": 5,
+          "order_index": 5,
+          "notes": "Kumbki laps saab mündi ja viskab selle seljaga vee poole, parema käega üle vasaku õla.",
+          "assignment_time": "20:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "walking",
+          "place": {
+            "id": 5,
+            "lat": 41.90098,
+            "lng": 12.48328,
+            "address": "Fontana di Trevi, Piazza di Trevi, Roma",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Päeva põhiasi"
+              }
+            ],
+            "name": "Trevi purskkaev õhtutuledes"
+          }
+        },
+        {
+          "id": 21,
+          "order_index": 901,
+          "notes": null,
+          "assignment_time": "11:45",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 21,
+            "lat": null,
+            "lng": null,
+            "address": "Mercato Centrale Roma, Via Giovanni Giolitti 36, Roma",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Mercato Centrale"
+          }
+        },
+        {
+          "id": 22,
+          "order_index": 902,
+          "notes": null,
+          "assignment_time": "19:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 22,
+            "lat": null,
+            "lng": null,
+            "address": "Salita de' Crescenzi 31, Roma",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Armando al Pantheon"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "id": 1,
+          "text": "Kirikus katame õlad",
+          "time": "Peetri kirikusse ja Sixtuse kabelisse ei lasta paljaste õlgade ega põlvi paljastavate riietega, ka Panteon on kirik. Õhuke sall seljakotis lahendab asja.",
+          "icon": "🛡️",
+          "sort_order": -1
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "day_number": 2,
+      "date": "2027-04-10",
+      "title": "Colosseum ja Forum Romanum",
+      "assignments": [
+        {
+          "id": 6,
+          "order_index": 0,
+          "notes": "Hotellist mõni minut jalgsi. Ülemiselt korruselt näeb areeni ja selle all olnud käike.",
+          "assignment_time": "09:00",
+          "assignment_end_time": "10:30",
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "walking",
+          "place": {
+            "id": 6,
+            "lat": 41.89094,
+            "lng": 12.4919,
+            "address": "Colosseo, Piazza del Colosseo, Roma",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Päeva põhiasi"
+              }
+            ],
+            "name": "Colosseum"
+          }
+        },
+        {
+          "id": 7,
+          "order_index": 1,
+          "notes": "Sama piletiga. Lapsed saavad kõndida mööda Püha teed, kus väepealikud võidukäike pidasid.",
+          "assignment_time": "10:45",
+          "assignment_end_time": "12:30",
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "walking",
+          "place": {
+            "id": 7,
+            "lat": 41.89164,
+            "lng": 12.48673,
+            "address": "Foro Romano, Via della Salara Vecchia, Roma",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Tipphetk"
+              }
+            ],
+            "name": "Forum Romanum ja Palatinus"
+          }
+        },
+        {
+          "id": 8,
+          "order_index": 2,
+          "notes": null,
+          "assignment_time": "14:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "walking",
+          "place": {
+            "id": 8,
+            "lat": 41.89454,
+            "lng": 12.49233,
+            "address": "FH55 Grand Hotel Palatino, Via Cavour 213/M, Roma",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Puhkus hotellis"
+          }
+        },
+        {
+          "id": 9,
+          "order_index": 3,
+          "notes": "Nurga taga on väike purskkaevuga väljak. Mõni maitse on nii veider, et tasub enne proovi küsida.",
+          "assignment_time": "16:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "walking",
+          "place": {
+            "id": 9,
+            "lat": 41.89562,
+            "lng": 12.49325,
+            "address": "Gelateria Fatamorgana, Piazza degli Zingari 5, Roma",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Varuvariant"
+              }
+            ],
+            "name": "Monti ja Fatamorgana jäätis"
+          }
+        },
+        {
+          "id": 23,
+          "order_index": 903,
+          "notes": null,
+          "assignment_time": "07:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 23,
+            "lat": null,
+            "lng": null,
+            "address": "FH55 Grand Hotel Palatino, Via Cavour 213/M, Roma",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Hommikusöök hotellis"
+          }
+        },
+        {
+          "id": 26,
+          "order_index": 906,
+          "notes": null,
+          "assignment_time": "12:45",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 26,
+            "lat": null,
+            "lng": null,
+            "address": "Via della Madonna dei Monti 95, Roma",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Alle Carrette"
+          }
+        },
+        {
+          "id": 27,
+          "order_index": 907,
+          "notes": null,
+          "assignment_time": "18:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 27,
+            "lat": null,
+            "lng": null,
+            "address": "Mercato Centrale Roma, Via Giovanni Giolitti 36, Roma",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Mercato Centrale"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "id": 3,
+          "text": "Piletid on nimelised",
+          "time": "Colosseumi väravas võidakse küsida dokumenti iga pileti juurde, ka lastelt. ID-kaardid olgu taskus, mitte hotellis.",
+          "icon": "🛡️",
+          "sort_order": -1
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "day_number": 3,
+      "date": "2027-04-11",
+      "title": "Laste päev Villa Borghese juures",
+      "assignments": [
+        {
+          "id": 10,
+          "order_index": 0,
+          "notes": "Üle 2000 ruutmeetri asju, mida tohib katsuda. Metrooga Flaminio peatusse, sealt paar minutit.",
+          "assignment_time": "10:00",
+          "assignment_end_time": "11:45",
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "transit",
+          "place": {
+            "id": 10,
+            "lat": 41.9151,
+            "lng": 12.47467,
+            "address": "Explora Museo dei Bambini, Via Flaminia 82, Roma",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Päeva põhiasi"
+              }
+            ],
+            "name": "Explora, lastemuuseum"
+          }
+        },
+        {
+          "id": 11,
+          "order_index": 1,
+          "notes": "Tund aega pargiteedel: täiskasvanud väntavad, lapsed helistavad kordamööda kella.",
+          "assignment_time": "13:30",
+          "assignment_end_time": "14:30",
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "walking",
+          "place": {
+            "id": 11,
+            "lat": 41.91116,
+            "lng": 12.48842,
+            "address": "Bici Pincio, Viale Goethe, Roma",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Tipphetk"
+              }
+            ],
+            "name": "Neljakohaline väntauto"
+          }
+        },
+        {
+          "id": 12,
+          "order_index": 2,
+          "notes": "Järve saarel on väike tempel ja vees pardid.",
+          "assignment_time": "15:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "walking",
+          "place": {
+            "id": 12,
+            "lat": 41.91486,
+            "lng": 12.48315,
+            "address": "Laghetto di Villa Borghese, Viale del Lago, Roma",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Varuvariant"
+              }
+            ],
+            "name": "Sõudepaat pargi järvel"
+          }
+        },
+        {
+          "id": 13,
+          "order_index": 3,
+          "notes": "Tasuta vaade Piazza del Popolole ja Peetri kiriku kuplile.",
+          "assignment_time": "16:15",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "walking",
+          "place": {
+            "id": 13,
+            "lat": 41.9112,
+            "lng": 12.47844,
+            "address": "Terrazza del Pincio, Piazzale Napoleone I, Roma",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Tipphetk"
+              }
+            ],
+            "name": "Pincio vaateterrass"
+          }
+        },
+        {
+          "id": 14,
+          "order_index": 4,
+          "notes": "Üles-alla võib käia, istuda trepil ei tohi.",
+          "assignment_time": "17:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "walking",
+          "place": {
+            "id": 14,
+            "lat": 41.90639,
+            "lng": 12.48308,
+            "address": "Scalinata di Trinità dei Monti, Piazza di Spagna, Roma",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Hispaania trepp"
+          }
+        },
+        {
+          "id": 24,
+          "order_index": 904,
+          "notes": null,
+          "assignment_time": "07:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 24,
+            "lat": null,
+            "lng": null,
+            "address": "FH55 Grand Hotel Palatino, Via Cavour 213/M, Roma",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Hommikusöök hotellis"
+          }
+        },
+        {
+          "id": 29,
+          "order_index": 909,
+          "notes": null,
+          "assignment_time": "12:15",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 29,
+            "lat": null,
+            "lng": null,
+            "address": "Viale dell'Aranciera 2, Roma",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Casina del Lago"
+          }
+        },
+        {
+          "id": 30,
+          "order_index": 910,
+          "notes": null,
+          "assignment_time": "17:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 30,
+            "lat": null,
+            "lng": null,
+            "address": "Via della Croce 8, Roma",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Pastificio Guerra"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "id": 4,
+          "text": "Metroos",
+          "time": "Täiskasvanu viipab väravas pangakaarti, sõit maksab 1,50 €. Alla 10-aastased sõidavad täiskasvanuga tasuta. A-liin on rahvarohke: kanna seljakotti kõhu peal.",
+          "icon": "🗺️",
+          "sort_order": -1
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "day_number": 4,
+      "date": "2027-04-12",
+      "title": "Vatikan ja Peetri kirik",
+      "assignments": [
+        {
+          "id": 15,
+          "order_index": 1,
+          "notes": "Lühem ring: kaardigalerii, Sixtuse kabel ja lõpuks keerdtrepp alla. Kabelis ollakse vait ega pildistata.",
+          "assignment_time": "09:00",
+          "assignment_end_time": "12:00",
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "transit",
+          "place": {
+            "id": 15,
+            "lat": 41.90652,
+            "lng": 12.45177,
+            "address": "Musei Vaticani, 00120 Città del Vaticano",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Päeva põhiasi"
+              }
+            ],
+            "name": "Vatikani muuseumid ja Sixtuse kabel"
+          }
+        },
+        {
+          "id": 16,
+          "order_index": 2,
+          "notes": "Sissepääs on tasuta, turvakontrolli järjekord algab Peetri väljakul.",
+          "assignment_time": "14:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "walking",
+          "place": {
+            "id": 16,
+            "lat": 41.90216,
+            "lng": 12.45371,
+            "address": "Basilica di San Pietro, Piazza San Pietro, Città del Vaticano",
+            "notes": null,
+            "image_url": null,
+            "website": "https://www.basilicasanpietro.va/en/",
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Tipphetk"
+              }
+            ],
+            "name": "Peetri kirik"
+          }
+        },
+        {
+          "id": 17,
+          "order_index": 3,
+          "notes": "Lift viib katusele, sealt on veel 320 astet kitsast treppi. Läheme, kui väiksemal jaksu on.",
+          "assignment_time": "15:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 17,
+            "lat": null,
+            "lng": null,
+            "address": null,
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": 60,
+            "currency": "EUR",
+            "tags": [
+              {
+                "name": "Varuvariant"
+              }
+            ],
+            "name": "Kupli otsa"
+          }
+        },
+        {
+          "id": 25,
+          "order_index": 905,
+          "notes": null,
+          "assignment_time": "07:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 25,
+            "lat": null,
+            "lng": null,
+            "address": "FH55 Grand Hotel Palatino, Via Cavour 213/M, Roma",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Hommikusöök hotellis"
+          }
+        },
+        {
+          "id": 28,
+          "order_index": 908,
+          "notes": null,
+          "assignment_time": "18:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 28,
+            "lat": null,
+            "lng": null,
+            "address": "Mercato Centrale Roma, Via Giovanni Giolitti 36, Roma",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Mercato Centrale"
+          }
+        },
+        {
+          "id": 31,
+          "order_index": 911,
+          "notes": null,
+          "assignment_time": "12:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 31,
+            "lat": null,
+            "lng": null,
+            "address": "Via Marcantonio Colonna 38, Roma",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Mondo Arancina"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "id": 2,
+          "text": "Kirikus katame õlad",
+          "time": "Peetri kirikusse ja Sixtuse kabelisse ei lasta paljaste õlgade ega põlvi paljastavate riietega, ka Panteon on kirik. Õhuke sall seljakotis lahendab asja.",
+          "icon": "🛡️",
+          "sort_order": -1
+        },
+        {
+          "id": 5,
+          "text": "Metroos",
+          "time": "Täiskasvanu viipab väravas pangakaarti, sõit maksab 1,50 €. Alla 10-aastased sõidavad täiskasvanuga tasuta. A-liin on rahvarohke: kanna seljakotti kõhu peal.",
+          "icon": "🗺️",
+          "sort_order": -1
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "day_number": 5,
+      "date": "2027-04-13",
+      "title": "Helsingi kaudu koju",
+      "assignments": [
+        {
+          "id": 18,
+          "order_index": 0,
+          "notes": null,
+          "assignment_time": "07:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "walking",
+          "place": {
+            "id": 18,
+            "lat": 41.89454,
+            "lng": 12.49233,
+            "address": "FH55 Grand Hotel Palatino, Via Cavour 213/M, Roma",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Check-out"
+          }
+        },
+        {
+          "id": 19,
+          "order_index": 1,
+          "notes": "Termini jaamast. Lennujaamas oleme umbes kaks tundi enne väljumist.",
+          "assignment_time": "08:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "transit",
+          "place": {
+            "id": 19,
+            "lat": 41.9012,
+            "lng": 12.50167,
+            "address": "Stazione Roma Termini, Piazza dei Cinquecento, Roma",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Rong lennujaama"
+          }
+        },
+        {
+          "id": 20,
+          "order_index": 2,
+          "notes": null,
+          "assignment_time": "10:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": "transit",
+          "place": {
+            "id": 20,
+            "lat": 41.79288,
+            "lng": 12.25243,
+            "address": "Stazione Fiumicino Aeroporto, Via Francesco Aurelio Di Bella, Fiumicino",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Päeva põhiasi"
+              }
+            ],
+            "name": "Lend Helsingisse"
+          }
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "accommodations": [
+    {
+      "id": 1,
+      "place_id": 501,
+      "start_day_id": 1,
+      "end_day_id": 5,
+      "check_in": null,
+      "check_out": null,
+      "confirmation": null,
+      "notes": "Tuba: Family Classic, 47 m²: kaks ühendatud tuba, kummaski oma vannituba. Kummaski toas lai voodi või kaks eraldi voodit.\nUuendatud: Peretoad 2026. aastal.\nAsukoht: Cavouri metroopeatus ja Colosseum on mõne minuti kaugusel.\nHommikusöök: Hinnas.",
+      "place_name": "FH55 Grand Hotel Palatino, peretuba",
+      "place_address": "FH55 Grand Hotel Palatino, Via Cavour 213/M, Roma",
+      "place_image": null,
+      "place_lat": 41.89454,
+      "place_lng": 12.49233
+    }
+  ],
+  "reservations": [
+    {
+      "id": 1,
+      "day_id": 1,
+      "accommodation_id": null,
+      "assignment_id": null,
+      "title": "Lend Helsingi kaudu Rooma",
+      "type": "other",
+      "reservation_time": "2027-04-09T06:00",
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": "Helsingis on ümberistumiseks 45 minutit. Itaalias keerame kella tunni tagasi.",
+      "url": "https://www.finnair.com/",
+      "metadata": null,
+      "day_plan_position": 0,
+      "day_positions": {
+        "1": 0
+      },
+      "endpoints": []
+    },
+    {
+      "id": 2,
+      "day_id": 1,
+      "accommodation_id": null,
+      "assignment_id": 1,
+      "title": "Leonardo Express",
+      "type": "activity",
+      "reservation_time": null,
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": null,
+      "url": "https://www.trenitalia.com/en/connections/leonardo-express.html",
+      "metadata": null,
+      "day_plan_position": null,
+      "day_positions": null,
+      "endpoints": []
+    },
+    {
+      "id": 3,
+      "day_id": 1,
+      "accommodation_id": null,
+      "assignment_id": 3,
+      "title": "Panteon",
+      "type": "activity",
+      "reservation_time": null,
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": null,
+      "url": "https://www.pantheonroma.com/en/",
+      "metadata": null,
+      "day_plan_position": null,
+      "day_positions": null,
+      "endpoints": []
+    },
+    {
+      "id": 4,
+      "day_id": 1,
+      "accommodation_id": null,
+      "assignment_id": 5,
+      "title": "Trevi purskkaev",
+      "type": "activity",
+      "reservation_time": null,
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": null,
+      "url": "https://fontanaditrevi.roma.it/en/",
+      "metadata": null,
+      "day_plan_position": null,
+      "day_positions": null,
+      "endpoints": []
+    },
+    {
+      "id": 5,
+      "day_id": 2,
+      "accommodation_id": null,
+      "assignment_id": 6,
+      "title": "Colosseumi ametlik piletimüük",
+      "type": "activity",
+      "reservation_time": null,
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": null,
+      "url": "https://ticketing.colosseo.it/en/",
+      "metadata": null,
+      "day_plan_position": null,
+      "day_positions": null,
+      "endpoints": []
+    },
+    {
+      "id": 6,
+      "day_id": 3,
+      "accommodation_id": null,
+      "assignment_id": 10,
+      "title": "Explora",
+      "type": "activity",
+      "reservation_time": null,
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": null,
+      "url": "https://mdbr.it/visita/",
+      "metadata": null,
+      "day_plan_position": null,
+      "day_positions": null,
+      "endpoints": []
+    },
+    {
+      "id": 7,
+      "day_id": 4,
+      "accommodation_id": null,
+      "assignment_id": null,
+      "title": "Metrooga Vatikani",
+      "type": "other",
+      "reservation_time": "2027-04-12T08:15",
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": "Cavourist Terminisse ja sealt A-liiniga Ottavianosse.",
+      "url": null,
+      "metadata": null,
+      "day_plan_position": 0,
+      "day_positions": {
+        "4": 0
+      },
+      "endpoints": []
+    },
+    {
+      "id": 8,
+      "day_id": 4,
+      "accommodation_id": null,
+      "assignment_id": 15,
+      "title": "Vatikani muuseumid",
+      "type": "activity",
+      "reservation_time": null,
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": null,
+      "url": "https://tickets.museivaticani.va/",
+      "metadata": null,
+      "day_plan_position": null,
+      "day_positions": null,
+      "endpoints": []
+    },
+    {
+      "id": 9,
+      "day_id": 5,
+      "accommodation_id": null,
+      "assignment_id": 20,
+      "title": "Finnair, Rooma → Tallinn",
+      "type": "activity",
+      "reservation_time": null,
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": null,
+      "url": "https://www.finnair.com/",
+      "metadata": null,
+      "day_plan_position": null,
+      "day_positions": null,
+      "endpoints": []
+    },
+    {
+      "id": 10,
+      "day_id": 5,
+      "accommodation_id": null,
+      "assignment_id": null,
+      "title": "Tallinna lennujaam",
+      "type": "other",
+      "reservation_time": "2027-04-13T16:55",
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": "Helsingis on ümberistumiseks poolteist tundi.",
+      "url": null,
+      "metadata": null,
+      "day_plan_position": 3,
+      "day_positions": {
+        "5": 3
+      },
+      "endpoints": []
+    },
+    {
+      "id": 11,
+      "day_id": null,
+      "accommodation_id": 1,
+      "assignment_id": null,
+      "title": "FH55 Grand Hotel Palatino, peretuba",
+      "type": "hotel",
+      "reservation_time": null,
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": null,
+      "url": "https://www.fhhotelgroup.it/en/grand-hotel-palatino-roma/rooms-central-rome/family",
+      "metadata": null,
+      "day_plan_position": null,
+      "day_positions": null,
+      "endpoints": []
+    }
+  ],
+  "budget": {
+    "items": [
+      {
+        "id": 1,
+        "category": "Lennud",
+        "name": "Lennud Rooma, 4 inimest ja 2 kohvrit",
+        "total_price": 568,
+        "currency": "EUR",
+        "note": "Finnair",
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 0,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "category": "Lennud",
+        "name": "Lennud koju, 4 inimest ja 2 kohvrit",
+        "total_price": 612,
+        "currency": "EUR",
+        "note": "Finnair",
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 1,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "category": "Majutus",
+        "name": "Peretuba, 4 ööd",
+        "total_price": 1560,
+        "currency": "EUR",
+        "note": "Vastuvõtus saabumisel.",
+        "expense_date": "2027-04-09",
+        "reservation_id": null,
+        "place_id": 501,
+        "sort_order": 2,
+        "payers": []
+      },
+      {
+        "id": 4,
+        "category": "Majutus",
+        "name": "Linnamaks, 2 täiskasvanut × 4 ööd",
+        "total_price": 60,
+        "currency": "EUR",
+        "note": "Vastuvõtus. Alla 10-aastased ei maksa.",
+        "expense_date": "2027-04-09",
+        "reservation_id": null,
+        "place_id": 501,
+        "sort_order": 3,
+        "payers": []
+      },
+      {
+        "id": 8,
+        "category": "Liikumine",
+        "name": "Leonardo Express kesklinna",
+        "total_price": 28,
+        "currency": "EUR",
+        "note": "Kaks täiskasvanu piletit, lapsed kaasas tasuta.",
+        "expense_date": "2027-04-09",
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 4,
+        "payers": []
+      },
+      {
+        "id": 9,
+        "category": "Liikumine",
+        "name": "Leonardo Express lennujaama",
+        "total_price": 28,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": "2027-04-13",
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 5,
+        "payers": []
+      },
+      {
+        "id": 10,
+        "category": "Liikumine",
+        "name": "Metroosõidud, 2 täiskasvanut",
+        "total_price": 24,
+        "currency": "EUR",
+        "note": "Viipega pangakaardilt.",
+        "expense_date": "2027-04-09",
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 6,
+        "payers": []
+      },
+      {
+        "id": 5,
+        "category": "Piletid ja tegevused",
+        "name": "Vatikani muuseumid, 2 + 1",
+        "total_price": 65,
+        "currency": "EUR",
+        "note": "Netis. Nelja-aastane saab tasuta.",
+        "expense_date": "2027-02-15",
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 7,
+        "payers": []
+      },
+      {
+        "id": 6,
+        "category": "Piletid ja tegevused",
+        "name": "Colosseum, 2 täiskasvanut",
+        "total_price": 36,
+        "currency": "EUR",
+        "note": "Netis. Lastele tasuta piletid samast tellimusest.",
+        "expense_date": "2027-03-15",
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 8,
+        "payers": []
+      },
+      {
+        "id": 7,
+        "category": "Piletid ja tegevused",
+        "name": "Explora, 4 piletit",
+        "total_price": 48,
+        "currency": "EUR",
+        "note": "Netis.",
+        "expense_date": "2027-04-04",
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 9,
+        "payers": []
+      },
+      {
+        "id": 11,
+        "category": "Piletid ja tegevused",
+        "name": "Panteon, 2 täiskasvanut",
+        "total_price": 14,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": "2027-04-09",
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 10,
+        "payers": []
+      },
+      {
+        "id": 12,
+        "category": "Piletid ja tegevused",
+        "name": "Trevi purskkaevu äärde, 4 inimest",
+        "total_price": 8,
+        "currency": "EUR",
+        "note": "Kohapeal kaardiga.",
+        "expense_date": "2027-04-09",
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 11,
+        "payers": []
+      },
+      {
+        "id": 13,
+        "category": "Piletid ja tegevused",
+        "name": "Väntauto, 1 tund",
+        "total_price": 25,
+        "currency": "EUR",
+        "note": "Rendipunktis, võta sularaha.",
+        "expense_date": "2027-04-11",
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 12,
+        "payers": []
+      },
+      {
+        "id": 14,
+        "category": "Toit",
+        "name": "Toit, hinnang",
+        "total_price": 450,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 13,
+        "payers": []
+      }
+    ],
+    "by_category": {
+      "Lennud": 1180,
+      "Majutus": 1620,
+      "Liikumine": 80,
+      "Piletid ja tegevused": 196,
+      "Toit": 450
+    },
+    "total": 3526,
+    "currency": "EUR"
+  },
+  "todos": [
+    {
+      "id": 1,
+      "name": "Vatikani muuseumid",
+      "description": "piletid esmaspäevaks kella 9-ks osta veebruaris ametlikult lehelt.",
+      "sort_order": 0,
+      "due_date": null
+    },
+    {
+      "id": 2,
+      "name": "Colosseum",
+      "description": "neli piletit laupäevaks kella 9-ks, müük avaneb 15. märtsil.",
+      "sort_order": 1,
+      "due_date": null
+    },
+    {
+      "id": 3,
+      "name": "Laud Armandos",
+      "description": "broneeri neljale reedeks kella 19-ks.",
+      "sort_order": 2,
+      "due_date": null
+    },
+    {
+      "id": 4,
+      "name": "Explora",
+      "description": "piletid pühapäevaks kella 10-ks osta ette, ukselt ei pruugi enam saada.",
+      "sort_order": 3,
+      "due_date": null
+    },
+    {
+      "id": 5,
+      "name": "ID-kaardid",
+      "description": "kontrolli, et kõigil neljal kehtivad ka aprillis.",
+      "sort_order": 4,
+      "due_date": null
+    },
+    {
+      "id": 6,
+      "name": "Juhiluba",
+      "description": "võta kaasa, väntauto rentija võib selle pandiks küsida.",
+      "sort_order": 5,
+      "due_date": null
+    },
+    {
+      "id": 7,
+      "name": "Voodid",
+      "description": "kirjuta hotellile, et lastel oleks kaks eraldi voodit.",
+      "sort_order": 6,
+      "due_date": null
+    }
+  ],
+  "collab_notes": [
+    {
+      "id": 1,
+      "title": "🧳 Jalad ja joogivesi",
+      "content": "Päevad mööduvad jalgsi ja munakividel, nii et kõigile sissekäidud jalanõud. Tühi joogipudel kaasa: tänavakraanidest saab tasuta külma vett."
+    },
+    {
+      "id": 2,
+      "title": "🗺️ Üks pilet kolmele kohale",
+      "content": "Colosseumi pilet annab sissepääsu ka Forum Romanumile ja Palatinuse mäele. Ostame ühe pileti ja jagame vaatamise kahe päeva peale, et lastel jaksu jätkuks."
+    }
+  ],
+  "collab_links": [
+    {
+      "id": 1,
+      "title": "Rooma ühistransport",
+      "url": "https://www.atac.roma.it/en"
+    },
+    {
+      "id": 2,
+      "title": "Rooma ametlik turismiportaal",
+      "url": "https://www.turismoroma.it/en"
+    }
+  ],
+  "dayDescriptions": {
+    "1": "Hommikune saabumine, Panteon, õhtusöök ja jäätis",
+    "2": "Vana Rooma hommikul, pärastlõunal puhkus ja Monti tänavad",
+    "3": "Lastemuuseum Explora, väntauto pargis ja Hispaania trepp",
+    "4": "Sixtuse kabel hommikul, Sitsiilia riisipallid ja kirik pärast lõunat",
+    "5": "Varajane rong lennujaama ja kaks lendu"
+  },
+  "journal": []
+}

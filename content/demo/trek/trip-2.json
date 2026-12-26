@@ -1,0 +1,891 @@
+{
+  "trip": {
+    "id": 2,
+    "title": "Läti ja Leedu",
+    "description": "Reedel veeparki, laupäeval lossi ja Ristimäele, pühapäeval parun Münchhauseni metsa kaudu koju. Oma autoga ja kaks ööd samas hotellis.\n\nEelarve: Nelja peale kokku, koos kütuse ja söökidega.",
+    "start_date": "2026-05-15",
+    "end_date": "2026-05-17",
+    "cover_image": null,
+    "currency": "EUR"
+  },
+  "members": null,
+  "days": [
+    {
+      "id": 1,
+      "day_number": 1,
+      "date": "2026-05-15",
+      "title": "Tallinnast Jūrmala veeparki",
+      "assignments": [
+        {
+          "id": 1,
+          "order_index": 0,
+          "notes": "Ujumiskott läks pagasnikusse kõige peale.",
+          "assignment_time": "09:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 1,
+            "lat": 59.42738,
+            "lng": 24.77354,
+            "address": "Tallinna bussijaam, Lastekodu 46",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Teele Tallinnast"
+          }
+        },
+        {
+          "id": 2,
+          "order_index": 1,
+          "notes": null,
+          "assignment_time": "11:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 2,
+            "lat": 58.37147,
+            "lng": 24.55126,
+            "address": "Hesburger, Papiniidu 8, Pärnu",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Peatus Pärnus"
+          }
+        },
+        {
+          "id": 3,
+          "order_index": 2,
+          "notes": "Noorem ei tahtnud Kapten Kidi mängumaalt ära tulla. Vanem triivis rõngaga mööda Orinoko jõge ringi, kuni sõrmed olid kortsus.",
+          "assignment_time": "15:00",
+          "assignment_end_time": "20:00",
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 3,
+            "lat": 56.97391,
+            "lng": 23.86055,
+            "address": "Līvu akvaparks, Viestura iela 24, Jūrmala",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Päeva põhiasi"
+              }
+            ],
+            "name": "Līvu veepark"
+          }
+        },
+        {
+          "id": 12,
+          "order_index": 901,
+          "notes": null,
+          "assignment_time": "11:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 12,
+            "lat": null,
+            "lng": null,
+            "address": "Hesburger, Papiniidu 8, Pärnu",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Hesburger, Papiniidu"
+          }
+        },
+        {
+          "id": 13,
+          "order_index": 902,
+          "notes": "Kiire amps kahe liulaskmise vahel.",
+          "assignment_time": "18:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 13,
+            "lat": null,
+            "lng": null,
+            "address": null,
+            "notes": null,
+            "image_url": null,
+            "website": "https://www.akvaparks.lv/en/food_and_drinks/",
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Bistro Zambezy"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "id": 1,
+          "text": "Veepargi välisala oli veel kinni",
+          "time": "Līvu suverand avati alles juunis. Sisebasseinidest ja torudest jätkus terveks õhtuks.",
+          "icon": "🗺️",
+          "sort_order": -1
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "day_number": 2,
+      "date": "2026-05-16",
+      "title": "Rundāle loss ja Ristimägi",
+      "assignments": [
+        {
+          "id": 4,
+          "order_index": 1,
+          "notes": "Kuramaa hertsogi suveloss. Kuldses saalis küsis noorem, kas siin tohib joosta. Ei tohtinud.",
+          "assignment_time": "10:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 4,
+            "lat": 56.41365,
+            "lng": 24.02443,
+            "address": "Rundāles pils, Pilsrundāle",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Päeva põhiasi"
+              }
+            ],
+            "name": "Rundāle loss"
+          }
+        },
+        {
+          "id": 5,
+          "order_index": 2,
+          "notes": "Tulbid õitsesid. Kõige kauem jäime aia mängunurka, kus on vanaaegsed kiiged ja puukujud.",
+          "assignment_time": "11:45",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 5,
+            "lat": null,
+            "lng": null,
+            "address": null,
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Tipphetk"
+              }
+            ],
+            "name": "Prantsuse aed"
+          }
+        },
+        {
+          "id": 6,
+          "order_index": 3,
+          "notes": "Madal küngas Šiauliai lähedal, üleni riste täis. Lapsed panid sinna oma väikese puuristi ja otsisid sellele pool tundi õiget kohta.",
+          "assignment_time": "15:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 6,
+            "lat": 56.01503,
+            "lng": 23.41568,
+            "address": "Kryžių kalnas, Domantai, Šiaulių r.",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Tipphetk"
+              }
+            ],
+            "name": "Ristimägi"
+          }
+        },
+        {
+          "id": 7,
+          "order_index": 4,
+          "notes": "Umbes kaks tundi ja üks pikk kuuldemäng. Noorem magas juba enne Läti piiri.",
+          "assignment_time": "16:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 7,
+            "lat": 56.92718,
+            "lng": 24.16025,
+            "address": "Lido atpūtas centrs, Krasta iela 76, Rīga",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Tagasi Riiga"
+          }
+        },
+        {
+          "id": 14,
+          "order_index": 903,
+          "notes": null,
+          "assignment_time": "08:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 14,
+            "lat": null,
+            "lng": null,
+            "address": "Hampton by Hilton Riga Airport, Priežkalni A, Mārupe",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Hotelli hommikusöök"
+          }
+        },
+        {
+          "id": 16,
+          "order_index": 905,
+          "notes": null,
+          "assignment_time": "12:45",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 16,
+            "lat": null,
+            "lng": null,
+            "address": "Rundāles pils, Pilsrundāle",
+            "notes": null,
+            "image_url": null,
+            "website": "https://visit.bauska.lv/en/objects/cafe-ozollade-/",
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Kohvik Ozollāde"
+          }
+        },
+        {
+          "id": 17,
+          "order_index": 906,
+          "notes": "Mõlemad lapsed ladusid kandikule pannkooke.",
+          "assignment_time": "18:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 17,
+            "lat": null,
+            "lng": null,
+            "address": "Krasta iela 76, Rīga",
+            "notes": null,
+            "image_url": null,
+            "website": "https://www.lido.lv/en/contacts/lido-atputas-centrs",
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Lido atpūtas centrs"
+          }
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": 3,
+      "day_number": 3,
+      "date": "2026-05-17",
+      "title": "Münchhauseni metsa kaudu koju",
+      "assignments": [
+        {
+          "id": 8,
+          "order_index": 1,
+          "notes": "Paruni lood on metsas puust kujudena. Lapsed jooksid ees ja hõikasid iga kord, kui järgmine puude vahelt paistma hakkas.",
+          "assignment_time": "10:45",
+          "assignment_end_time": "12:15",
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 8,
+            "lat": 57.40482,
+            "lng": 24.42531,
+            "address": "Minhauzena muzejs, Duntes muiža, Dunte",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Päeva põhiasi"
+              }
+            ],
+            "name": "Münchhauseni muuseum ja metsarada"
+          }
+        },
+        {
+          "id": 9,
+          "order_index": 2,
+          "notes": null,
+          "assignment_time": "14:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 9,
+            "lat": 58.38464,
+            "lng": 24.49908,
+            "address": "Resto Bison, Rüütli 14, Pärnu",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Lõuna Pärnus"
+          }
+        },
+        {
+          "id": 10,
+          "order_index": 3,
+          "notes": "Vanem käis põlvini vees ja teatas, et ujuda veel ei saa.",
+          "assignment_time": "15:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 10,
+            "lat": 58.37506,
+            "lng": 24.49715,
+            "address": "Pärnu keskrand, Pärnu",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [
+              {
+                "name": "Tipphetk"
+              }
+            ],
+            "name": "Pärnu rand"
+          }
+        },
+        {
+          "id": 11,
+          "order_index": 4,
+          "notes": null,
+          "assignment_time": "17:30",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 11,
+            "lat": 59.43952,
+            "lng": 24.73776,
+            "address": "Balti jaam, Toompuiestee 37, Tallinn",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": null,
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Tagasi Tallinnas"
+          }
+        },
+        {
+          "id": 15,
+          "order_index": 904,
+          "notes": null,
+          "assignment_time": "08:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 15,
+            "lat": null,
+            "lng": null,
+            "address": "Hampton by Hilton Riga Airport, Priežkalni A, Mārupe",
+            "notes": null,
+            "image_url": null,
+            "website": null,
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Hotelli hommikusöök"
+          }
+        },
+        {
+          "id": 18,
+          "order_index": 907,
+          "notes": "Täiskasvanutele steigid, lastele burgerid.",
+          "assignment_time": "14:00",
+          "assignment_end_time": null,
+          "accommodation_id": null,
+          "route_excluded": null,
+          "leg_transport_mode": null,
+          "incoming_leg_transport_mode": null,
+          "place": {
+            "id": 18,
+            "lat": null,
+            "lng": null,
+            "address": "Rüütli 14, Pärnu",
+            "notes": null,
+            "image_url": null,
+            "website": "https://www.bisonhouse.ee/",
+            "place_time": null,
+            "end_time": null,
+            "category": {
+              "name": "Restaurant"
+            },
+            "price": null,
+            "currency": null,
+            "tags": [],
+            "name": "Resto Bison"
+          }
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "accommodations": [
+    {
+      "id": 1,
+      "place_id": 501,
+      "start_day_id": 1,
+      "end_day_id": 3,
+      "check_in": "15:00",
+      "check_out": "12:00",
+      "confirmation": null,
+      "notes": "Toad: Kaks uksega ühendatud tuba: ühes lai kaheinimesevoodi, teises kaks üheinimesevoodit.\nMaja: Uus hotell, avatud aprillis 2022.\nHommikusöök: Soe puhvet toa hinnas.\nParkimine: Hotelli oma tasuline parkla, 90 kohta.",
+      "place_name": "Hampton by Hilton Riga Airport",
+      "place_address": "Hampton by Hilton Riga Airport, Priežkalni A, Mārupe",
+      "place_image": null,
+      "place_lat": 56.9228,
+      "place_lng": 23.99822
+    }
+  ],
+  "reservations": [
+    {
+      "id": 1,
+      "day_id": 1,
+      "accommodation_id": null,
+      "assignment_id": 3,
+      "title": "Līvu akvaparks",
+      "type": "activity",
+      "reservation_time": null,
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": null,
+      "url": "https://www.akvaparks.lv/en/",
+      "metadata": null,
+      "day_plan_position": null,
+      "day_positions": null,
+      "endpoints": []
+    },
+    {
+      "id": 2,
+      "day_id": 1,
+      "accommodation_id": null,
+      "assignment_id": null,
+      "title": "Check-in hotellis",
+      "type": "other",
+      "reservation_time": "2026-05-15T20:30",
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": "Veepargist veerand tundi. Lapsed jäid märgade juustega magama.",
+      "url": null,
+      "metadata": null,
+      "day_plan_position": 3,
+      "day_positions": {
+        "1": 3
+      },
+      "endpoints": []
+    },
+    {
+      "id": 3,
+      "day_id": 2,
+      "accommodation_id": null,
+      "assignment_id": null,
+      "title": "Sõit Rundālesse",
+      "type": "other",
+      "reservation_time": "2026-05-16T09:00",
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": "Veidi üle tunni lõuna poole.",
+      "url": null,
+      "metadata": null,
+      "day_plan_position": 0,
+      "day_positions": {
+        "2": 0
+      },
+      "endpoints": []
+    },
+    {
+      "id": 4,
+      "day_id": 2,
+      "accommodation_id": null,
+      "assignment_id": 4,
+      "title": "Rundāle lossimuuseum",
+      "type": "activity",
+      "reservation_time": null,
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": null,
+      "url": "https://rundale.net/en/",
+      "metadata": null,
+      "day_plan_position": null,
+      "day_positions": null,
+      "endpoints": []
+    },
+    {
+      "id": 5,
+      "day_id": 3,
+      "accommodation_id": null,
+      "assignment_id": null,
+      "title": "Check-out",
+      "type": "other",
+      "reservation_time": "2026-05-17T09:30",
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": null,
+      "url": null,
+      "metadata": null,
+      "day_plan_position": 0,
+      "day_positions": {
+        "3": 0
+      },
+      "endpoints": []
+    },
+    {
+      "id": 6,
+      "day_id": 3,
+      "accommodation_id": null,
+      "assignment_id": 8,
+      "title": "Münchhauseni muuseum",
+      "type": "activity",
+      "reservation_time": null,
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": null,
+      "url": "https://www.minhauzens.lv/en",
+      "metadata": null,
+      "day_plan_position": null,
+      "day_positions": null,
+      "endpoints": []
+    },
+    {
+      "id": 7,
+      "day_id": null,
+      "accommodation_id": 1,
+      "assignment_id": null,
+      "title": "Hampton by Hilton Riga Airport",
+      "type": "hotel",
+      "reservation_time": null,
+      "reservation_end_time": null,
+      "confirmation_number": null,
+      "notes": null,
+      "url": "https://www.hilton.com/en/hotels/rixrahx-hampton-riga-airport/",
+      "metadata": null,
+      "day_plan_position": null,
+      "day_positions": null,
+      "endpoints": []
+    }
+  ],
+  "budget": {
+    "items": [
+      {
+        "id": 1,
+        "category": "Majutus",
+        "name": "Hotell, 2 ööd, kaks tuba",
+        "total_price": 312,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": 501,
+        "sort_order": 0,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "category": "Majutus",
+        "name": "Hotelli parkla, 2 ööd",
+        "total_price": 16,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": 501,
+        "sort_order": 1,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "category": "Kütus",
+        "name": "Kütus",
+        "total_price": 114,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 2,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "category": "Piletid ja parklad",
+        "name": "Līvu veepark, 2 + 2",
+        "total_price": 106.5,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 3,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "category": "Piletid ja parklad",
+        "name": "Veepargi parkla",
+        "total_price": 1,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 4,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "category": "Piletid ja parklad",
+        "name": "Rundāle loss ja aed, perepilet",
+        "total_price": 38,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 5,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "category": "Piletid ja parklad",
+        "name": "Parkimine Ristimäel",
+        "total_price": 2,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 6,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "category": "Piletid ja parklad",
+        "name": "Münchhauseni muuseum ja metsarada",
+        "total_price": 23,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 7,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "category": "Söök",
+        "name": "Söögid teel",
+        "total_price": 248.5,
+        "currency": "EUR",
+        "note": null,
+        "expense_date": null,
+        "reservation_id": null,
+        "place_id": null,
+        "sort_order": 8,
+        "payers": [
+          {
+            "user_id": 1
+          }
+        ]
+      }
+    ],
+    "by_category": {
+      "Majutus": 328,
+      "Kütus": 114,
+      "Piletid ja parklad": 170.5,
+      "Söök": 248.5
+    },
+    "total": 861,
+    "currency": "EUR"
+  },
+  "todos": [],
+  "collab_notes": [],
+  "collab_links": [],
+  "dayDescriptions": {
+    "1": "Via Baltica, lõuna Pärnus ja õhtu Līvu veepargis",
+    "2": "Ring Leetu ja tagasi, õhtusöök Lidos",
+    "3": "Puukujude rada Duntes, lõuna ja rand Pärnus"
+  },
+  "journal": []
+}
