@@ -33,7 +33,8 @@ export default defineConfig({
   use: {
     trace: 'on-first-retry',
     // No test asks the real forecast service; a test that wants a forecast routes its own.
-    launchOptions: { args: ['--host-resolver-rules=MAP api.open-meteo.com ~NOTFOUND'] },
+    // Unhinted, since CI's Linux rounds each letter's width up, which no phone does.
+    launchOptions: { args: ['--host-resolver-rules=MAP api.open-meteo.com ~NOTFOUND', '--font-render-hinting=none'] },
   },
   webServer: [
     ...MODES.map(({ port, env, before = '' }) => ({
