@@ -50,7 +50,7 @@ describe('the demo clock (ADR-018)', () => {
       expect(text).toContain('Wednesday 9 December');
       expect(page.querySelector('output')?.textContent).toBe('700');
       // A live forecast would be today's real one, not 9 December's: the averages stand.
-      expect(page.querySelector('.retk-weather')?.getAttribute('aria-label')).toMatch(/usual for these days$/);
+      expect(page.querySelector('.retk-weather')?.getAttribute('aria-label')).toMatch(/average for these dates$/);
     });
   }
 });

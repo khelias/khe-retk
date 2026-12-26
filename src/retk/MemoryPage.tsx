@@ -18,7 +18,7 @@ const copy = {
   route: { et: 'Teekond', en: 'The route' },
   stamps: { et: 'Peatused', en: 'The stops' },
   days: { et: 'Päevad', en: 'Days' },
-  most: { et: 'Rekordid', en: 'The most' },
+  most: { et: 'Rekordid', en: 'Trip records' },
   longestDrive: { et: 'Pikim sõit', en: 'Longest drive' },
   longestStay: { et: 'Pikim peatus', en: 'Longest stay' },
   money: { et: 'Raha täpsemalt', en: 'Money in detail' },

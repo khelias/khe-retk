@@ -11,7 +11,7 @@ import { clearSignInParam, signInHref, signInOffered } from '@/lib/sign-in';
 import { loadTrips } from '@/data/trips';
 import { loadPhotoPicks, withTripPhotos } from '@/data/photos';
 import type { Trip } from '@/data/types';
-import { DEMO_DATE_LINE, DEMO_NOTE, demoLinkHref } from '@/data/demo-copy';
+import { DEMO_DATE_LINE, DEMO_LANGUAGE_NOTE, DEMO_NOTE, demoLinkHref } from '@/data/demo-copy';
 import type { AtlasNav } from '@/components/AtlasLink';
 import { RetkTrip } from '@/retk/RetkTrip';
 import { Memory } from '@/retk/MemoryPage';
@@ -206,7 +206,7 @@ function TripApp() {
         </div>
       ) : (
         // The demo's home: the shelf in the family frame.
-        <Shelf trips={trips} locale={locale} nav={atlas} photos={photos} endNote={buildMode === 'demo' ? t(DEMO_DATE_LINE, locale) : undefined} />
+        <Shelf trips={trips} locale={locale} nav={atlas} photos={photos} endNote={buildMode === 'demo' ? t(DEMO_DATE_LINE, locale) : undefined} topNote={buildMode === 'demo' && locale === 'en' ? DEMO_LANGUAGE_NOTE : undefined} />
       )}
     </main>
   );

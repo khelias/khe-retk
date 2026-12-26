@@ -43,6 +43,8 @@ interface ShelfProps {
   photos?: ReadonlyMap<string, TripPhotos>;
   /** A quiet line after the last year, such as the demo's frozen date. */
   endNote?: string;
+  /** A line over everything, such as the demo's note that its trips are in Estonian. */
+  topNote?: string;
 }
 
 /** `3 reisi · 32 ööd`. */
@@ -63,7 +65,7 @@ function monthsText(trip: Trip, locale: Locale): string {
  * the years as covers, the three latest open and the older ones folded. The
  * same shelf is the demo's home under the family header.
  */
-export function Shelf({ trips, locale, nav, header, notice, photos, endNote }: ShelfProps) {
+export function Shelf({ trips, locale, nav, header, notice, photos, endNote, topNote }: ShelfProps) {
   const today = useToday();
   const shelf = useMemo(() => buildShelf(trips, today), [trips, today]);
   // The demo's shelf sits in the family frame's own main.
@@ -86,6 +88,7 @@ export function Shelf({ trips, locale, nav, header, notice, photos, endNote }: S
       )}
       <Main className="retk-shelf__main">
         {notice}
+        {topNote ? <p className="retk-shelf__lang">{topNote}</p> : null}
         <OfflineLine locale={locale} />
         {shelf.top.length > 0 ? (
           <ul className="retk-shelf__now">

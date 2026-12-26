@@ -11,7 +11,7 @@ import { Sheet } from './Sheet';
 
 const copy = {
   weather: { et: 'Ilm', en: 'Weather' },
-  usually: { et: 'tavaliselt sel ajal', en: 'usual for these days' },
+  usually: { et: 'tavaliselt sel ajal', en: 'average for these dates' },
   forecast: { et: 'prognoos', en: 'forecast' },
   byDay: { et: 'päeval', en: 'by day' },
   byNight: { et: 'öösel', en: 'by night' },

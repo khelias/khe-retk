@@ -15,6 +15,9 @@ export const DEMO_TITLE = `${APP_NAME} · KHE`;
 /** Under the app's name in the header (estate ADR-035 point 11): whose trips these are. */
 export const DEMO_NOTE = { et: 'Väljamõeldud pere', en: 'Made-up family' };
 
+/** Said to an English reader only: the invented trips are written in Estonian (ADR-018). */
+export const DEMO_LANGUAGE_NOTE = 'The trips are in Estonian.';
+
 /** The frozen date, at the end of the shelf. */
 export const DEMO_DATE_LINE = {
   et: 'Demos on täna 9. detsember 2026.',
