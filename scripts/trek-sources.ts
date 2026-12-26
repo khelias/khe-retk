@@ -37,3 +37,12 @@ export function mapReads(reads: readonly unknown[], overlay: Overlay, today: str
     return entry ? [storedTripSchema.parse(fromTrek(read, entry, today))] : [];
   });
 }
+
+/** The trips the overlay names, shared as the overlay beside the build says. The reader's answer may
+ *  still carry the overlay before it, and a share withdrawn since must not be built again. */
+export function sharedAsNamed(answered: readonly StoredTrip[], named: Overlay['trips']): StoredTrip[] {
+  return answered.flatMap((trip) => {
+    const entry = named.find((one) => one.id === trip.id);
+    return entry ? [{ ...trip, share: entry.share }] : [];
+  });
+}

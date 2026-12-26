@@ -29,7 +29,7 @@ import { forShare } from '../src/data/trek/share';
 import { trekDocumentSchema } from '../src/data/trek/document';
 import type { StoredTrip } from '../src/data/types';
 import { validDocument } from './site-check';
-import { readOverlay } from './trek-sources';
+import { readOverlay, sharedAsNamed } from './trek-sources';
 
 const OUT_DIR = new URL('../output/share/', import.meta.url);
 /** Outside the slugs' directory, so no copy of that directory can carry it. */
@@ -84,7 +84,7 @@ async function trekTrips(): Promise<StoredTrip[]> {
         problem = `has no ${missing.join(', ')}`;
         continue;
       }
-      return answered.filter((trip) => named.some((one) => one.id === trip.id));
+      return sharedAsNamed(answered, named);
     } catch (error) {
       problem = error instanceof Error ? error.message : 'failed';
     }

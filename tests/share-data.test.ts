@@ -1,9 +1,12 @@
 import { describe, expect, it } from 'vitest';
 import { shareBlockedReason, shareableTrips, toPlanTrip, toSharedTrip } from '../src/data/share';
 import { storedTripSchema, tripsDocumentSchema } from '../src/data/schema';
+import { overlaySchema } from '../src/data/trek/overlay';
 import type { StoredTrip } from '../src/data/types';
 import tripsDocument from './fixtures/atlas';
 import { planningFieldsLeft } from '../scripts/site-check';
+import { sharedAsNamed } from '../scripts/trek-sources';
+import { overlayJson } from './fixtures/trek';
 
 /**
  * One fixture carrying every planning field, so a field that stops being
@@ -438,5 +441,21 @@ describe('the journal on a link', () => {
       const [shared] = shareableTrips([{ ...written, share: { slug, plan, journal: true } }], '2026-12-16');
       expect(shared?.trip.journal).toEqual([{ id: 'j1', date: '2025-01-01', title: 'Private words' }]);
     }
+  });
+});
+
+describe('the share settings a site is built by', () => {
+  const answered = [{ ...fixture, share: { slug: 'abcdefghijklmnop', plan: true } }, { ...fixture, id: 'not-named' }];
+  const named = (share?: StoredTrip['share']) => [{ ...overlaySchema.parse(overlayJson).trips[0]!, id: 'fixture', share }];
+
+  it('are the overlay\'s, so a share withdrawn or narrowed since the reader answered is not built as it was', () => {
+    const [withdrawn] = sharedAsNamed(answered, named());
+    expect(withdrawn!.share).toBeUndefined();
+    expect(shareBlockedReason(withdrawn!)).not.toBeNull();
+    expect(sharedAsNamed(answered, named({ slug: 'abcdefghijklmnop' })).map((trip) => trip.share)).toEqual([{ slug: 'abcdefghijklmnop' }]);
+  });
+
+  it('leave out a trip the overlay does not name', () => {
+    expect(sharedAsNamed(answered, named()).map((trip) => trip.id)).toEqual(['fixture']);
   });
 });
