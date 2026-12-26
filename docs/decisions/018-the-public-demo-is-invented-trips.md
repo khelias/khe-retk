@@ -32,9 +32,10 @@ of real places reads as true.
    atlas's (the editor went on 2026-12-19).
 3. **Nothing of the family's reaches the demo, or this repo.** What to look
    for can only be read off the family's own data, so the search is the
-   private repo's: before anything here is published it reads the repo, its
-   history and the built demo for the family's texts, ids, dates, codes,
-   photos and places. The demo build itself refuses a point within the home
+   private repo's: the check of every commit reads the repo, its history and
+   the built demo for the family's texts, ids, dates, codes, photos and
+   places. `ci.yml` has none of that data, so it publishes without a search
+   of its own: what is on `main` is public already. The demo build itself refuses a point within the home
    radius where one is configured. Invented trips start and end at public
    places.
 4. **Its photos are freely licensed files in git**, under

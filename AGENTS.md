@@ -161,8 +161,8 @@ design-preview.html  dev-only token preview, in English
     See [Share builds](ARCHITECTURE.md#share-builds). The public demo holds
     no real trip at all
     ([ADR-018](docs/decisions/018-the-public-demo-is-invented-trips.md)): its
-    trips are invented, its photos licensed with credits, and it is searched for
-    private data before it is published. See [Demo build](ARCHITECTURE.md#demo-build).
+    trips are invented, its photos licensed with credits, and every commit is
+    searched for private data before it is made. See [Demo build](ARCHITECTURE.md#demo-build).
 
 ## Naming a trip
 
@@ -207,8 +207,11 @@ option on. `e2e/offline.spec.ts` runs the worker of a real build with the option
 
 ## Deployment
 
-This repo deploys nothing private. The demo's pages at khe.ee/trips/ and the private
-instance both build from `main`; the instance's deploy is in its own repo
+This repo deploys nothing private. A push to `main` that passes `ci.yml` commits the demo's
+pages to the branch `site`, which khe.ee's server fetches within minutes
+([estate ADR-001](https://github.com/khelias/khe-architecture/blob/main/decisions/001-repo-per-product.md));
+to go back, revert the commit. The private instance builds from the newest commit of `main`
+whose CI passed, in its own repo
 ([estate ADR-054](https://github.com/khelias/khe-architecture/blob/main/decisions/054-trek-holds-the-familys-trips-and-trips-reads-them.md)
 point 9). Lock file maintenance is off (`renovate.json` says why).
 

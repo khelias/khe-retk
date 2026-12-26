@@ -11,7 +11,8 @@ permissions:
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
+  # A push to main is published by its run, so a running one always finishes.
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   quality:
@@ -51,8 +52,35 @@ jobs:
       - name: Build demo
         run: npm run demo:build
 
+      - name: Lay out the demo
+        if: github.event_name == 'push'
+        run: mkdir "$RUNNER_TEMP/site" && cp -R output/demo/site "$RUNNER_TEMP/site/trips"
+
       - name: Install Playwright browsers
         run: npx playwright install --with-deps chromium
 
       - name: E2E tests
         run: npm run test:e2e
+
+      - name: Upload the demo
+        if: github.event_name == 'push'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: demo
+          path: ${{ runner.temp }}/site/
+          retention-days: 1
+          if-no-files-found: error
+
+  # The demo at khe.ee/trips. khe.ee's server fetches the branch `site` every two minutes
+  # (estate ADR-001).
+  publish:
+    name: Publish
+    needs: quality
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+      actions: read
+    uses: khelias/khe-homelab/.github/workflows/publish-site.yml@182f8e4eb64748e9f3e5a6abaeb914595bb26f43 # main
+    with:
+      artifact: demo
+      folders: trips
