@@ -1,6 +1,6 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { DEMO_PHOTOS, DEMO_PHOTO_DIR, demoPhotosSchema } from '../src/data/demo-photos';
+import { DEMO_COVER_DIR, DEMO_PHOTOS, DEMO_PHOTO_DIR, demoPhotosSchema } from '../src/data/demo-photos';
 import { pickIds } from '../src/data/photo-picks';
 import { demoDocument } from './fixtures/demo-trip';
 
@@ -46,6 +46,12 @@ describe('the demo photos (ADR-018)', () => {
       expect(width, file).toBeLessThanOrEqual(1600);
       expect(apps, file).toEqual([]);
     }
+  });
+
+  it('has every hero again at 800 px for the shelf, and no other', () => {
+    const covers = readdirSync(DEMO_COVER_DIR);
+    expect(covers.sort()).toEqual(Object.values(photos.trips).flatMap(({ hero }) => hero ?? []).sort());
+    for (const file of covers) expect(jpegInfo(readFileSync(`${DEMO_COVER_DIR}${file}`)), file).toEqual({ width: 800, apps: [] });
   });
 
   it('the parser finds an Exif segment where there is one', () => {

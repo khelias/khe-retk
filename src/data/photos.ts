@@ -8,6 +8,8 @@ import { photoPath, photoPicksSchema } from './photo-picks';
  *  ISO date and one of a base by its stop's id, as addresses, and the credits of the demo's licensed files. */
 export interface TripPhotos {
   hero?: string;
+  /** The hero at 800 px, for a cover on the shelf; the demo has one. */
+  cover?: string;
   days: Readonly<Record<string, readonly string[]>>;
   stops?: Readonly<Record<string, string>>;
   credits: readonly PhotoCredit[];

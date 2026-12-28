@@ -8,9 +8,10 @@ import tailwindcss from '@tailwindcss/vite';
 import type { StoredTripsDocument } from '@/data/types';
 import { demoHead, shareHead } from './src/data/share-head.ts';
 import { photoKeyOf } from './src/data/photo-keys.ts';
-import { DEMO_PHOTOS, DEMO_PHOTO_DIR, demoPhotosSchema, type DemoPhotos } from './src/data/demo-photos.ts';
+import { DEMO_COVER_DIR, DEMO_PHOTOS, DEMO_PHOTO_DIR, demoPhotosSchema, type DemoPhotos } from './src/data/demo-photos.ts';
 import { pickIds } from './src/data/photo-picks.ts';
 import { themeHeadPlugin } from './src/lib/theme-head.ts';
+import { themeStorageKey } from './src/lib/theme.ts';
 import { consentHeadPlugin } from './src/lib/consent-head.ts';
 import { installPlugin } from './install/plugin.ts';
 import { ASSET_REGISTRY, assetRegistryPlugin, documentRegistry, familyRegistry, inventedRegistry } from './scripts/asset-registry.ts';
@@ -59,13 +60,15 @@ interface PublicPhotos {
   /** By file name; a file without one fails the build. */
   credits?: DemoPhotos['files'];
   dir: string;
+  /** Where the heroes' smaller copies are, by the same names. */
+  coverDir?: string;
 }
 
 /** The demo's photos: `content/demo/photos.json` and its files, each with its credits. */
 function demoPhotos(): PublicPhotos {
   const root = fileURLToPath(new URL('./', import.meta.url));
   const { trips, files } = demoPhotosSchema.parse(JSON.parse(readFileSync(resolve(root, DEMO_PHOTOS), 'utf8')));
-  return { trips, credits: files, dir: resolve(root, DEMO_PHOTO_DIR) };
+  return { trips, credits: files, dir: resolve(root, DEMO_PHOTO_DIR), coverDir: resolve(root, DEMO_COVER_DIR) };
 }
 
 /** A plan share's photos: the family's own, so no credits. */
@@ -80,7 +83,7 @@ function planSharePhotos(file: string): PublicPhotos {
  * and their credits. Generated rather than globbed, so neither the source paths
  * nor a file the picks do not name reach the bundle.
  */
-function publicPhotosPlugin({ trips: picksByTrip, credits: creditOf, dir }: PublicPhotos): Plugin {
+function publicPhotosPlugin({ trips: picksByTrip, credits: creditOf, dir, coverDir }: PublicPhotos): Plugin {
   return {
     name: 'khe-public-photos',
     resolveId: (id) => (id === PUBLIC_PHOTO_URLS ? `\0${PUBLIC_PHOTO_URLS}` : undefined),
@@ -88,6 +91,7 @@ function publicPhotosPlugin({ trips: picksByTrip, credits: creditOf, dir }: Publ
       if (id !== `\0${PUBLIC_PHOTO_URLS}`) return undefined;
       const used = pickIds(Object.values(picksByTrip));
       const ref = (file: string) => `photo${String(used.indexOf(file))}`;
+      const covers = coverDir ? new Set(Object.values(picksByTrip).flatMap(({ hero }) => hero ?? [])) : [];
       const trips = Object.entries(picksByTrip).map(([tripId, picks]) => {
         const days = Object.entries(picks.days).map(([date, files]) => `${JSON.stringify(date)}: [${files.map(ref).join(', ')}]`);
         const stops = Object.entries(picks.stops).map(([stop, file]) => `${JSON.stringify(stop)}: ${ref(file)}`);
@@ -96,10 +100,12 @@ function publicPhotosPlugin({ trips: picksByTrip, credits: creditOf, dir }: Publ
           if (credit === undefined) throw new Error(`no credits for photo ${file}`);
           return JSON.stringify(credit);
         });
-        return `${JSON.stringify(tripId)}: { ${picks.hero ? `hero: ${ref(picks.hero)}, ` : ''}days: { ${days.join(', ')} }, stops: { ${stops.join(', ')} }, credits: [${credits.join(', ')}] }`;
+        const hero = picks.hero ? `hero: ${ref(picks.hero)}, ${coverDir ? `cover: small${ref(picks.hero)}, ` : ''}` : '';
+        return `${JSON.stringify(tripId)}: { ${hero}days: { ${days.join(', ')} }, stops: { ${stops.join(', ')} }, credits: [${credits.join(', ')}] }`;
       });
       return [
         ...used.map((file, index) => `import photo${String(index)} from ${JSON.stringify(resolve(dir, file))};`),
+        ...[...covers].map((file) => `import small${ref(file)} from ${JSON.stringify(resolve(coverDir!, file))};`),
         `export const publicPhotos = { ${trips.join(', ')} };`,
       ].join('\n');
     },
@@ -180,7 +186,7 @@ export default defineConfig({
   plugins: [
     react(),
     tailwindcss(),
-    themeHeadPlugin(),
+    themeHeadPlugin(themeStorageKey(isDemoBuild)),
     assetRegistryPlugin(() =>
       tripsData ? documentRegistry(tripsData, family && `${family}/assets`)
         : atlasFixture && atlasFixture !== 'family' ? inventedRegistry()

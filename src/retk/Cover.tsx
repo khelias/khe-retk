@@ -208,6 +208,10 @@ interface CoverProps {
   art?: HeroArtKey;
   /** A photo's address, in place of the drawing while it loads; the drawing is the fallback. */
   photo?: string;
+  /** That photo at 800 px, which a phone takes on the shelf. */
+  smallPhoto?: string;
+  /** The photo waits until the cover is near the screen. */
+  lazy?: boolean;
   /** Told when that photo does not load. */
   onPhotoFail?: () => void;
   /** A stock photo's URL (the trip's hero), for a trip with no picked photo. */
@@ -260,7 +264,7 @@ export function WeatherArt({ color, sky, size }: { color?: string; sky: Sky; siz
  * colour, the title on a darker band below it (ADR-015 point 4). A drawing is
  * decorative, so the words are all in the band and the line over it.
  */
-export function Cover({ color, art, photo, onPhotoFail, image, alt = '', hero = false, artAtEnd = false, over, children }: CoverProps) {
+export function Cover({ color, art, photo, smallPhoto, lazy, onPhotoFail, image, alt = '', hero = false, artAtEnd = false, over, children }: CoverProps) {
   const [failed, setFailed] = useState(false);
   const [imageFailed, setImageFailed] = useState(false);
   const colors = coverColors(color);
@@ -271,7 +275,7 @@ export function Cover({ color, art, photo, onPhotoFail, image, alt = '', hero = 
     <span className={`retk-cover${hero ? ' retk-cover--hero' : ''}${shown || stock ? ' has-photo' : ''}`} style={style}>
       <span className="retk-cover__art">
         {shown ? (
-          <PickedPhoto src={shown} className="retk-cover__photo" alt={alt} onFail={() => { setFailed(true); onPhotoFail?.(); }} />
+          <PickedPhoto src={shown} small={smallPhoto} lazy={lazy} className="retk-cover__photo" alt={alt} onFail={() => { setFailed(true); onPhotoFail?.(); }} />
         ) : stock ? (
           <img className="retk-cover__photo" src={stock} alt={alt} onError={() => { setImageFailed(true); }} />
         ) : art ? (
@@ -289,15 +293,19 @@ export function Cover({ color, art, photo, onPhotoFail, image, alt = '', hero = 
 /** A trip's photo: in the atlas a pick from the deploy's `/photos/` (ADR-010 point 2), in the demo a
  *  licensed file (ADR-018). It removes itself if the file
  *  fails, so what stands behind it (a cover's drawing) shows instead; `onFail` tells the owner. */
-export function PickedPhoto({ src, className, alt, lazy = false, onFail }: { src: string; className?: string; alt: string; lazy?: boolean; onFail?: () => void }) {
+export function PickedPhoto({ src, small, className, alt, lazy = false, onFail }: { src: string; small?: string; className?: string; alt: string; lazy?: boolean; onFail?: () => void }) {
   const [failed, setFailed] = useState(false);
   if (failed) return null;
   return (
     <img
+      // Before the address, which starts the download.
+      loading={lazy ? 'lazy' : undefined}
       className={className}
+      // On a phone about twice its cover's pixels is enough; a wide, sharp screen takes the whole photo.
+      sizes={small ? '(min-width: 600px) 600px, 250px' : undefined}
+      srcSet={small ? `${small} 800w, ${src} 1600w` : undefined}
       src={src}
       alt={alt}
-      loading={lazy ? 'lazy' : undefined}
       onError={() => {
         setFailed(true);
         onFail?.();

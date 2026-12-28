@@ -25,7 +25,7 @@
 import { readFileSync } from 'node:fs';
 import { mkdir } from 'node:fs/promises';
 import { chromium } from '@playwright/test';
-import { THEME_STORAGE_KEY } from '../src/lib/theme';
+import { themeStorageKey } from '../src/lib/theme';
 import { familyPath } from './family';
 
 /** The trips the shots are of, by id, and the clocks they are taken at. */
@@ -173,7 +173,7 @@ for (const shot of pdfOnly ? [] : shots.filter((candidate) => !only || only.test
   if (shot.theme) {
     await page.addInitScript(({ key, theme }: { key: string; theme: string }) => {
       window.localStorage.setItem(key, theme);
-    }, { key: THEME_STORAGE_KEY, theme: shot.theme });
+    }, { key: themeStorageKey(false), theme: shot.theme });
   }
   // Not `networkidle`: the dev server's MapLibre worker counts as a request
   // that never finishes, so the fixed waits give the map its time instead.

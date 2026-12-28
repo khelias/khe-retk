@@ -94,7 +94,7 @@ export function Shelf({ trips, locale, nav, header, notice, photos, endNote, top
           <ul className="retk-shelf__now">
             {shelf.top.map((trip) => (
               <li key={trip.id}>
-                <TopCover trip={trip} today={today} locale={locale} nav={nav} wide={shelf.top.length === 1} photo={photos?.get(trip.id)?.hero} />
+                <TopCover trip={trip} today={today} locale={locale} nav={nav} wide={shelf.top.length === 1} photos={photos?.get(trip.id)} />
               </li>
             ))}
           </ul>
@@ -159,7 +159,7 @@ function Covers({ year, lead = false, locale, nav, photos }: { year: ShelfYear; 
       {year.trips.map((trip) => (
         <li key={trip.id}>
           <AtlasLink nav={nav} slug={trip.id} className="retk-cover-link">
-            <Cover color={trip.color} art={trip.heroArt} photo={photos?.get(trip.id)?.hero} image={stockCover(trip)}>
+            <Cover color={trip.color} art={trip.heroArt} photo={photos?.get(trip.id)?.hero} smallPhoto={photos?.get(trip.id)?.cover} lazy image={stockCover(trip)}>
               <span className="retk-cover__title"><TripName trip={trip} locale={locale} /></span>
               <span className="retk-cover__facts">{coverFacts(trip, locale)}</span>
             </Cover>
@@ -192,7 +192,7 @@ function coverFacts(trip: Trip, locale: Locale): string {
 
 /** The trip under way, with today's day and base, or a trip ahead, with how
  *  far off it is and its dates. */
-function TopCover({ trip, today, locale, nav, wide, photo }: { trip: Trip; today: string; locale: Locale; nav: AtlasNav; wide: boolean; photo?: string }) {
+function TopCover({ trip, today, locale, nav, wide, photos }: { trip: Trip; today: string; locale: Locale; nav: AtlasNav; wide: boolean; photos?: TripPhotos }) {
   const until = daysUntil(trip.startDate, today);
   let over: string;
   let facts: string;
@@ -209,7 +209,7 @@ function TopCover({ trip, today, locale, nav, wide, photo }: { trip: Trip; today
   }
   return (
     <AtlasLink nav={nav} slug={trip.id} className="retk-cover-link retk-cover-link--top">
-      <Cover color={trip.color} art={trip.heroArt} photo={photo} image={stockCover(trip)} artAtEnd={wide} over={<span className="retk-cover__chip">{over}</span>}>
+      <Cover color={trip.color} art={trip.heroArt} photo={photos?.hero} smallPhoto={photos?.cover} image={stockCover(trip)} artAtEnd={wide} over={<span className="retk-cover__chip">{over}</span>}>
         <span className="retk-cover__title"><TripName trip={trip} locale={locale} /></span>
         {facts ? <span className="retk-cover__facts">{facts}</span> : null}
       </Cover>

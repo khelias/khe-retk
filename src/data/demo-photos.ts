@@ -10,6 +10,9 @@ import { picksSchema } from './photo-picks.ts';
 
 export const DEMO_PHOTOS = 'content/demo/photos.json';
 export const DEMO_PHOTO_DIR = 'content/demo/photos/';
+/** Each trip's hero again, 800 px wide under the same name, for its cover on the shelf. Made with Pillow:
+ *  `resize((800, …), LANCZOS)`, `save(quality=80, optimize=True, progressive=True)`, no metadata kept. */
+export const DEMO_COVER_DIR = 'content/demo/covers/';
 
 /** The licences a demo photo may carry, by the short name Commons gives. */
 export const DEMO_LICENCES = ['CC0', 'CC BY 2.0', 'CC BY 3.0', 'CC BY 4.0', 'CC BY-SA 2.0', 'CC BY-SA 3.0', 'CC BY-SA 4.0', 'Unsplash License'] as const;

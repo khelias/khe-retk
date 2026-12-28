@@ -74,3 +74,26 @@ test('the covers of a row have pictures of one height, whatever their names', as
     expect(heights[0]).toBeGreaterThan(200);
   }
 });
+
+test('the demo opens in the theme chosen on khe.ee', async ({ page }, testInfo) => {
+  test.skip(testInfo.project.name !== 'demo', 'the atlas and a share keep their own choice');
+  await page.emulateMedia({ colorScheme: 'light' });
+  await page.addInitScript(() => { window.localStorage.setItem('khe-theme', 'dark'); });
+  await page.goto('/?lang=et');
+  await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
+  await expect(page.getByRole('button', { name: 'Tume teema' })).toHaveAttribute('aria-pressed', 'true');
+});
+
+test('a phone takes the small covers of the demo, and only those near the screen', async ({ browser }, testInfo) => {
+  test.skip(testInfo.project.name !== 'demo', 'the atlas has no small copies');
+  const context = await browser.newContext({ baseURL: testInfo.project.use.baseURL, viewport: { width: 390, height: 844 }, deviceScaleFactor: 3 });
+  const page = await context.newPage();
+  await page.goto('/?lang=et');
+  await expect(page.locator('.retk-cover__photo').first()).toBeVisible();
+  await page.waitForLoadState('networkidle');
+  const photos = await page.evaluate(() => performance.getEntriesByType('resource').map(({ name }) => name).filter((name) => name.endsWith('.jpg')));
+  expect(photos.length).toBeGreaterThan(0);
+  for (const photo of photos) expect(photo).toContain('/covers/');
+  await expect(page.locator('.retk-covers .retk-cover__photo').first()).toHaveAttribute('loading', 'lazy');
+  await context.close();
+});

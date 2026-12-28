@@ -790,7 +790,8 @@ When changing map or trip-page layout, re-check the PDF, not just the screen.
 maps design tokens to CSS variables in `@theme inline { ... }`; light and
 dark follow `prefers-color-scheme`, and the shared header toggle overrides
 it with `data-theme` on `<html>`, which an inline script from
-`src/lib/theme-head.ts` sets before first paint. The
+`src/lib/theme-head.ts` sets before first paint. The demo shares its choice with
+khe.ee's other pages (`khe-theme`); the atlas and a share keep their own. The
 single-scroll sections use hand-written class selectors. Tailwind utilities
 remain available; there is no component library, and the one overlay, the
 phone's day list, is a native `<dialog>`. Path alias `@/*` maps to `src/*`.
@@ -1013,7 +1014,8 @@ elsewhere, for a module generated from it that imports each picked file, so
 Vite hashes it into `assets/` and no source path ships; `loadPhotoPicks()`
 hands the shelf, the covers and Mälestus the same `TripPhotos` as the atlas's
 picks, and `withTripPhotos` puts them on Päevad, the days and the bases as it
-does the atlas's. The credits
+does the atlas's. Each hero is also in `content/demo/covers/` at 800 px,
+which a phone takes for the covers on the shelf. The credits
 close the trip's Info, one line a photo, "suurust muudetud". `tests/demo-photos.test.ts` fails on a file without full credits, with
 another licence, wider than 1600 px or carrying Exif.
 

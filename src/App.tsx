@@ -4,7 +4,7 @@ import { roomHref } from '@khelias/ui/rooms';
 import { chromeCopy, supportedLocales, type Locale } from '@/lib/locale';
 import { t } from '@/lib/i18n';
 import { routeLocale, routePath, routeSlug } from '@/lib/trip-helpers';
-import { THEME_STORAGE_KEY } from '@/lib/theme';
+import { themeStorageKey } from '@/lib/theme';
 import { APP_NAME } from '@/lib/app-name';
 import { buildMode } from '@/lib/build-mode';
 import { clearSignInParam, signInHref, signInOffered } from '@/lib/sign-in';
@@ -64,7 +64,7 @@ function TripApp() {
   const [slug, setSlug] = useState<string>(() => initialSlug(trips));
   const [locale, setLocale] = useState<Locale>(routeLocale);
   // The system setting, unless the header toggle has overridden it.
-  const { dark: isDark, toggle: toggleTheme } = useThemeOverride(THEME_STORAGE_KEY);
+  const { dark: isDark, toggle: toggleTheme } = useThemeOverride(themeStorageKey(buildMode === 'demo'));
 
   // A shared document holds exactly one trip, and the path it is served under
   // is the slug, not the trip id - so there is nothing to look up.
