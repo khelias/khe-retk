@@ -226,7 +226,7 @@
         {
           "id": 1,
           "text": "Kirikus katame õlad",
-          "time": "Peetri kirikusse ja Sixtuse kabelisse ei lasta paljaste õlgade ega põlvi paljastavate riietega, ka Panteon on kirik. Õhuke sall seljakotis lahendab asja.",
+          "time": "Peetri kirikusse ja Sixtuse kabelisse ei lasta paljaste õlgade ega põlvedega, ka Panteon on kirik. Õhuke sall seljakotis lahendab asja.",
           "icon": "🛡️",
           "sort_order": -1
         }
@@ -902,7 +902,7 @@
         {
           "id": 2,
           "text": "Kirikus katame õlad",
-          "time": "Peetri kirikusse ja Sixtuse kabelisse ei lasta paljaste õlgade ega põlvi paljastavate riietega, ka Panteon on kirik. Õhuke sall seljakotis lahendab asja.",
+          "time": "Peetri kirikusse ja Sixtuse kabelisse ei lasta paljaste õlgade ega põlvedega, ka Panteon on kirik. Õhuke sall seljakotis lahendab asja.",
           "icon": "🛡️",
           "sort_order": -1
         },

@@ -219,7 +219,7 @@ export const SUNNY_SHARE = 0.08;
 /** Whichever of frost, cold mornings or a wide day-night swing applies. */
 export function weatherExtra(weather: StopWeather): Localized | undefined {
   return weather.low <= 0
-    ? { et: 'öösel pakane', en: 'frost at night' }
+    ? { et: 'öösel miinuskraadid', en: 'frost at night' }
     : weather.low <= 3
       ? { et: 'külmad hommikud', en: 'cold mornings' }
       : weather.high - weather.low >= 14

@@ -481,7 +481,7 @@
               "time": "10:00",
               "end": "12:30",
               "label": {
-                "et": "Husky perekonnaretk",
+                "et": "Pereretk huskydega",
                 "en": "Family husky tour"
               },
               "sub": {
@@ -1506,7 +1506,7 @@
         {
           "id": "mo-husky",
           "label": {
-            "et": "Husky perekonnaretk, 2 + 2",
+            "et": "Pereretk huskydega, 2 + 2",
             "en": "Family husky tour, 2 + 2"
           },
           "amount": {

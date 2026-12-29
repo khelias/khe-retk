@@ -177,7 +177,7 @@
         {
           "id": 5,
           "order_index": 0,
-          "notes": "Suurtele torudele pääseb alates 1,20 meetrist. Suurem mahtus napilt, väiksem võttis madalama Aquatoweri basseini enda valdusse.",
+          "notes": "Suurtele torudele pääseb alates 1,20 meetrist. Suurem oli napilt piisavalt pikk, väiksem võttis madalama Aquatoweri basseini enda valdusse.",
           "assignment_time": "10:00",
           "assignment_end_time": "13:00",
           "accommodation_id": null,
@@ -1636,7 +1636,7 @@
       {
         "id": 12,
         "category": "Söök väljas ja muu",
-        "name": "Jäätised, meened ja muu pisiasi",
+        "name": "Jäätised, meened ja muud pisiasjad",
         "total_price": 95,
         "currency": "EUR",
         "note": null,

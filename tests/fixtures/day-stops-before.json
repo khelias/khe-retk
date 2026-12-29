@@ -35,23 +35,23 @@
  },
  "demo": {
   "lapland-2026": {
-   "input": "30c6c3c545be1d8b96ccd59814eba60ecaccddc8",
+   "input": "71be5ca3c7d1b9ffc24bb646fb8018e7fe3b5e2b",
    "drives": "8da930cf2516dd6875036273e50bdf75376242e3"
   },
   "baltikum-2026": {
-   "input": "f94e2450c207680cd3eee23f02759ff7fc84372b",
+   "input": "6c63bfe7ba47ef9499b6928e7c8592c6261d3dec",
    "drives": "f361de65bee1202c45fcb4fadee9edd943f0cdcd"
   },
   "rooma-2027": {
-   "input": "a4c8ecde261fa05469fdc876023bed8be8e7afc3",
+   "input": "8bee922df8ea63468b33e3b812bf1244607ad110",
    "drives": "fa9751715d753cde2fb36b2e8f5b43d5f772db09"
   },
   "kreeta-2025": {
-   "input": "96fc429dbeead0cc8aa7344ea5cbe8d6867b73fb",
+   "input": "91111dfddf058b7d3dda15e919e463d5b8c4598a",
    "drives": "70d939a47d2cd5a7ad856a6b6f4fd19c6c9f9f15"
   },
   "norra-2025": {
-   "input": "cfb0ba84413242b15f520f447443c65c785daca7",
+   "input": "a5997396adf564a9939a3cd584126d7350e9c2f2",
    "drives": "f4e414d7663161144931df5906846238e4515cbf"
   }
  }

@@ -123,7 +123,7 @@
         {
           "id": 3,
           "order_index": 1,
-          "notes": "Hiiglaslik troll, muinasjutuloss ja pere parvesõit. Suurem tuli parvelt läbimärjana ja läks kohe uuesti järjekorda.",
+          "notes": "Hiiglaslik troll, muinasjutuloss ja kogu pere parvesõit. Suurem tuli parvelt läbimärjana ja läks kohe uuesti järjekorda.",
           "assignment_time": "10:00",
           "assignment_end_time": "17:00",
           "accommodation_id": null,
@@ -154,7 +154,7 @@
         {
           "id": 4,
           "order_index": 2,
-          "notes": "Väiksem sõitis väikese John Deere’iga ringi ringi järel ega tahtnud rooli kellelegi anda.",
+          "notes": "Väiksem sõitis väikese John Deere’iga ring ringi järel ega tahtnud rooli kellelegi anda.",
           "assignment_time": "14:00",
           "assignment_end_time": null,
           "accommodation_id": null,
@@ -577,7 +577,7 @@
         {
           "id": 29,
           "order_index": 907,
-          "notes": "Aknalaud, burgerid ja mägipitsa. Alla sõitsime alles pärast magustoitu.",
+          "notes": "Laud akna all, burgerid ja mägipitsa. Alla sõitsime alles pärast magustoitu.",
           "assignment_time": "17:00",
           "assignment_end_time": null,
           "accommodation_id": null,
@@ -782,7 +782,7 @@
         {
           "id": 6,
           "text": "Teemaksud",
-          "time": "Maanteedel ja Mannheller–Fodnes praamil loeti maks auto numbrimärgilt ning rendifirma võttis selle hiljem kaardilt.",
+          "time": "Maanteedel ja Mannheller–Fodnesi praamil loeti maks auto numbrimärgilt ning rendifirma võttis selle hiljem kaardilt.",
           "icon": "🚗",
           "sort_order": -1
         }
@@ -1231,7 +1231,7 @@
         {
           "id": 7,
           "text": "Teemaksud",
-          "time": "Maanteedel ja Mannheller–Fodnes praamil loeti maks auto numbrimärgilt ning rendifirma võttis selle hiljem kaardilt.",
+          "time": "Maanteedel ja Mannheller–Fodnesi praamil loeti maks auto numbrimärgilt ning rendifirma võttis selle hiljem kaardilt.",
           "icon": "🚗",
           "sort_order": -1
         }
@@ -1417,7 +1417,7 @@
       "reservation_time": "2025-07-08T15:00",
       "reservation_end_time": null,
       "confirmation_number": null,
-      "notes": "Kohvrid sisse ja poest hommikusöögi kraam.",
+      "notes": "Kohvrid sisse ja poest hommikusöögikraam.",
       "url": null,
       "metadata": null,
       "day_plan_position": 2,
@@ -1727,7 +1727,7 @@
       {
         "id": 5,
         "category": "Auto",
-        "name": "Teemaksud ja Mannheller–Fodnes praam",
+        "name": "Teemaksud ja Mannheller–Fodnesi praam",
         "total_price": 58,
         "currency": "EUR",
         "note": null,
@@ -2053,7 +2053,7 @@
       "id": 4,
       "type": "entry",
       "title": "Praam ja gondel",
-      "story": "Kui sõidaksime uuesti, paneksime praamile soojemad jakid: tekil oli juulis tuuline. Loenis viis gondel meid tuhande meetri kõrgusele ja alla tulles oli õhtusöök mäe otsas juba kindel plaan.",
+      "story": "Kui sõidaksime uuesti, paneksime praamile soojemad jakid: tekil oli juulis tuuline. Loenis viis gondel meid tuhande meetri kõrgusele ja üles jõudes oli õhtusöök mäe otsas juba kindel plaan.",
       "entry_date": "2025-07-08",
       "location_lat": null,
       "location_lng": null,

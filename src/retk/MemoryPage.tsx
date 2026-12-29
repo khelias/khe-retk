@@ -222,7 +222,7 @@ function Most({ memory, locale }: { memory: MemoryData; locale: Locale }) {
     const names = stay.names.map((name) => t(name, locale));
     const joined = names.length > 1 ? `${names.slice(0, -1).join(', ')} ${t(copy.and, locale)} ${names.at(-1) ?? ''}` : (names[0] ?? '');
     const nights = nightText(stay.nights, locale);
-    const amount = names.length > 1 ? t({ et: `kumbki ${nights}`, en: `${nights} each` }, locale) : nights;
+    const amount = names.length > 1 ? t({ et: `${names.length === 2 ? 'kumbki' : 'igaüks'} ${nights}`, en: `${nights} each` }, locale) : nights;
     lines.push(
       <p key="stay">
         <strong>{t(copy.longestStay, locale)}</strong> {joined}, {amount}

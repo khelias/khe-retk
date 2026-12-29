@@ -772,8 +772,8 @@ export function fromTrek(whole: TrekRead, overlay: OverlayTrip, today: string, h
     heroArt: overlay.heroArt,
     summary,
     stats: overlay.stats ?? [
-      { value: String(nights), label: { et: 'ööd', en: 'nights' } },
-      { value: String(stays.length), label: { et: 'ööbimispaika', en: 'places to stay' } },
+      { value: String(nights), label: nights === 1 ? { et: 'öö', en: 'night' } : { et: 'ööd', en: 'nights' } },
+      { value: String(stays.length), label: stays.length === 1 ? { et: 'ööbimispaik', en: 'place to stay' } : { et: 'ööbimispaika', en: 'places to stay' } },
     ],
     routeKey: overlay.routeKey,
     share: overlay.share,

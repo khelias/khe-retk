@@ -104,7 +104,7 @@ test.describe('khe-trips smoke', () => {
     expect(times).toEqual(['09:00', '11:30', '~12:00', '~14:00', '~15:00', '16:00–19:00']);
     // The ticket hangs off the step that needs it, from the registry.
     const lead = plan.locator('#day-2026-12-07 .dayrow--lead');
-    await expect(lead).toContainText('Husky perekonnaretk');
+    await expect(lead).toContainText('Pereretk huskydega');
     await expect(lead.getByRole('link', { name: /Pilet/ })).toHaveAttribute('href', 'https://www.bearhillhusky.com/');
     await expect(plan.locator('#day-2026-12-09 .daystay')).toContainText('Levi Hotel Spa');
     // The meals sit on the timeline by the clock, with no invented time.

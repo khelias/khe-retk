@@ -433,7 +433,7 @@
                 "name": "Päeva põhiasi"
               }
             ],
-            "name": "Husky perekonnaretk"
+            "name": "Pereretk huskydega"
           }
         },
         {
@@ -908,7 +908,7 @@
         },
         {
           "id": 3,
-          "text": "Check-in Levi Hotel Spas",
+          "text": "Tuba kätte Levi Hotel Spas",
           "time": "Kell ~15:00",
           "icon": null,
           "sort_order": 4
@@ -993,7 +993,7 @@
         {
           "id": 18,
           "order_index": 2,
-          "notes": "Hotellist viis minutit jalgsi jääle. Enne vaata virmaliste prognoosi ja pilvi; pilves ööl jää ära.",
+          "notes": "Hotellist viis minutit jalgsi jääle. Enne vaata virmaliste prognoosi ja pilvi; pilves ööl jääb ära.",
           "assignment_time": "21:00",
           "assignment_end_time": null,
           "accommodation_id": null,
@@ -1374,7 +1374,7 @@
         {
           "id": 24,
           "order_index": 2,
-          "notes": "Länsiterminaalist T2, Tallinnas 15:30. Trammiga sadamasse, ole kohal 13:00.",
+          "notes": "Länsiterminalist T2, Tallinnas 15:30. Trammiga sadamasse, ole kohal 13:00.",
           "assignment_time": "13:30",
           "assignment_end_time": null,
           "accommodation_id": null,
@@ -1444,7 +1444,7 @@
       "check_in": "16:00",
       "check_out": "12:00",
       "confirmation": null,
-      "notes": "Tuba: Uus paarismaja, 37 m²: kaks üheinimesevoodit ja kaheinimese diivanvoodi, oma saun ja kööginurk.\nHommikusöök: Hinnas, Christmas House restoranis 7–10.\nParkimine: Tasuta, oma parkla.",
+      "notes": "Tuba: Uus paarismaja, 37 m²: kaks üheinimesevoodit ja kaheinimese diivanvoodi, oma saun ja kööginurk.\nHommikusöök: Hinnas, restoranis Christmas House 7–10.\nParkimine: Tasuta, oma parkla.",
       "place_name": "Santa Claus Holiday Village, Superior Plus suvila",
       "place_address": "Santa Claus Holiday Village, Tähtikuja 2, 96930 Rovaniemi",
       "place_image": null,
@@ -1473,7 +1473,7 @@
       "day_id": 1,
       "accommodation_id": null,
       "assignment_id": 1,
-      "title": "MyStar, Tallinn → Helsinki",
+      "title": "MyStar, Tallinn → Helsingi",
       "type": "activity",
       "reservation_time": null,
       "reservation_end_time": null,
@@ -1526,7 +1526,7 @@
       "day_id": 2,
       "accommodation_id": null,
       "assignment_id": null,
-      "title": "Check-in suvilas",
+      "title": "Suvila kätte",
       "type": "other",
       "reservation_time": "2026-12-06T16:00",
       "reservation_end_time": null,
@@ -1761,7 +1761,7 @@
       "day_id": 8,
       "accommodation_id": null,
       "assignment_id": 24,
-      "title": "Megastar, Helsinki → Tallinn",
+      "title": "Megastar, Helsingi → Tallinn",
       "type": "activity",
       "reservation_time": null,
       "reservation_end_time": null,
@@ -1958,7 +1958,7 @@
       {
         "id": 10,
         "category": "Tegevused",
-        "name": "Husky perekonnaretk, 2 + 2",
+        "name": "Pereretk huskydega, 2 + 2",
         "total_price": 398,
         "currency": "EUR",
         "note": null,
@@ -2147,7 +2147,7 @@
     {
       "id": 2,
       "title": "🚗 Lapsed autos",
-      "content": "Rovaniemist Levini on umbes kaks tundi sõitu. Istmekõrgendused on kodust kaasas, õunad ja pähklid kotis ning kõrvaklapid mõlemale lapsele, et audioraamat kaua ei katkeks."
+      "content": "Rovaniemist Levini on umbes kaks tundi sõitu. Istmekõrgendused on kodust kaasas, õunad ja pähklid kotis ning kõrvaklapid mõlemale lapsele, et kumbki saaks segamatult audioraamatut kuulata."
     }
   ],
   "collab_links": [
