@@ -16,7 +16,7 @@ const PLAN_SPEC = /share-plan\.spec\.ts/;
 const OFFLINE_PORT = 5193;
 const MODES: { name: string; port: number; env: Record<string, string>; testMatch?: RegExp | RegExp[]; before?: string }[] = [
   // Every server but the demo's reads the tests' atlas (tests/fixtures/atlas.ts).
-  { name: 'chromium', port: 5173, env: { ATLAS_FIXTURE: '1' } },
+  { name: 'chromium', port: 5190, env: { ATLAS_FIXTURE: '1' } },
   { name: 'share', port: 5191, env: { VITE_SHARE_BUILD: '1', ATLAS_FIXTURE: '1' }, testMatch: SHARE_SPECS },
   { name: 'share-plan', port: 5194, env: { VITE_SHARE_BUILD: '1', VITE_SHARE_PLAN: '1', ATLAS_FIXTURE: '1' }, testMatch: PLAN_SPEC },
   // The demo server reads the demo's own document, as its build does.
@@ -40,8 +40,9 @@ export default defineConfig({
     ...MODES.map(({ port, env, before = '' }) => ({
       command: `${before}npm run dev -- --host 127.0.0.1 --port ${port} --strictPort`,
       url: `http://127.0.0.1:${port}`,
-      env,
-      reuseExistingServer: !process.env.CI,
+      env: { ...env, E2E: '1' },
+      // A server already on the port may be another worktree's, with other code.
+      reuseExistingServer: false,
       stdout: 'ignore' as const,
       stderr: 'pipe' as const,
     })),

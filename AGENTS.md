@@ -57,8 +57,8 @@ strict TypeScript with `noUncheckedIndexedAccess`, `@/*` is `src/*`.
 
 - **A plain `npm run dev` shows no trips**, since the atlas bundles none:
   `ATLAS_FIXTURE=1 npm run dev` shows the tests' invented atlas,
-  `READER_URL=<reader> npm run dev` a reader's trips. Stop it before `test:e2e`, which reuses a server already on
-  its ports. The worker exists only in a production build.
+  `READER_URL=<reader> npm run dev` a reader's trips. `test:e2e` starts its own servers on
+  5190-5194 and stops when one is taken. The worker exists only in a production build.
 - **`FAMILY_DIR` names a folder of real trips**, kept outside this repo: `family/`
   by default, which is gitignored, and an empty value for none (`scripts/family.ts`,
   with what the folder holds in [ARCHITECTURE.md](ARCHITECTURE.md)). Vite, Vitest and

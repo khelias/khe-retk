@@ -182,7 +182,8 @@ export default defineConfig({
   define: { __SAVED_AT__: JSON.stringify(savedAt()) },
   // Playwright runs atlas, share, plan share and demo dev servers in parallel;
   // separate cache dirs keep Vite 8.4+'s command lock and dep optimizer from colliding.
-  cacheDir: `node_modules/.vite${isSharePlan ? '-share-plan' : isShareBuild ? '-share' : isDemoBuild ? '-demo' : ''}`,
+  // E2E keeps them clear of a dev server started by hand, too.
+  cacheDir: `node_modules/.vite${isSharePlan ? '-share-plan' : isShareBuild ? '-share' : isDemoBuild ? '-demo' : ''}${process.env.E2E ? '-e2e' : ''}`,
   plugins: [
     react(),
     tailwindcss(),
