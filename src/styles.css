@@ -2,6 +2,7 @@
 /* The family's type, for the shell and the sans text; the atlas keeps the system serif. */
 @import "@khelias/ui/font.css";
 @import "@khelias/ui/site-header.css";
+@import "@khelias/ui/site-footer.css";
 
 /* --------------------------------------------------------------------------
  *  Roadbook design system
@@ -198,6 +199,7 @@ a:focus-visible, button:focus-visible {
   --khe-header-z: 50;
   --khe-header-suffix: var(--accent-strong);
 }
+.site-footer { --khe-footer-focus: var(--accent-strong); }
 /* The page's focus ring rounds every button to 3px; the pills keep their shape. */
 .language-switcher button:focus-visible { border-radius: var(--khe-header-button-radius); }
 

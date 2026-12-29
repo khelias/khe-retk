@@ -263,7 +263,8 @@ mark (Home red in every room) aligned flush with the content column and `.ee`
 in `trips-text`, filled chip buttons (no outline) whose pressed
 button is paper on ink, the app's own header button ("Add trip") the same chip
 at 44px with the current page paper on ink, the demo's note under the name
-in muted ink, the menu with
+in muted ink and its link to the app's code (in the menu on a phone, and again as
+the package's footer at the shelf's end), the menu with
 Retk current on the family surface, then retk's icon and the name Retk in the
 family's Familjen Grotesk. These are the package's defaults, and
 `src/styles.css` sets only the accent, the column's width and the layer on

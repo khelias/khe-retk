@@ -1,4 +1,5 @@
 import { useMemo, useState, type ReactNode } from 'react';
+import { SiteFooter } from '@khelias/ui/react';
 import { ChevronDown } from 'lucide-react';
 import type { Trip } from '@/data/types';
 import type { TripPhotos } from '@/data/photos';
@@ -24,6 +25,8 @@ const copy = {
   today: { et: 'Täna', en: 'Today' },
   tomorrow: { et: 'Homme', en: 'Tomorrow' },
   planning: { et: 'kava pooleli', en: 'plan in progress' },
+  pageLinks: { et: 'Lehe lingid', en: 'Page links' },
+  code: { et: 'Kood GitHubis', en: 'Code on GitHub' },
 } satisfies Record<string, Text>;
 
 interface ShelfProps {
@@ -43,6 +46,8 @@ interface ShelfProps {
   photos?: ReadonlyMap<string, TripPhotos>;
   /** A quiet line after the last year, such as the demo's frozen date. */
   endNote?: string;
+  /** The app's own code, linked after the last year on the demo (estate ADR-035 point 6). */
+  codeHref?: string;
   /** A line over everything, such as the demo's note that its trips are in Estonian. */
   topNote?: string;
 }
@@ -65,7 +70,7 @@ function monthsText(trip: Trip, locale: Locale): string {
  * the years as covers, the three latest open and the older ones folded. The
  * same shelf is the demo's home under the family header.
  */
-export function Shelf({ trips, locale, nav, header, notice, photos, endNote, topNote }: ShelfProps) {
+export function Shelf({ trips, locale, nav, header, notice, photos, endNote, codeHref, topNote }: ShelfProps) {
   const today = useToday();
   const shelf = useMemo(() => buildShelf(trips, today), [trips, today]);
   // The demo's shelf sits in the family frame's own main.
@@ -108,6 +113,9 @@ export function Shelf({ trips, locale, nav, header, notice, photos, endNote, top
               <Fold key={fold.label} label={fold.label} years={fold.years} locale={locale} nav={nav} photos={photos} />
             ))}
           </div>
+        ) : null}
+        {codeHref ? (
+          <SiteFooter label={t(copy.pageLinks, locale)} code={{ label: t(copy.code, locale), href: codeHref }} links={[]} />
         ) : null}
         {endNote ? <p className="retk-shelf__end">{endNote}</p> : null}
       </Main>

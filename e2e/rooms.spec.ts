@@ -42,6 +42,7 @@ test('only the demo build says it is a demo', async ({ page }, testInfo) => {
   const note = page.locator('.site-header__demo-note');
   if (testInfo.project.name !== 'demo') {
     await expect(note).toHaveCount(0);
+    await expect(page.locator('a[href="https://github.com/khelias/khe-retk"]')).toHaveCount(0);
     return;
   }
   const headerBottomIsHeaderH = () => page.evaluate(() => {
@@ -63,8 +64,12 @@ test('only the demo build says it is a demo', async ({ page }, testInfo) => {
   await expect(link).toBeVisible();
   await expect(link).toHaveText('Pere sisselogimine →');
   await expect(link).toHaveAttribute('href', 'https://trips.khe.ee/?lang=et');
+  // The app's own code: in the menu and at the shelf's end on a phone, in the header on a wide screen.
+  const code = page.locator('a[href="https://github.com/khelias/khe-retk"]');
+  await expect(code.locator('visible=true')).toHaveClass(['site-header__menu-code', 'site-footer__code']);
   await page.keyboard.press('Escape');
   await page.getByRole('button', { name: 'EN', exact: true }).click();
+  await expect(code).toHaveText(['Code on GitHub', 'Code on GitHub', 'Code on GitHub']);
   await expect(note).toHaveText('Made-up family');
   await expect.poll(() => whole(note)).toBe(true);
   await expect(page.locator('.retk-shelf__end')).toHaveText('In this demo, today is 9 December 2026.');
@@ -72,6 +77,7 @@ test('only the demo build says it is a demo', async ({ page }, testInfo) => {
   // The row is taller from 1024px.
   await page.setViewportSize({ width: 1280, height: 800 });
   await expect.poll(headerBottomIsHeaderH).toBeLessThan(1);
+  await expect(page.locator('.site-header__code')).toBeVisible();
 });
 
 // A look-back share site cannot serve a trip's sub-paths, so its page is the

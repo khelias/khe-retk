@@ -27,5 +27,8 @@ export const DEMO_DATE_LINE = {
 /** The static head is Estonian, as the share head is. */
 export const DEMO_DESCRIPTION = `${DEMO_NOTE.et}, päris kohad. ${DEMO_DATE_LINE.et}`;
 
+/** This app's own code, linked by the demo's header and the end of its shelf (estate ADR-035 point 6). */
+export const DEMO_CODE_HREF = 'https://github.com/khelias/khe-retk';
+
 /** Where the menu's family link leads (khe-ui ADR-006). The atlas reads `?lang`, so it opens in the demo's language. */
 export const demoLinkHref = (locale: 'et' | 'en') => `https://trips.khe.ee/?lang=${locale}`;
