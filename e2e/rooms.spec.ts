@@ -12,7 +12,7 @@ test('the rooms button opens the list with retk current', async ({ page }) => {
   await expect(rooms).toBeHidden();
   await page.getByRole('button', { name: 'Retk, Toad' }).click();
   await expect(rooms).toBeVisible();
-  await expect(rooms.getByRole('list').getByRole('link')).toHaveCount(9);
+  await expect(rooms.getByRole('list').getByRole('link')).toHaveCount(11);
 
   const current = rooms.locator('[aria-current="true"]');
   await expect(current).toHaveCount(1);
