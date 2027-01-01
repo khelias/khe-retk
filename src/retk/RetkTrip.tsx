@@ -136,7 +136,8 @@ export function RetkTrip({ trip, view, dayId, locale, isDark, nav, onLocaleChang
     return () => { window.removeEventListener('popstate', onPop); };
   }, []);
   const openSheet = useCallback((mark: string, next: NonNullable<typeof sheetFor>) => {
-    window.history.pushState({ ...(window.history.state as object | null), retkStep: mark }, '', window.location.href);
+    // The mark of a closed rooms menu (@khelias/ui/back) belongs to the entry below.
+    window.history.pushState({ ...(window.history.state as object | null), kheLayers: undefined, retkStep: mark }, '', window.location.href);
     setSheetFor(next);
   }, []);
   const openStepSheet = useCallback((event: DayEvent) => { openSheet(event.id, { step: event }); }, [openSheet]);

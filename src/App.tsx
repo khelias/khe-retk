@@ -1,4 +1,5 @@
 import { Suspense, use, useEffect, useMemo, useState } from 'react';
+import { wireRoomsMenu } from '@khelias/ui/back';
 import { SiteHeader, useThemeOverride } from '@khelias/ui/react';
 import { roomHref } from '@khelias/ui/rooms';
 import { chromeCopy, supportedLocales, type Locale } from '@/lib/locale';
@@ -197,6 +198,7 @@ function TripApp() {
         code={buildMode === 'demo' ? { href: DEMO_CODE_HREF } : undefined}
         demo={buildMode === 'demo' ? { note: t(DEMO_NOTE, locale), href: demoLinkHref(locale) } : undefined}
       />
+      <RoomsMenuBack />
 
       {signInLine}
 
@@ -211,6 +213,12 @@ function TripApp() {
       )}
     </main>
   );
+}
+
+/** The phone's "Back" closes the header's rooms menu; beside the header, which an open trip has none of. */
+function RoomsMenuBack() {
+  useEffect(() => wireRoomsMenu(), []);
+  return null;
 }
 
 export default function App() {

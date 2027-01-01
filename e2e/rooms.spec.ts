@@ -25,6 +25,35 @@ test('the rooms button opens the list with retk current', async ({ page }) => {
   await expect(page.locator('.site-header__rooms')).toBeFocused();
 });
 
+test('"Back" closes the menu, also after a trip, and does not stop on what was closed', async ({ page }, testInfo) => {
+  test.skip(testInfo.project.name !== 'demo', 'only the demo\'s shelf leads to a trip without this header');
+  await page.goto('/?lang=en');
+  await page.goto('/?lang=et');
+  const menu = page.locator('#khe-rooms');
+  const open = async () => {
+    // The browser tells of an open menu a moment after it shows.
+    const told = page.evaluate(() => new Promise<void>((done) => { document.addEventListener('toggle', () => { done(); }, { capture: true, once: true }); }));
+    await page.locator('.site-header__rooms').click();
+    await told;
+    await expect(menu).toBeVisible();
+  };
+  await open();
+  await page.goBack();
+  await expect(menu).toBeHidden();
+  await expect(page).toHaveURL(/lang=et/);
+  await open();
+  await page.keyboard.press('Escape');
+  await page.locator('.retk-shelf__now a').first().click();
+  await expect(menu).toHaveCount(0);
+  await page.goBack();
+  await open();
+  await page.goBack();
+  await expect(menu).toBeHidden();
+  await expect(page).toHaveURL(/lang=et/);
+  await page.goBack();
+  await expect(page).toHaveURL(/lang=en/);
+});
+
 test('on a phone the header shows the app\'s logo and its whole name', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 800 });
   await page.goto('/?lang=et');
