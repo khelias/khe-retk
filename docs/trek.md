@@ -4,7 +4,9 @@
 are edited there and only there, and this app reads them
 ([ADR-019](decisions/019-trips-are-read-from-trek.md)): a booking or a changed day shows on the
 next open, at a plan share's link too, while a look-back share changes at the next deploy. A share
-link is no place for booking codes or private reminders, so neither is the trip's text in TREK.
+link is no place for booking codes or private reminders, so neither is the trip's text in TREK. A
+plan share leaves out a note, link or line that mentions a passport, a visa, an ESTA or a policy
+(`src/data/papers.ts`).
 
 ## Conventions the reader understands
 

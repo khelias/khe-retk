@@ -37,6 +37,7 @@
  *   SHARE_BASE_URL=https://khe.ee/r/ npm run share:build
  */
 import { access, copyFile, mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
+import { paperWords, withoutPapers } from '../src/data/papers';
 import { tripsDocumentSchema } from '../src/data/schema';
 import { shareHead } from '../src/data/share-head';
 import type { StoredTrip } from '../src/data/types';
@@ -49,7 +50,6 @@ import {
   photoPicksIn,
   npm,
   otherTripProse,
-  paperWords,
   planningFieldsLeft,
   publicHeadProblems,
   siteText,
@@ -154,7 +154,7 @@ for (const slug of slugs) {
   const shipped = plan ? planningFieldsLeft(trip) : [];
   const total = plan ? original.budget?.find((row) => row.total)?.amount : undefined;
   const missing = [
-    ...(plan ? planningFieldsLeft(original).filter((field) => !shipped.includes(field)) : []).map((field) => `planning field ${field}`),
+    ...(plan ? planningFieldsLeft(withoutPapers(original).trip).filter((field) => !shipped.includes(field)) : []).map((field) => `planning field ${field}`),
     ...(photos?.names ?? [])
       .filter((name) => !assets.some((file) => file.startsWith(name.replace('.jpg', '-')) && file.endsWith('.jpg')))
       .map((name) => `own photo ${name}`),

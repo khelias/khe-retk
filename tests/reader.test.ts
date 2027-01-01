@@ -479,6 +479,38 @@ describe("a plan share's address", () => {
     expect(await reader.share(SLUG)).toBeUndefined();
   });
 
+  it('leaves out a note and a link about papers written after the page was built, and logs that without their words', async () => {
+    const outside = world();
+    await setOverlay({ trips: [{ ...entry, share: { ...entry.share, collab: true } }, overlayJson.trips[1]] });
+    const { reader, log, later } = start(outside);
+    await reader.share(SLUG);
+    // Written in TREK since: the site's own build never saw these.
+    (outside.trips.get(1) as { collab_notes?: unknown[] }).collab_notes = [
+      { id: 5, title: 'Pakkimisnimekiri', content: 'Üks kott inimese kohta.' },
+      { id: 6, title: 'Dokumendid', content: 'Passi number X0000000.' },
+    ];
+    outside.links.set(1, [
+      { id: 9, title: 'Fääri sõiduplaan', url: 'https://ferry.example/timetable' },
+      { id: 10, title: 'Viisa taotlus', url: 'https://papers.example/apply' },
+    ]);
+    // A plain day note is a step, its words the step's own.
+    (outside.trips.get(1) as { days: { notes: unknown[] }[] }).days[1]?.notes.push(
+      { id: 900, text: 'Dokumendid', time: 'Passi number X1111111.', icon: null, sort_order: 5 },
+    );
+    later();
+    const shared = await reader.share(SLUG);
+    const [trip] = shared?.trips ?? [];
+    expect(JSON.stringify(shared)).not.toContain('X1111111');
+    expect(trip?.notes?.map((note) => note.id)).toContain('collab-note-5');
+    expect(trip?.resources?.map((resource) => resource.id)).toContain('collab-link-9');
+    expect(JSON.stringify(shared)).not.toMatch(/X0000000|papers\.example|collab-note-6|collab-link-10/);
+    later();
+    await reader.share(SLUG);
+    const said = log.filter((line) => line.includes('papers'));
+    expect(said).toEqual(['share island-2031: left out 1 note and 1 link and 1 field for their words about papers']);
+    expect(log.join('\n')).not.toMatch(/X0000000|Passi|Viisa|Dokumendid/);
+  });
+
   it('is limited, public and exact on the wire', async () => {
     const { reader, log } = start(world());
     let now = 1_000_000;

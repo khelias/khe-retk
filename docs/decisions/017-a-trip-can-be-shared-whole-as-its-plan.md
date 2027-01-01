@@ -1,6 +1,6 @@
 # ADR-017: A trip can be shared whole, as its plan
 
-- **Status:** Accepted (2026-12-16; amended 2026-12-10: the stock photos of stays, bases and days; the shelf at the link; 2026-12-13: the family's own photos, by opt-in; 2026-12-16: the link reads live)
+- **Status:** Accepted (2026-12-16; amended 2026-12-10: the stock photos of stays, bases and days; the shelf at the link; 2026-12-13: the family's own photos, by opt-in; 2026-12-16: the link reads live; 2027-01-01: the live read leaves out people's papers)
 - **Related:** [ADR-019](019-trips-are-read-from-trek.md), [ADR-010](010-members-are-revoked-and-publishing-is-the-owners.md), [ADR-012](012-the-public-demo-shows-only-trips-that-are-over.md), [ADR-015](015-the-trip-page-is-views-in-its-own-look.md), [estate ADR-016](https://github.com/khelias/khe-architecture/blob/main/decisions/016-static-fallback-at-the-edge.md), [estate ADR-035](https://github.com/khelias/khe-architecture/blob/main/decisions/035-family-shell-and-design-check-with-its-exceptions.md) point 15, [estate ADR-054](https://github.com/khelias/khe-architecture/blob/main/decisions/054-trek-holds-the-familys-trips-and-trips-reads-them.md) points 5 and 10
 
 ## Context
@@ -39,7 +39,16 @@ revocation and editing, and wait for the backend.
    booking-code scrub, never the journal, and keeps the data it was built with
    when that fails. Its own place pictures come from the reader too, at
    `/r/<slug>/t/...`, so the Cloudflare edge copy shows such a share without them. A look-back share of a past trip stays a static build,
-   since it no longer changes.
+   since it no longer changes. A plan share shows nothing
+   that names a person's papers (an ESTA, a passport, a visa, a policy), built or
+   read live: a note card or a link that does goes as a whole; the summary, the
+   budget's footnote and every note's words elsewhere (a step's, a stay's, a day's
+   description, an expense's, a meal's, a to-do's) are taken out, since a TREK note
+   may become any of them; and the log counts what went without its words
+   (`src/data/papers.ts`). Names and titles are not read, but for a step's, which
+   may be a note's own: "Viisa" is an honest name for an expense or a thing to do.
+   A look-back share is not filtered: its build is refused when a link or a summary
+   says such a word.
 
 ## Alternatives considered
 

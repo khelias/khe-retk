@@ -3,7 +3,8 @@ import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { afterEach, describe, expect, it } from 'vitest';
-import { otherTripProse, paperWords, photoPicksIn } from '../scripts/site-check';
+import { otherTripProse, photoPicksIn } from '../scripts/site-check';
+import { paperWords } from '../src/data/papers';
 import tripsDocument from './fixtures/atlas';
 import type { StoredTrip, StoredTripsDocument } from '../src/data/types';
 
@@ -81,6 +82,17 @@ describe('paperWords', () => {
     ]);
   });
 
+  it('finds the Estonian compounds that hold what is written in the papers', () => {
+    expect(paperWords(trip('Passiandmed, passikoopia, passinumbrid, passis, viisanumber, viisataotlus, poliisinumber'))).toEqual([
+      'passiandmed', 'passikoopia', 'passinumbrid', 'passis', 'viisanumber', 'viisataotlus', 'poliisinumber',
+    ]);
+    expect(paperWords(trip('Kindlustuspoliisinumber, reisipass, reisipassi'))).toEqual(['kindlustuspoliisinumber', 'reisipass', 'reisipassi']);
+    expect(paperWords(trip('Passinr, passipilt, viisanr, poliisinr'))).toEqual(['passinr', 'passipilt', 'viisanr', 'poliisinr']);
+    expect(paperWords(trip('Pass: K0000000 ja Pass nr KA000000 ja pass nr 123456789'))).toEqual(['pass: k0000000', 'pass nr ka000000', 'pass nr 123456789']);
+    expect(paperWords(trip('Annual pass: 50 €, day pass 2031, Ski pass: A1234567, Day pass AB123456, Le Passe-Muraille'))).toEqual([]);
+    expect(paperWords(trip('Passikontroll lennujaamas'))).toEqual([]);
+  });
+
   it('finds one at the start of a line', () => {
     expect(paperWords(trip('Kaart\nPassi number\nESTA ok'))).toEqual(['passi', 'esta']);
   });
@@ -88,6 +100,11 @@ describe('paperWords', () => {
   it('leaves ordinary words, a park pass, a link and the checklist alone', () => {
     expect(paperWords(trip('Pargi pargid ja visaalne vaade, viisakas teenindus, esta ilm, passiivne, annual pass'))).toEqual([]);
     expect(paperWords(trip('ok', 'https://hotel.example/policies/cancel'))).toEqual([]);
+  });
+
+  it('reads the words around an address written in a note, and not the address', () => {
+    expect(paperWords(trip('https://hotel.example/book Passi number X0000000'))).toEqual(['passi']);
+    expect(paperWords(trip('Broneering: https://hotel.example/policies/cancel'))).toEqual([]);
   });
 
   it('names an address of the papers or of the reader in the trip’s data', () => {

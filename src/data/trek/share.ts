@@ -1,3 +1,5 @@
+import { withoutPapers, type LeftOut } from '../papers';
+import { toShareLinkTrip } from '../share';
 import type { StoredTrip } from '../types';
 import { isTrekPicture, shareAddress } from './paths';
 
@@ -24,4 +26,10 @@ export function forShare(trip: StoredTrip, slug: string): StoredTrip {
       stops: photos(trip.stops),
     }),
   ) as StoredTrip;
+}
+
+/** A plan share's trip, as the build writes it and the reader serves it: filtered, on the share's
+ *  own addresses, and without what names someone's papers. */
+export function planPage(trip: StoredTrip, slug: string): { trip: StoredTrip; left: LeftOut } {
+  return withoutPapers(forShare(toShareLinkTrip(trip), slug));
 }

@@ -25,7 +25,7 @@ import { get as httpsGet } from 'node:https';
 import { SCHEMA_VERSION } from '../src/data/schema';
 import { shareBlockedReason, toShareLinkTrip, withInlineRoute } from '../src/data/share';
 import { readRouteFile } from './route-file';
-import { forShare } from '../src/data/trek/share';
+import { planPage } from '../src/data/trek/share';
 import { trekDocumentSchema } from '../src/data/trek/document';
 import type { StoredTrip } from '../src/data/types';
 import { validDocument } from './site-check';
@@ -115,9 +115,14 @@ for (const trip of trips) {
   }
   seen.set(slug, trip.id);
 
+  // A plan goes out as the reader serves it; a look-back that names papers fails the build.
+  const plan = trip.share?.plan ? planPage(trip, slug) : undefined;
+  const left = Object.entries(plan?.left ?? {}).map(([kind, count]) => `${String(count)} ${kind}`);
+  if (left.length > 0) console.log(`${trip.id.padEnd(22)} left out for papers: ${left.join(', ')}`);
+
   const document = {
     schemaVersion: SCHEMA_VERSION,
-    trips: [withInlineRoute(trip.share?.plan ? forShare(toShareLinkTrip(trip), slug) : toShareLinkTrip(trip), readRouteFile)],
+    trips: [withInlineRoute(plan?.trip ?? toShareLinkTrip(trip), readRouteFile)],
   };
   validDocument(document, `filtered ${trip.id}`);
 

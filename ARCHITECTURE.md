@@ -511,7 +511,7 @@ background at the free services' pace and join the trip on a later read. It
 serves `/api/trips` (`no-store`) and, by their exact paths, the pictures a trip
 shows; nothing else of TREK is reachable through it. For a trip whose overlay `share`
 has `plan` it also answers `/share/<slug>.json`, the share's trip as its page shows it
-(the share filter, never the journal, the places' pictures on the share's own address
+(the share filter, what names someone's papers left out (ADR-017 point 4), never the journal, the places' pictures on the share's own address
 `/r/<slug>/t/p-<file>` and the hero left to the drawn cover) with `max-age=60`, and
 `/share/<slug>/t/<picture>`, the pictures that document names. Both are public and
 limited (1200 requests a minute, all slugs): the public site's server sends

@@ -7,6 +7,7 @@ import { execFile } from 'node:child_process';
 import { readFile, readdir } from 'node:fs/promises';
 import { promisify } from 'node:util';
 import { z } from 'zod';
+import { strings } from '../src/data/papers';
 import { tripsDocumentSchema } from '../src/data/schema';
 import { CONSENT_BANNER_PATH, CONSENT_BANNER_TAG } from '../src/lib/consent-head';
 import { eateryIds, hasEventRoles, isRemembered } from '../src/lib/trip-helpers';
@@ -39,17 +40,6 @@ export function validDocument(document: unknown, label: string): StoredTripsDocu
 
 /** Crawlers must not index a link whose only protection is not being guessed. */
 export const ROBOTS = 'User-agent: *\nDisallow: /\n';
-
-/** Every string leaf, which is where authored content ends up regardless of the
- *  shape around it. */
-function strings(value: unknown, into = new Set<string>()): Set<string> {
-  if (typeof value === 'string') into.add(value);
-  else if (Array.isArray(value)) for (const item of value) strings(item, into);
-  else if (value !== null && typeof value === 'object') {
-    for (const item of Object.values(value)) strings(item, into);
-  }
-  return into;
-}
 
 /**
  * Everything recap drops, read off the source trip, and the record it keeps.
@@ -114,37 +104,6 @@ function splitPlanning(trip: StoredTrip): { planning: Set<string>; record: Set<s
  *  itself, whatever its value, before it reaches the bundle. */
 export function planningFieldsLeft(shipped: StoredTrip): string[] {
   return [...new Set(splitPlanning(shipped).fields)];
-}
-
-/** Words of a person's papers: no note, link or footnote of a shared trip says them, since a link is
- *  no place for an ESTA, a passport, a visa or a policy (the Estonian words too). The checklist is
- *  not read: "Viisa pole vaja" there says no more than the page's own rules. */
-const PAPERS = new RegExp(
-  [
-    '(?<![\\p{L}\\p{N}])(?-i:ESTA)(?![\\p{L}\\p{N}])',
-    'passports?(?![\\p{L}])',
-    // Estonian only: the English "pass" (a park pass) is no paper of ours.
-    '(?<![\\p{L}])pass(?:i|id|inumber|inumbri|idega|ide|ile|ist|iga|il)(?![\\p{L}])',
-    '(?<![\\p{L}])visas?(?![\\p{L}])',
-    '(?<![\\p{L}])viisa(?:t|d|de|ga|le|st|l|s)?(?![\\p{L}])',
-    '(?<![\\p{L}])polic(?:y|ies)(?![\\p{L}])',
-    // A compound ends in it: kindlustuspoliis.
-    'poliis(?:i|id|e|iga|ile|ist|il|ide|idega)?(?![\\p{L}])',
-  ].join('|'),
-  'giu',
-);
-/** An address that names the papers' own pages, or the reader's path for TREK's pictures. */
-const PAPER_ADDRESS = /esta\.cbp\.dhs\.gov|\/api\/trek(?![\p{L}])/iu;
-const WEB = /^https?:\/\//i;
-
-/** The papers' words in the text a shared trip carries beyond its days (not in a link's address,
- *  where a page called "policies" is harmless), and any such address in the trip's data. */
-export function paperWords(shared: StoredTrip): string[] {
-  const own = { summary: shared.summary, budgetNote: shared.budgetNote, notes: shared.notes, resources: shared.resources };
-  const words = [...strings(own)].filter((value) => !WEB.test(value));
-  const found = words.flatMap((value) => [...value.matchAll(PAPERS)].map((match) => match[0].toLowerCase()));
-  const address = [...strings(shared)].some((value) => PAPER_ADDRESS.test(value));
-  return [...new Set(found), ...(address ? ['address'] : [])];
 }
 
 export async function siteText(dir: string): Promise<string> {

@@ -9,14 +9,15 @@ import { z } from 'zod';
 import { findHomeHits, isNearHome, type HomeTrim } from '../scripts/home-trim';
 import { immichPreview } from '../scripts/immich';
 import type { Get, Sleep } from '../scripts/weather';
+import type { LeftOut } from '../src/data/papers';
 import { photoKeys } from '../src/data/photo-keys';
 import { SCHEMA_VERSION, storedTripSchema } from '../src/data/schema';
-import { shareBlockedReason, toShareLinkTrip } from '../src/data/share';
+import { shareBlockedReason } from '../src/data/share';
 import type { TrekDocument } from '../src/data/trek/document';
 import { fromTrek, statusOf } from '../src/data/trek/map';
 import { overlaySchema, type Overlay, type OverlayTrip } from '../src/data/trek/overlay';
 import { IMMICH_PREFIX, isTrekPicture, sharePicture, TREK_KEY_PREFIX } from '../src/data/trek/paths';
-import { forShare } from '../src/data/trek/share';
+import { planPage } from '../src/data/trek/share';
 import {
   trekCollabLinksSchema, trekDaysSchema, trekJournalLinkSchema, trekJournalSchema, trekReadSchema, type TrekJournalEntry, type TrekRead,
 } from '../src/data/trek/read';
@@ -79,6 +80,16 @@ export function createReader(config: ReaderConfig, deps: ReaderDeps) {
   let overlay: Overlay | undefined;
   let lastRead = -Infinity;
   let reading: Promise<void> | undefined;
+  /** What each share last left out for papers, so a page opened again does not say it again. */
+  const papersSaid = new Map<string, string>();
+
+  /** A count of what was left out, never its words. */
+  function sayPapers(id: string, left: LeftOut): void {
+    const parts = Object.entries(left).map(([kind, count]) => `${String(count)} ${kind}`);
+    const line = parts.length > 0 ? `share ${id}: left out ${parts.join(' and ')} for their words about papers` : '';
+    if (line && papersSaid.get(id) !== line) log(line);
+    papersSaid.set(id, line);
+  }
 
   /** In the process's time zone, which the container sets to the family's. */
   const today = (): string => localIsoDate(new Date(now()));
@@ -259,7 +270,9 @@ export function createReader(config: ReaderConfig, deps: ReaderDeps) {
       const { entry, kept } = found;
       const trip = generate.decorate({ ...kept.trip, share: entry.share, status: statusOf(kept.trip, today()) }, today());
       if (shareBlockedReason(trip, today()) !== null) return undefined;
-      return { schemaVersion: SCHEMA_VERSION, readAt: kept.readAt, trips: [{ ...forShare(toShareLinkTrip(trip), slug) }] };
+      const page = planPage(trip, slug);
+      sayPapers(entry.id, page.left);
+      return { schemaVersion: SCHEMA_VERSION, readAt: kept.readAt, trips: [page.trip] };
     },
 
     /** A picture a plan share shows, by its address on the share (`/r/<slug>/t/...`). */
