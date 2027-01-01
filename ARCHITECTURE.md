@@ -1039,8 +1039,7 @@ with a static head of its own (title `retk · KHE`, an Estonian description,
 khe-sites' `share/trips.jpg` as the link preview, `noindex` kept), writes a copy of `index.html` at every view and day of every
 trip (`tripViewPaths`), so a reload answers on the edge copy too, and
 fails on any coordinate or road point within the home radius (where `HOME_TRIM` gives one),
-on an asset outside `/trips/` (the
-khe.ee consent banner excepted), a missing consent banner, a manifest or
+on an asset outside `/trips/`, a statistics script, a manifest or
 worker, and the private atlas's head. It writes no `robots.txt` (ADR-018
 point 6). Whether anything of a real family's is in it cannot be told from here: the private
 repo searches this repo and the built demo before either is published (ADR-018 point 3).

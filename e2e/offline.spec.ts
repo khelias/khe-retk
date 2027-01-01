@@ -1,6 +1,5 @@
 import { readFileSync } from 'node:fs';
 import { expect, test as base, type BrowserContext, type Page } from '@playwright/test';
-import { CONSENT_BANNER_PATH } from '../src/lib/consent-head';
 import { SIGN_IN_ATTRIBUTE, SIGN_IN_PARAM, TILE_ORIGIN } from '../src/lib/offline';
 import { t } from '../src/lib/i18n';
 import { hasPracticalInfo, tripPhase } from '../src/lib/trip-helpers';
@@ -116,10 +115,6 @@ test.beforeEach(async ({ page, context }) => {
       return original.call(this, type, type.startsWith('webgl') ? { ...options, preserveDrawingBuffer: true } : options);
     };
   });
-});
-
-test('the atlas loads no consent banner', () => {
-  expect(readFileSync('output/e2e/atlas/index.html', 'utf8')).not.toContain(CONSENT_BANNER_PATH);
 });
 
 test('the atlas and a trip open with no network, the route on the fallback map', async ({ page, context }) => {

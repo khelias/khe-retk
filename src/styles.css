@@ -1270,8 +1270,3 @@ a:focus-visible, button:focus-visible {
   .dayrefs a { color: var(--muted); }
 
 }
-
-/* The khe.ee consent pill (khe-sites, on the share sites and the demo) is fixed
-   to the bottom, where the phone nav of a plan share's and the demo's trip page
-   is: it sits above the nav. */
-:root:has(.retk-nav) .khe-analytics-consent { bottom: calc(5.5rem + env(safe-area-inset-bottom)); }

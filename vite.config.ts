@@ -12,7 +12,6 @@ import { DEMO_COVER_DIR, DEMO_PHOTOS, DEMO_PHOTO_DIR, demoPhotosSchema, type Dem
 import { pickIds } from './src/data/photo-picks.ts';
 import { themeHeadPlugin } from './src/lib/theme-head.ts';
 import { themeStorageKey } from './src/lib/theme.ts';
-import { consentHeadPlugin } from './src/lib/consent-head.ts';
 import { installPlugin } from './install/plugin.ts';
 import { ASSET_REGISTRY, assetRegistryPlugin, documentRegistry, familyRegistry, inventedRegistry } from './scripts/asset-registry.ts';
 import { familyDir, familyPath } from './scripts/family.ts';
@@ -195,7 +194,6 @@ export default defineConfig({
     ...(isShareBuild && tripsData ? [shareHeadPlugin(tripsData)] : []),
     ...(isDemoBuild ? [demoHeadPlugin()] : []),
     ...(publicPhotos ? [publicPhotosPlugin(publicPhotos)] : []),
-    ...(isShareBuild || isDemoBuild ? [consentHeadPlugin()] : []),
     ...(!tripsData && !isShareBuild && !isDemoBuild ? [installPlugin()] : []),
   ],
   resolve: {

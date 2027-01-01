@@ -9,7 +9,6 @@ import { promisify } from 'node:util';
 import { z } from 'zod';
 import { strings } from '../src/data/papers';
 import { tripsDocumentSchema } from '../src/data/schema';
-import { CONSENT_BANNER_PATH, CONSENT_BANNER_TAG } from '../src/lib/consent-head';
 import { eateryIds, hasEventRoles, isRemembered } from '../src/lib/trip-helpers';
 import type { StoredTrip, StoredTripsDocument } from '../src/data/types';
 import { readPickIds } from './photos';
@@ -183,9 +182,8 @@ export function assetsOutsideBase(html: string, base: string): string[] {
     .map((ref) => `asset outside ${base}: ${ref}`);
 }
 
-/** A public build's head: the khe.ee consent banner from the origin root (estate ADR-019 point 5),
- *  and every other asset under the build's base. */
+/** A public build's head: every asset under the build's base, and no statistics script (estate ADR-061). */
 export function publicHeadProblems(html: string, base: string): string[] {
-  const banner = html.includes(CONSENT_BANNER_TAG) ? [] : [`no consent banner ${CONSENT_BANNER_PATH} in <head>`];
-  return [...banner, ...assetsOutsideBase(html.replace(CONSENT_BANNER_TAG, ''), base)];
+  const beacon = /cloudflareinsights|data-analytics-token/.test(html) ? ['a statistics script in the page'] : [];
+  return [...beacon, ...assetsOutsideBase(html, base)];
 }
