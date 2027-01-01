@@ -395,7 +395,9 @@ reader's two addresses.
 
 **TREK's trips are kept as read.** `/api/trips` is network first with the same
 3 seconds, and the answer is kept in a cache of its own when it is the reader's
-(JSON, 200, not redirected), also once on install. No network, a slow road, a
+(JSON, 200, not redirected). An install reads it too, after the precache, when the
+device has no copy in the build's shape, so an update that changed the shape does
+not leave the road without trips. No network, a slow road, a
 reader that fails or Access in the way get that copy. A picture under
 `/api/trek/` is kept as the picked photos are.
 

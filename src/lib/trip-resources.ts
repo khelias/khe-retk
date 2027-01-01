@@ -363,19 +363,22 @@ export function timeLabel(step: { time?: Text; end?: string; night?: boolean }, 
  * Only for days that carry event roles. A legacy day keeps its authored order:
  * its times are not all parseable and the schema never promised they would be,
  * so sorting them would shuffle a list that is already chronological. Night
- * rows sort last whatever their time says, and anything unparseable holds its
- * authored position.
+ * rows sort last whatever their time says, and a step with no readable start
+ * stays behind the one it was authored after.
  */
 export function orderedEvents(day: DayCard): readonly DayEvent[] {
   if (!hasEventRoles(day)) return day.events;
+  // The hour a step without one is sorted by: the step's before it, the night's apart.
+  const last = [Number.NEGATIVE_INFINITY, Number.NEGATIVE_INFINITY];
   return day.events
-    .map((event, index) => ({ event, index, at: startMinutes(event) }))
-    .sort(
-      (a, b) =>
-        Number(a.event.night ?? false) - Number(b.event.night ?? false) ||
-        (a.at ?? Number.POSITIVE_INFINITY) - (b.at ?? Number.POSITIVE_INFINITY) ||
-        a.index - b.index,
-    )
+    .map((event, index) => {
+      const night = Number(event.night ?? false);
+      const at = startMinutes(event) ?? last[night] ?? Number.NEGATIVE_INFINITY;
+      last[night] = at;
+      return { event, index, night, at };
+    })
+    // Not a subtraction: two steps before the day's first hour are both -Infinity.
+    .sort((a, b) => a.night - b.night || (a.at === b.at ? a.index - b.index : a.at < b.at ? -1 : 1))
     .map((row) => row.event);
 }
 
@@ -429,10 +432,15 @@ export function dayTimeline(trip: Trip, day: DayCard): readonly TimelineItem[] {
   }
   own.sort((a, b) => a.at - b.at);
 
+  // A focused day opens at its first clock, also where a step with none was written before it.
+  let opening = hasEventRoles(day) ? events.map((event) => startMinutes(event)).find((at) => at !== undefined) : undefined;
+
   const items: TimelineItem[] = [];
   let pending = own.shift();
   for (const event of events) {
-    const at = startMinutes(event);
+    const clock = startMinutes(event);
+    const at = clock ?? opening;
+    if (clock !== undefined) opening = undefined;
     // A time that cannot be read says nothing about the meals around it: only a
     // later step, or the night, puts them ahead of it.
     while (pending && (event.night || (at !== undefined && at > pending.at))) {

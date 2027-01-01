@@ -22,6 +22,8 @@ const PHOTOS = `${CACHE_PREFIX}photos-v1`;
 const READ = `${CACHE_PREFIX}read-v1`;
 const PRECACHE = new Set(__SW_PRECACHE__);
 const NETWORK_WAIT_MS = 3000;
+/** How long an install waits for the trips before it goes on without them. */
+const WARM_WAIT_MS = 20_000;
 
 /** The network's answer, or null once it has kept a slow road waiting too long. */
 async function withinWait(network: Promise<Response>): Promise<Response | null> {
@@ -75,17 +77,22 @@ async function keepTrips(response: Response): Promise<void> {
 const savedTrips = () => caches.match(TRIPS_PATH, { cacheName: READ });
 
 // A request of its own: the page giving up on a slow answer must not stop it being kept.
-const askTrips = () => fetch(TRIPS_PATH, { credentials: 'include' });
+const askTrips = (signal?: AbortSignal) => fetch(TRIPS_PATH, { credentials: 'include', signal });
 
-// TREK's trips as well, so an app just installed has them for the road. A reader that is not
-// there fails at once and does not hold up the install.
+// TREK's trips as well, so an app just installed or updated has them for the road: a copy an
+// older build saved may be in a shape this one cannot read. A reader that is not there, or one
+// that does not answer, does not hold up the install for long.
 async function warmTrips(): Promise<void> {
-  if (!(await savedTrips())) await keepTrips(await askTrips());
+  const saved = await savedTrips();
+  const copy = (await saved?.json().catch(() => undefined)) as { schemaVersion?: unknown } | undefined;
+  if (copy?.schemaVersion !== __SW_SCHEMA__) await keepTrips(await askTrips(AbortSignal.timeout(WARM_WAIT_MS)));
 }
 
 self.addEventListener('install', (event) => {
+  // The trips after the shell: a worker that fails to install must leave the copy of the one
+  // that stays.
   event.waitUntil(
-    Promise.all([precache(), warmTrips().catch(() => undefined)]).then(() => self.skipWaiting()),
+    precache().then(() => warmTrips().catch(() => undefined)).then(() => self.skipWaiting()),
   );
 });
 

@@ -2,13 +2,14 @@ import { beforeAll, describe, expect, it } from 'vitest';
 import { loadTrips } from '../src/data/trips';
 import { SCHEMA_VERSION, tripsDocumentSchema } from '../src/data/schema';
 import rawDocument from './fixtures/atlas';
-import type { DayCard, MealCard, Trip } from '../src/data/types';
+import type { DayCard, DayEvent, MealCard, Trip } from '../src/data/types';
 import {
   currentDayIndex,
   datedTodo,
   dayResidue,
   daysForResource,
   dayTimeline,
+  timelineKey,
   mealsForDay,
   moneyTodo,
   moneyWith,
@@ -337,6 +338,17 @@ describe('day-scoped views of the shared registries', () => {
     }
   });
 
+  it('leaves a step with no clock behind the one it was authored after', () => {
+    const day = dayOf(tripById('lapland-2026'), '2026-12-09');
+    const step = (id: string, time?: string, night?: boolean): DayEvent => ({ id, label: id, time, night, kind: 'primary' });
+    const ids = (...events: DayEvent[]) => orderedEvents({ ...day, events }).map((event) => event.id);
+    expect(ids(step('a', '09:35'), step('untimed'), step('b', '16:00'))).toEqual(['a', 'untimed', 'b']);
+    // It moves with that step, wherever the clock takes it, and one written first stays first.
+    expect(ids(step('first'), step('late', '16:00'), step('after'), step('early', '09:00'))).toEqual(['first', 'early', 'late', 'after']);
+    // A night row's hour is not the day's.
+    expect(ids(step('a', '09:00'), step('night', '01:00', true), step('untimed'), step('b', '16:00'))).toEqual(['a', 'untimed', 'b', 'night']);
+  });
+
   it('binds a link to the step that needs it, and never renders it twice on a day', () => {
     const lapland = withRoadPage(tripById('lapland-2026'));
     const day = dayOf(lapland, '2026-12-09');
@@ -414,6 +426,14 @@ describe('day-scoped views of the shared registries', () => {
     const nili = lapland.resources?.find((resource) => resource.id === 'eat-nili');
     expect(daysForResource(lapland, nili!)).toEqual(['2026-12-07']);
     expect(tripWideResources(lapland).map((resource) => resource.id)).toEqual(['levi-hotel-spa', 'schv']);
+  });
+
+  it('keeps breakfast first on a day whose first step has no clock', () => {
+    const day = dayOf(tripById('lapland-2026'), '2026-12-09');
+    const step = (id: string, time?: string): DayEvent => ({ id, label: id, time, kind: 'primary' });
+    const trip = { ...tripById('lapland-2026'), meals: [{ id: 'early', slot: 'breakfast', resourceId: 'cafe', days: ['2026-12-09'] } satisfies MealCard] };
+    const rows = dayTimeline(trip, { ...day, events: [step('untimed'), step('a', '09:00')] });
+    expect(rows.map(timelineKey)).toEqual(['meal-early', 'step-untimed', 'step-a']);
   });
 
   it('merges meals by the clock and leaves the steps where they were', () => {
